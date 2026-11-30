@@ -1,0 +1,119 @@
+pipeline {
+    agent any
+
+    options {
+        timestamps()
+        timeout(time: 15, unit: 'MINUTES')
+        buildDiscarder(logRotator(numToKeepStr: '10'))
+    }
+
+    environment {
+        OPENBMC_PORT = '8000'
+        OPENBMC_HOST = 'http://127.0.0.1:8000'
+        OPENBMC_USER = 'root'
+        OPENBMC_PASSWORD = '0penBmc'
+        ARTIFACTS_DIR = "${WORKSPACE}/lab7/artifacts"
+        VENV_BIN = '/opt/openbmc-venv/bin'
+    }
+
+    stages {
+        stage('1. Start QEMU / OpenBMC') {
+            steps {
+                dir('lab7') {
+                    sh '''
+                        set -e
+                        mkdir -p "${ARTIFACTS_DIR}"
+                        chmod +x scripts/start_openbmc.sh
+                        ./scripts/start_openbmc.sh
+                    '''
+                }
+            }
+            post {
+                always {
+                    archiveArtifacts artifacts: 'lab7/artifacts/stage1_*', allowEmptyArchive: false, fingerprint: true
+                }
+            }
+        }
+
+        stage('2. Run OpenBMC API Autotests (PyTest)') {
+            steps {
+                dir('lab7') {
+                    sh '''
+                        set -e
+                        "${VENV_BIN}/pytest" tests/test_redfish_api.py -v \
+                            --junitxml="${ARTIFACTS_DIR}/stage2_pytest_results.xml" \
+                            --html="${ARTIFACTS_DIR}/stage2_pytest_report.html" \
+                            --self-contained-html \
+                            | tee "${ARTIFACTS_DIR}/stage2_pytest_console.log"
+                    '''
+                }
+            }
+            post {
+                always {
+                    junit testResults: 'lab7/artifacts/stage2_pytest_results.xml', allowEmptyResults: false
+                    archiveArtifacts artifacts: 'lab7/artifacts/stage2_*', allowEmptyArchive: false, fingerprint: true
+                }
+            }
+        }
+
+        stage('3. Run OpenBMC WebUI Tests') {
+            steps {
+                dir('lab7') {
+                    sh '''
+                        set -e
+                        "${VENV_BIN}/pytest" tests/test_webui.py -v \
+                            --junitxml="${ARTIFACTS_DIR}/stage3_webui_results.xml" \
+                            --html="${ARTIFACTS_DIR}/stage3_webui_report.html" \
+                            --self-contained-html \
+                            | tee "${ARTIFACTS_DIR}/stage3_webui_console.log"
+                    '''
+                }
+            }
+            post {
+                always {
+                    junit testResults: 'lab7/artifacts/stage3_webui_results.xml', allowEmptyResults: false
+                    archiveArtifacts artifacts: 'lab7/artifacts/stage3_*', allowEmptyArchive: false, fingerprint: true
+                }
+            }
+        }
+
+        stage('4. Run OpenBMC Load Testing (Locust)') {
+            steps {
+                dir('lab7') {
+                    sh '''
+                        set -e
+                        "${VENV_BIN}/locust" -f tests/locustfile.py \
+                            --headless -u 15 -r 3 -t 15s \
+                            --csv="${ARTIFACTS_DIR}/stage4_locust" \
+                            --html="${ARTIFACTS_DIR}/stage4_locust_report.html" \
+                            --only-summary \
+                            | tee "${ARTIFACTS_DIR}/stage4_locust_console.log"
+                    '''
+                }
+            }
+            post {
+                always {
+                    archiveArtifacts artifacts: 'lab7/artifacts/stage4_*', allowEmptyArchive: false, fingerprint: true
+                }
+            }
+        }
+    }
+
+    post {
+        always {
+            sh '''
+                if [ -f "${ARTIFACTS_DIR}/openbmc.pid" ]; then
+                    PID=$(cat "${ARTIFACTS_DIR}/openbmc.pid")
+                    kill "${PID}" 2>/dev/null || true
+                    rm -f "${ARTIFACTS_DIR}/openbmc.pid"
+                fi
+            '''
+        }
+        success {
+            echo 'CI/CD Pipeline OpenBMC успешно завершен: все 4 этапа пройдены, отчеты сохранены в артефакты Jenkins.'
+        }
+        failure {
+            echo 'CI/CD Pipeline OpenBMC завершился с ошибкой. Проверьте логи и артефакты этапа.'
+        }
+    }
+}

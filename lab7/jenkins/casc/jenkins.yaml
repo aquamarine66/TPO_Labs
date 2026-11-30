@@ -1,0 +1,31 @@
+jenkins:
+  systemMessage: "Jenkins CI/CD для тестирования OpenBMC (Лабораторная работа № 7, вариант № 16)"
+  numExecutors: 2
+  securityRealm:
+    local:
+      allowsSignup: false
+      users:
+        - id: "admin"
+          password: "${JENKINS_ADMIN_PASSWORD:-admin123}"
+  authorizationStrategy:
+    loggedInUsersCanDoAnything:
+      allowAnonymousRead: false
+
+jobs:
+  - script: >
+      pipelineJob('OpenBMC-CI-CD-Pipeline') {
+        description('CI/CD Pipeline тестирования OpenBMC: QEMU/OpenBMC -> PyTest API -> WebUI -> Locust')
+        definition {
+          cpsScm {
+            scm {
+              git {
+                remote {
+                  url('https://github.com/aquamarine66/TPO_Labs.git')
+                }
+                branch('*/lab7')
+              }
+            }
+            scriptPath('lab7/Jenkinsfile')
+          }
+        }
+      }
