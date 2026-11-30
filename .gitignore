@@ -1,0 +1,9 @@
+.venv/
+**/.venv/
+__pycache__/
+**/__pycache__/
+*.pyc
+*.pyo
+*.log
+.DS_Store
+Rudish_TPO_lab*.pdf
