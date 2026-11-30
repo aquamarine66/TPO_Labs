@@ -1,0 +1,46 @@
+{
+  "host_cpu_pct": {
+    "before_avg": 58.11,
+    "before_max": 65,
+    "during_default_avg": 38.94,
+    "during_default_max": 47,
+    "during_optimized_avg": 48.65,
+    "during_optimized_max": 75
+  },
+  "qemu_memory_mb": {
+    "before": 0.0,
+    "default_avg_rss": 926.66,
+    "default_peak_rss": 1248.74,
+    "default_peak_vsz": 1946.85,
+    "optimized_avg_rss": 258.63,
+    "optimized_peak_rss": 258.63,
+    "optimized_peak_vsz": 698.82
+  },
+  "qemu_process_cpu_pct": {
+    "default_avg": 99.16,
+    "optimized_avg": 99.67
+  },
+  "perf_default": {
+    "cpu_core/cycles": "19286028265",
+    "cpu_atom/cycles": "11185473981",
+    "cpu_core/instructions": "58229569670",
+    "cpu_atom/instructions": "20862999164",
+    "cpu_core/cache-misses": "70969139",
+    "cpu_atom/cache-misses": "109525067"
+  },
+  "perf_optimized": {
+    "cpu_core/cycles": "19398289421",
+    "cpu_atom/cycles": "18405910373",
+    "cpu_core/instructions": "58677866493",
+    "cpu_atom/instructions": "44182969547",
+    "cpu_core/cache-misses": "26174284",
+    "cpu_atom/cache-misses": "69844135"
+  },
+  "nmon_network_kbs": {
+    "samples": 45,
+    "rx_avg": 1.48,
+    "rx_max": 4.0,
+    "tx_avg": 1.48,
+    "tx_max": 4.0
+  }
+}

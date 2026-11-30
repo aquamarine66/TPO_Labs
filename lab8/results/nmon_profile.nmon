@@ -1,0 +1,1994 @@
+AAA,progname,nmon
+AAA,command,nmon -f -s 1 -c 45 -m /workspace/results -F nmon_profile.nmon 
+AAA,version,16n
+AAA,disks_per_line,150
+AAA,max_disks,256,set by -d option
+AAA,disks,9,
+AAA,host,83ff3f75a4ce
+AAA,user,(null)
+AAA,OS,Linux,7.0.0-38-generic,#38~24.04.4-Ubuntu SMP PREEMPT_DYNAMIC Mon Sep 14 16:37:11 UTC 2,x86_64
+AAA,runname,83ff3f75a4ce
+AAA,time,11:09.50
+AAA,date,30-NOV-2026
+AAA,interval,1
+AAA,snapshots,45
+AAA,cpus,12
+AAA,proc_stat_variables,8
+AAA,boottime,09:51 AM 30-Nov-2026
+AAA,note0, Warning - use the UNIX sort command to order this file before loading into a spreadsheet
+AAA,note1, The First Column is simply to get the output sorted in the right order
+AAA,note2, The T0001-T9999 column is a snapshot number. To work out the actual time; see the ZZZ section at the end
+CPU001,CPU 1 83ff3f75a4ce,User%,Sys%,Wait%,Idle%,Steal%
+CPU002,CPU 2 83ff3f75a4ce,User%,Sys%,Wait%,Idle%,Steal%
+CPU003,CPU 3 83ff3f75a4ce,User%,Sys%,Wait%,Idle%,Steal%
+CPU004,CPU 4 83ff3f75a4ce,User%,Sys%,Wait%,Idle%,Steal%
+CPU005,CPU 5 83ff3f75a4ce,User%,Sys%,Wait%,Idle%,Steal%
+CPU006,CPU 6 83ff3f75a4ce,User%,Sys%,Wait%,Idle%,Steal%
+CPU007,CPU 7 83ff3f75a4ce,User%,Sys%,Wait%,Idle%,Steal%
+CPU008,CPU 8 83ff3f75a4ce,User%,Sys%,Wait%,Idle%,Steal%
+CPU009,CPU 9 83ff3f75a4ce,User%,Sys%,Wait%,Idle%,Steal%
+CPU010,CPU 10 83ff3f75a4ce,User%,Sys%,Wait%,Idle%,Steal%
+CPU011,CPU 11 83ff3f75a4ce,User%,Sys%,Wait%,Idle%,Steal%
+CPU012,CPU 12 83ff3f75a4ce,User%,Sys%,Wait%,Idle%,Steal%
+CPU_ALL,CPU Total 83ff3f75a4ce,User%,Sys%,Wait%,Idle%,Steal%,Busy,CPUs
+MEM,Memory MB 83ff3f75a4ce,memtotal,hightotal,lowtotal,swaptotal,memfree,highfree,lowfree,swapfree,memshared,cached,active,bigfree,buffers,swapcached,inactive
+PROC,Processes 83ff3f75a4ce,Runnable,Blocked,pswitch,syscall,read,write,fork,exec,sem,msg
+NET,Network I/O 83ff3f75a4ce,lo-read-KB/s,eth0-read-KB/s,lo-write-KB/s,eth0-write-KB/s
+NETPACKET,Network Packets 83ff3f75a4ce,lo-read/s,eth0-read/s,lo-write/s,eth0-write/s
+DISKBUSY,Disk %Busy 83ff3f75a4ce,nvme0n1,nvme0n1p1,nvme0n1p2,nvme0n1p3,nvme0n1p4,nvme1n1,nvme1n1p1,nvme1n1p2,nvme1n1p3
+DISKREAD,Disk Read KB/s 83ff3f75a4ce,nvme0n1,nvme0n1p1,nvme0n1p2,nvme0n1p3,nvme0n1p4,nvme1n1,nvme1n1p1,nvme1n1p2,nvme1n1p3
+DISKWRITE,Disk Write KB/s 83ff3f75a4ce,nvme0n1,nvme0n1p1,nvme0n1p2,nvme0n1p3,nvme0n1p4,nvme1n1,nvme1n1p1,nvme1n1p2,nvme1n1p3
+DISKXFER,Disk transfers per second 83ff3f75a4ce,nvme0n1,nvme0n1p1,nvme0n1p2,nvme0n1p3,nvme0n1p4,nvme1n1,nvme1n1p1,nvme1n1p2,nvme1n1p3
+DISKBSIZE,Disk Block Size 83ff3f75a4ce,nvme0n1,nvme0n1p1,nvme0n1p2,nvme0n1p3,nvme0n1p4,nvme1n1,nvme1n1p1,nvme1n1p2,nvme1n1p3
+JFSFILE,JFS Filespace %Used 83ff3f75a4ce,/,/dev,/workspace,/etc/hostname,/etc/hosts,/etc/resolv.conf
+BBBP,000,/etc/release
+BBBP,001,/etc/release,"PRETTY_NAME=QDebian GNU/Linux 12 (bookworm)Q"
+BBBP,002,/etc/release,"NAME=QDebian GNU/LinuxQ"
+BBBP,003,/etc/release,"VERSION_ID=Q12Q"
+BBBP,004,/etc/release,"VERSION=Q12 (bookworm)Q"
+BBBP,005,/etc/release,"VERSION_CODENAME=bookworm"
+BBBP,006,/etc/release,"ID=debian"
+BBBP,007,/etc/release,"HOME_URL=Qhttps://www.debian.org/Q"
+BBBP,008,/etc/release,"SUPPORT_URL=Qhttps://www.debian.org/supportQ"
+BBBP,009,/etc/release,"BUG_REPORT_URL=Qhttps://bugs.debian.org/Q"
+BBBP,010,lsb_release
+BBBP,011,fdisk-l
+BBBP,012,lsblk
+BBBP,013,lsblk,"NAME        MAJ:MIN RM   SIZE RO TYPE MOUNTPOINTS"
+BBBP,014,lsblk,"nvme0n1     259:0    0 931.5G  0 disk "
+BBBP,015,lsblk,"|-nvme0n1p1 259:1    0    16M  0 part "
+BBBP,016,lsblk,"|-nvme0n1p2 259:2    0 930.1G  0 part "
+BBBP,017,lsblk,"|-nvme0n1p3 259:3    0   500M  0 part "
+BBBP,018,lsblk,"`-nvme0n1p4 259:4    0   904M  0 part "
+BBBP,019,lsblk,"nvme1n1     259:5    0 476.9G  0 disk "
+BBBP,020,lsblk,"|-nvme1n1p1 259:6    0    16M  0 part "
+BBBP,021,lsblk,"|-nvme1n1p2 259:7    0   513M  0 part "
+BBBP,022,lsblk,"`-nvme1n1p3 259:8    0 476.4G  0 part /etc/resolv.conf"
+BBBP,023,lsblk,"                                      /etc/hosts"
+BBBP,024,lsblk,"                                      /etc/hostname"
+BBBP,025,lsblk,"                                      /workspace"
+BBBP,026,lscpu
+BBBP,027,lscpu,"Architecture:                            x86_64"
+BBBP,028,lscpu,"CPU op-mode(s):                          32-bit, 64-bit"
+BBBP,029,lscpu,"Address sizes:                           39 bits physical, 48 bits virtual"
+BBBP,030,lscpu,"Byte Order:                              Little Endian"
+BBBP,031,lscpu,"CPU(s):                                  12"
+BBBP,032,lscpu,"On-line CPU(s) list:                     0-11"
+BBBP,033,lscpu,"Vendor ID:                               GenuineIntel"
+BBBP,034,lscpu,"BIOS Vendor ID:                          Intel(R) Corporation"
+BBBP,035,lscpu,"Model name:                              12th Gen Intel(R) Core(TM) i5-12450H"
+BBBP,036,lscpu,"BIOS Model name:                         12th Gen Intel(R) Core(TM) i5-12450H To Be Filled By O.E.M. CPU @ 4.0GHz"
+BBBP,037,lscpu,"BIOS CPU family:                         205"
+BBBP,038,lscpu,"CPU family:                              6"
+BBBP,039,lscpu,"Model:                                   154"
+BBBP,040,lscpu,"Thread(s) per core:                      2"
+BBBP,041,lscpu,"Core(s) per socket:                      8"
+BBBP,042,lscpu,"Socket(s):                               1"
+BBBP,043,lscpu,"Stepping:                                3"
+BBBP,044,lscpu,"CPU(s) scaling MHz:                      24%"
+BBBP,045,lscpu,"CPU max MHz:                             4400.0000"
+BBBP,046,lscpu,"CPU min MHz:                             400.0000"
+BBBP,047,lscpu,"BogoMIPS:                                4992.00"
+BBBP,048,lscpu,"Flags:                                   fpu vme de pse tsc msr pae mce cx8 apic sep mtrr pge mca cmov pat pse36 clflush dts acpi mmx fxsr sse sse2 ss ht tm pbe syscall nx pdpe1gb rdtscp lm constant_tsc art arch_perfmon pebs bts rep_good nopl xtopology nonstop_tsc cpuid aperfmperf tsc_known_freq pni pclmulqdq dtes64 monitor ds_cpl vmx smx est tm2 ssse3 sdbg fma cx16 xtpr pdcm pcid sse4_1 sse4_2 x2apic movbe popcnt tsc_deadline_timer aes xsave avx f16c rdrand lahf_lm abm 3dnowprefetch cpuid_fault epb ssbd ibrs ibpb stibp ibrs_enhanced tpr_shadow flexpriority ept vpid ept_ad fsgsbase tsc_adjust bmi1 avx2 smep bmi2 erms invpcid rdseed adx smap clflushopt clwb intel_pt sha_ni xsaveopt xsavec xgetbv1 xsaves split_lock_detect user_shstk avx_vnni dtherm ida arat pln pts hwp hwp_notify hwp_act_window hwp_epp hwp_pkg_req hfi vnmi umip pku ospke waitpkg gfni vaes vpclmulqdq rdpid movdiri movdir64b fsrm md_clear serialize arch_lbr ibt flush_l1d arch_capabilities"
+BBBP,049,lscpu,"Virtualization:                          VT-x"
+BBBP,050,lscpu,"L1d cache:                               320 KiB (8 instances)"
+BBBP,051,lscpu,"L1i cache:                               384 KiB (8 instances)"
+BBBP,052,lscpu,"L2 cache:                                7 MiB (5 instances)"
+BBBP,053,lscpu,"L3 cache:                                12 MiB (1 instance)"
+BBBP,054,lscpu,"NUMA node(s):                            1"
+BBBP,055,lscpu,"NUMA node0 CPU(s):                       0-11"
+BBBP,056,lscpu,"Vulnerability Gather data sampling:      Not affected"
+BBBP,057,lscpu,"Vulnerability Ghostwrite:                Not affected"
+BBBP,058,lscpu,"Vulnerability Indirect target selection: Not affected"
+BBBP,059,lscpu,"Vulnerability Itlb multihit:             Not affected"
+BBBP,060,lscpu,"Vulnerability L1tf:                      Not affected"
+BBBP,061,lscpu,"Vulnerability Mds:                       Not affected"
+BBBP,062,lscpu,"Vulnerability Meltdown:                  Not affected"
+BBBP,063,lscpu,"Vulnerability Mmio stale data:           Not affected"
+BBBP,064,lscpu,"Vulnerability Old microcode:             Not affected"
+BBBP,065,lscpu,"Vulnerability Reg file data sampling:    Mitigation; Clear Register File"
+BBBP,066,lscpu,"Vulnerability Retbleed:                  Not affected"
+BBBP,067,lscpu,"Vulnerability Spec rstack overflow:      Not affected"
+BBBP,068,lscpu,"Vulnerability Spec store bypass:         Mitigation; Speculative Store Bypass disabled via prctl"
+BBBP,069,lscpu,"Vulnerability Spectre v1:                Mitigation; usercopy/swapgs barriers and __user pointer sanitization"
+BBBP,070,lscpu,"Vulnerability Spectre v2:                Mitigation; Enhanced / Automatic IBRS; IBPB conditional; PBRSB-eIBRS SW sequence; BHI BHI_DIS_S"
+BBBP,071,lscpu,"Vulnerability Srbds:                     Not affected"
+BBBP,072,lscpu,"Vulnerability Tsa:                       Not affected"
+BBBP,073,lscpu,"Vulnerability Tsx async abort:           Not affected"
+BBBP,074,lscpu,"Vulnerability Vmscape:                   Mitigation; IBPB before exit to userspace"
+BBBP,075,lshw
+BBBP,076,/proc/cpuinfo
+BBBP,077,/proc/cpuinfo,"processor	: 0"
+BBBP,078,/proc/cpuinfo,"vendor_id	: GenuineIntel"
+BBBP,079,/proc/cpuinfo,"cpu family	: 6"
+BBBP,080,/proc/cpuinfo,"model		: 154"
+BBBP,081,/proc/cpuinfo,"model name	: 12th Gen Intel(R) Core(TM) i5-12450H"
+BBBP,082,/proc/cpuinfo,"stepping	: 3"
+BBBP,083,/proc/cpuinfo,"microcode	: 0x43b"
+BBBP,084,/proc/cpuinfo,"cpu MHz		: 1200.012"
+BBBP,085,/proc/cpuinfo,"cache size	: 12288 KB"
+BBBP,086,/proc/cpuinfo,"physical id	: 0"
+BBBP,087,/proc/cpuinfo,"siblings	: 12"
+BBBP,088,/proc/cpuinfo,"core id		: 0"
+BBBP,089,/proc/cpuinfo,"cpu cores	: 8"
+BBBP,090,/proc/cpuinfo,"apicid		: 0"
+BBBP,091,/proc/cpuinfo,"initial apicid	: 0"
+BBBP,092,/proc/cpuinfo,"fpu		: yes"
+BBBP,093,/proc/cpuinfo,"fpu_exception	: yes"
+BBBP,094,/proc/cpuinfo,"cpuid level	: 32"
+BBBP,095,/proc/cpuinfo,"wp		: yes"
+BBBP,096,/proc/cpuinfo,"flags		: fpu vme de pse tsc msr pae mce cx8 apic sep mtrr pge mca cmov pat pse36 clflush dts acpi mmx fxsr sse sse2 ss ht tm pbe syscall nx pdpe1gb rdtscp lm constant_tsc art arch_perfmon pebs bts rep_good nopl xtopology nonstop_tsc cpuid aperfmperf tsc_known_freq pni pclmulqdq dtes64 monitor ds_cpl vmx smx est tm2 ssse3 sdbg fma cx16 xtpr pdcm pcid sse4_1 sse4_2 x2apic movbe popcnt tsc_deadline_timer aes xsave avx f16c rdrand lahf_lm abm 3dnowprefetch cpuid_fault epb ssbd ibrs ibpb stibp ibrs_enhanced tpr_shadow flexpriority ept vpid ept_ad fsgsbase tsc_adjust bmi1 avx2 smep bmi2 erms invpcid rdseed adx smap clflushopt clwb intel_pt sha_ni xsaveopt xsavec xgetbv1 xsaves split_lock_detect user_shstk avx_vnni dtherm ida arat pln pts hwp hwp_notify hwp_act_window hwp_epp hwp_pkg_req hfi vnmi umip pku ospke waitpkg gfni vaes vpclmulqdq rdpid movdiri movdir64b fsrm md_clear serialize arch_lbr ibt flush_l1d arch_capabilities"
+BBBP,097,/proc/cpuinfo,"vmx flags	: vnmi preemption_timer posted_intr invvpid ept_x_only ept_ad ept_1gb flexpriority apicv tsc_offset vtpr mtf vapic ept vpid unrestricted_guest vapic_reg vid ple shadow_vmcs ept_violation_ve ept_mode_based_exec tsc_scaling usr_wait_pause"
+BBBP,098,/proc/cpuinfo,"bugs		: spectre_v1 spectre_v2 spec_store_bypass swapgs eibrs_pbrsb rfds bhi spectre_v2_user vmscape"
+BBBP,099,/proc/cpuinfo,"bogomips	: 4992.00"
+BBBP,100,/proc/cpuinfo,"clflush size	: 64"
+BBBP,101,/proc/cpuinfo,"cache_alignment	: 64"
+BBBP,102,/proc/cpuinfo,"address sizes	: 39 bits physical, 48 bits virtual"
+BBBP,103,/proc/cpuinfo,"power management:"
+BBBP,104,/proc/cpuinfo,""
+BBBP,105,/proc/cpuinfo,"processor	: 1"
+BBBP,106,/proc/cpuinfo,"vendor_id	: GenuineIntel"
+BBBP,107,/proc/cpuinfo,"cpu family	: 6"
+BBBP,108,/proc/cpuinfo,"model		: 154"
+BBBP,109,/proc/cpuinfo,"model name	: 12th Gen Intel(R) Core(TM) i5-12450H"
+BBBP,110,/proc/cpuinfo,"stepping	: 3"
+BBBP,111,/proc/cpuinfo,"microcode	: 0x43b"
+BBBP,112,/proc/cpuinfo,"cpu MHz		: 1200.000"
+BBBP,113,/proc/cpuinfo,"cache size	: 12288 KB"
+BBBP,114,/proc/cpuinfo,"physical id	: 0"
+BBBP,115,/proc/cpuinfo,"siblings	: 12"
+BBBP,116,/proc/cpuinfo,"core id		: 0"
+BBBP,117,/proc/cpuinfo,"cpu cores	: 8"
+BBBP,118,/proc/cpuinfo,"apicid		: 1"
+BBBP,119,/proc/cpuinfo,"initial apicid	: 1"
+BBBP,120,/proc/cpuinfo,"fpu		: yes"
+BBBP,121,/proc/cpuinfo,"fpu_exception	: yes"
+BBBP,122,/proc/cpuinfo,"cpuid level	: 32"
+BBBP,123,/proc/cpuinfo,"wp		: yes"
+BBBP,124,/proc/cpuinfo,"flags		: fpu vme de pse tsc msr pae mce cx8 apic sep mtrr pge mca cmov pat pse36 clflush dts acpi mmx fxsr sse sse2 ss ht tm pbe syscall nx pdpe1gb rdtscp lm constant_tsc art arch_perfmon pebs bts rep_good nopl xtopology nonstop_tsc cpuid aperfmperf tsc_known_freq pni pclmulqdq dtes64 monitor ds_cpl vmx smx est tm2 ssse3 sdbg fma cx16 xtpr pdcm pcid sse4_1 sse4_2 x2apic movbe popcnt tsc_deadline_timer aes xsave avx f16c rdrand lahf_lm abm 3dnowprefetch cpuid_fault epb ssbd ibrs ibpb stibp ibrs_enhanced tpr_shadow flexpriority ept vpid ept_ad fsgsbase tsc_adjust bmi1 avx2 smep bmi2 erms invpcid rdseed adx smap clflushopt clwb intel_pt sha_ni xsaveopt xsavec xgetbv1 xsaves split_lock_detect user_shstk avx_vnni dtherm ida arat pln pts hwp hwp_notify hwp_act_window hwp_epp hwp_pkg_req hfi vnmi umip pku ospke waitpkg gfni vaes vpclmulqdq rdpid movdiri movdir64b fsrm md_clear serialize arch_lbr ibt flush_l1d arch_capabilities"
+BBBP,125,/proc/cpuinfo,"vmx flags	: vnmi preemption_timer posted_intr invvpid ept_x_only ept_ad ept_1gb flexpriority apicv tsc_offset vtpr mtf vapic ept vpid unrestricted_guest vapic_reg vid ple shadow_vmcs ept_violation_ve ept_mode_based_exec tsc_scaling usr_wait_pause"
+BBBP,126,/proc/cpuinfo,"bugs		: spectre_v1 spectre_v2 spec_store_bypass swapgs eibrs_pbrsb rfds bhi spectre_v2_user vmscape"
+BBBP,127,/proc/cpuinfo,"bogomips	: 4992.00"
+BBBP,128,/proc/cpuinfo,"clflush size	: 64"
+BBBP,129,/proc/cpuinfo,"cache_alignment	: 64"
+BBBP,130,/proc/cpuinfo,"address sizes	: 39 bits physical, 48 bits virtual"
+BBBP,131,/proc/cpuinfo,"power management:"
+BBBP,132,/proc/cpuinfo,""
+BBBP,133,/proc/cpuinfo,"processor	: 2"
+BBBP,134,/proc/cpuinfo,"vendor_id	: GenuineIntel"
+BBBP,135,/proc/cpuinfo,"cpu family	: 6"
+BBBP,136,/proc/cpuinfo,"model		: 154"
+BBBP,137,/proc/cpuinfo,"model name	: 12th Gen Intel(R) Core(TM) i5-12450H"
+BBBP,138,/proc/cpuinfo,"stepping	: 3"
+BBBP,139,/proc/cpuinfo,"microcode	: 0x43b"
+BBBP,140,/proc/cpuinfo,"cpu MHz		: 1200.016"
+BBBP,141,/proc/cpuinfo,"cache size	: 12288 KB"
+BBBP,142,/proc/cpuinfo,"physical id	: 0"
+BBBP,143,/proc/cpuinfo,"siblings	: 12"
+BBBP,144,/proc/cpuinfo,"core id		: 4"
+BBBP,145,/proc/cpuinfo,"cpu cores	: 8"
+BBBP,146,/proc/cpuinfo,"apicid		: 8"
+BBBP,147,/proc/cpuinfo,"initial apicid	: 8"
+BBBP,148,/proc/cpuinfo,"fpu		: yes"
+BBBP,149,/proc/cpuinfo,"fpu_exception	: yes"
+BBBP,150,/proc/cpuinfo,"cpuid level	: 32"
+BBBP,151,/proc/cpuinfo,"wp		: yes"
+BBBP,152,/proc/cpuinfo,"flags		: fpu vme de pse tsc msr pae mce cx8 apic sep mtrr pge mca cmov pat pse36 clflush dts acpi mmx fxsr sse sse2 ss ht tm pbe syscall nx pdpe1gb rdtscp lm constant_tsc art arch_perfmon pebs bts rep_good nopl xtopology nonstop_tsc cpuid aperfmperf tsc_known_freq pni pclmulqdq dtes64 monitor ds_cpl vmx smx est tm2 ssse3 sdbg fma cx16 xtpr pdcm pcid sse4_1 sse4_2 x2apic movbe popcnt tsc_deadline_timer aes xsave avx f16c rdrand lahf_lm abm 3dnowprefetch cpuid_fault epb ssbd ibrs ibpb stibp ibrs_enhanced tpr_shadow flexpriority ept vpid ept_ad fsgsbase tsc_adjust bmi1 avx2 smep bmi2 erms invpcid rdseed adx smap clflushopt clwb intel_pt sha_ni xsaveopt xsavec xgetbv1 xsaves split_lock_detect user_shstk avx_vnni dtherm ida arat pln pts hwp hwp_notify hwp_act_window hwp_epp hwp_pkg_req hfi vnmi umip pku ospke waitpkg gfni vaes vpclmulqdq rdpid movdiri movdir64b fsrm md_clear serialize arch_lbr ibt flush_l1d arch_capabilities"
+BBBP,153,/proc/cpuinfo,"vmx flags	: vnmi preemption_timer posted_intr invvpid ept_x_only ept_ad ept_1gb flexpriority apicv tsc_offset vtpr mtf vapic ept vpid unrestricted_guest vapic_reg vid ple shadow_vmcs ept_violation_ve ept_mode_based_exec tsc_scaling usr_wait_pause"
+BBBP,154,/proc/cpuinfo,"bugs		: spectre_v1 spectre_v2 spec_store_bypass swapgs eibrs_pbrsb rfds bhi spectre_v2_user vmscape"
+BBBP,155,/proc/cpuinfo,"bogomips	: 4992.00"
+BBBP,156,/proc/cpuinfo,"clflush size	: 64"
+BBBP,157,/proc/cpuinfo,"cache_alignment	: 64"
+BBBP,158,/proc/cpuinfo,"address sizes	: 39 bits physical, 48 bits virtual"
+BBBP,159,/proc/cpuinfo,"power management:"
+BBBP,160,/proc/cpuinfo,""
+BBBP,161,/proc/cpuinfo,"processor	: 3"
+BBBP,162,/proc/cpuinfo,"vendor_id	: GenuineIntel"
+BBBP,163,/proc/cpuinfo,"cpu family	: 6"
+BBBP,164,/proc/cpuinfo,"model		: 154"
+BBBP,165,/proc/cpuinfo,"model name	: 12th Gen Intel(R) Core(TM) i5-12450H"
+BBBP,166,/proc/cpuinfo,"stepping	: 3"
+BBBP,167,/proc/cpuinfo,"microcode	: 0x43b"
+BBBP,168,/proc/cpuinfo,"cpu MHz		: 1199.987"
+BBBP,169,/proc/cpuinfo,"cache size	: 12288 KB"
+BBBP,170,/proc/cpuinfo,"physical id	: 0"
+BBBP,171,/proc/cpuinfo,"siblings	: 12"
+BBBP,172,/proc/cpuinfo,"core id		: 4"
+BBBP,173,/proc/cpuinfo,"cpu cores	: 8"
+BBBP,174,/proc/cpuinfo,"apicid		: 9"
+BBBP,175,/proc/cpuinfo,"initial apicid	: 9"
+BBBP,176,/proc/cpuinfo,"fpu		: yes"
+BBBP,177,/proc/cpuinfo,"fpu_exception	: yes"
+BBBP,178,/proc/cpuinfo,"cpuid level	: 32"
+BBBP,179,/proc/cpuinfo,"wp		: yes"
+BBBP,180,/proc/cpuinfo,"flags		: fpu vme de pse tsc msr pae mce cx8 apic sep mtrr pge mca cmov pat pse36 clflush dts acpi mmx fxsr sse sse2 ss ht tm pbe syscall nx pdpe1gb rdtscp lm constant_tsc art arch_perfmon pebs bts rep_good nopl xtopology nonstop_tsc cpuid aperfmperf tsc_known_freq pni pclmulqdq dtes64 monitor ds_cpl vmx smx est tm2 ssse3 sdbg fma cx16 xtpr pdcm pcid sse4_1 sse4_2 x2apic movbe popcnt tsc_deadline_timer aes xsave avx f16c rdrand lahf_lm abm 3dnowprefetch cpuid_fault epb ssbd ibrs ibpb stibp ibrs_enhanced tpr_shadow flexpriority ept vpid ept_ad fsgsbase tsc_adjust bmi1 avx2 smep bmi2 erms invpcid rdseed adx smap clflushopt clwb intel_pt sha_ni xsaveopt xsavec xgetbv1 xsaves split_lock_detect user_shstk avx_vnni dtherm ida arat pln pts hwp hwp_notify hwp_act_window hwp_epp hwp_pkg_req hfi vnmi umip pku ospke waitpkg gfni vaes vpclmulqdq rdpid movdiri movdir64b fsrm md_clear serialize arch_lbr ibt flush_l1d arch_capabilities"
+BBBP,181,/proc/cpuinfo,"vmx flags	: vnmi preemption_timer posted_intr invvpid ept_x_only ept_ad ept_1gb flexpriority apicv tsc_offset vtpr mtf vapic ept vpid unrestricted_guest vapic_reg vid ple shadow_vmcs ept_violation_ve ept_mode_based_exec tsc_scaling usr_wait_pause"
+BBBP,182,/proc/cpuinfo,"bugs		: spectre_v1 spectre_v2 spec_store_bypass swapgs eibrs_pbrsb rfds bhi spectre_v2_user vmscape"
+BBBP,183,/proc/cpuinfo,"bogomips	: 4992.00"
+BBBP,184,/proc/cpuinfo,"clflush size	: 64"
+BBBP,185,/proc/cpuinfo,"cache_alignment	: 64"
+BBBP,186,/proc/cpuinfo,"address sizes	: 39 bits physical, 48 bits virtual"
+BBBP,187,/proc/cpuinfo,"power management:"
+BBBP,188,/proc/cpuinfo,""
+BBBP,189,/proc/cpuinfo,"processor	: 4"
+BBBP,190,/proc/cpuinfo,"vendor_id	: GenuineIntel"
+BBBP,191,/proc/cpuinfo,"cpu family	: 6"
+BBBP,192,/proc/cpuinfo,"model		: 154"
+BBBP,193,/proc/cpuinfo,"model name	: 12th Gen Intel(R) Core(TM) i5-12450H"
+BBBP,194,/proc/cpuinfo,"stepping	: 3"
+BBBP,195,/proc/cpuinfo,"microcode	: 0x43b"
+BBBP,196,/proc/cpuinfo,"cpu MHz		: 1019.367"
+BBBP,197,/proc/cpuinfo,"cache size	: 12288 KB"
+BBBP,198,/proc/cpuinfo,"physical id	: 0"
+BBBP,199,/proc/cpuinfo,"siblings	: 12"
+BBBP,200,/proc/cpuinfo,"core id		: 8"
+BBBP,201,/proc/cpuinfo,"cpu cores	: 8"
+BBBP,202,/proc/cpuinfo,"apicid		: 16"
+BBBP,203,/proc/cpuinfo,"initial apicid	: 16"
+BBBP,204,/proc/cpuinfo,"fpu		: yes"
+BBBP,205,/proc/cpuinfo,"fpu_exception	: yes"
+BBBP,206,/proc/cpuinfo,"cpuid level	: 32"
+BBBP,207,/proc/cpuinfo,"wp		: yes"
+BBBP,208,/proc/cpuinfo,"flags		: fpu vme de pse tsc msr pae mce cx8 apic sep mtrr pge mca cmov pat pse36 clflush dts acpi mmx fxsr sse sse2 ss ht tm pbe syscall nx pdpe1gb rdtscp lm constant_tsc art arch_perfmon pebs bts rep_good nopl xtopology nonstop_tsc cpuid aperfmperf tsc_known_freq pni pclmulqdq dtes64 monitor ds_cpl vmx smx est tm2 ssse3 sdbg fma cx16 xtpr pdcm pcid sse4_1 sse4_2 x2apic movbe popcnt tsc_deadline_timer aes xsave avx f16c rdrand lahf_lm abm 3dnowprefetch cpuid_fault epb ssbd ibrs ibpb stibp ibrs_enhanced tpr_shadow flexpriority ept vpid ept_ad fsgsbase tsc_adjust bmi1 avx2 smep bmi2 erms invpcid rdseed adx smap clflushopt clwb intel_pt sha_ni xsaveopt xsavec xgetbv1 xsaves split_lock_detect user_shstk avx_vnni dtherm ida arat pln pts hwp hwp_notify hwp_act_window hwp_epp hwp_pkg_req hfi vnmi umip pku ospke waitpkg gfni vaes vpclmulqdq rdpid movdiri movdir64b fsrm md_clear serialize arch_lbr ibt flush_l1d arch_capabilities"
+BBBP,209,/proc/cpuinfo,"vmx flags	: vnmi preemption_timer posted_intr invvpid ept_x_only ept_ad ept_1gb flexpriority apicv tsc_offset vtpr mtf vapic ept vpid unrestricted_guest vapic_reg vid ple shadow_vmcs ept_violation_ve ept_mode_based_exec tsc_scaling usr_wait_pause"
+BBBP,210,/proc/cpuinfo,"bugs		: spectre_v1 spectre_v2 spec_store_bypass swapgs eibrs_pbrsb rfds bhi spectre_v2_user vmscape"
+BBBP,211,/proc/cpuinfo,"bogomips	: 4992.00"
+BBBP,212,/proc/cpuinfo,"clflush size	: 64"
+BBBP,213,/proc/cpuinfo,"cache_alignment	: 64"
+BBBP,214,/proc/cpuinfo,"address sizes	: 39 bits physical, 48 bits virtual"
+BBBP,215,/proc/cpuinfo,"power management:"
+BBBP,216,/proc/cpuinfo,""
+BBBP,217,/proc/cpuinfo,"processor	: 5"
+BBBP,218,/proc/cpuinfo,"vendor_id	: GenuineIntel"
+BBBP,219,/proc/cpuinfo,"cpu family	: 6"
+BBBP,220,/proc/cpuinfo,"model		: 154"
+BBBP,221,/proc/cpuinfo,"model name	: 12th Gen Intel(R) Core(TM) i5-12450H"
+BBBP,222,/proc/cpuinfo,"stepping	: 3"
+BBBP,223,/proc/cpuinfo,"microcode	: 0x43b"
+BBBP,224,/proc/cpuinfo,"cpu MHz		: 1197.122"
+BBBP,225,/proc/cpuinfo,"cache size	: 12288 KB"
+BBBP,226,/proc/cpuinfo,"physical id	: 0"
+BBBP,227,/proc/cpuinfo,"siblings	: 12"
+BBBP,228,/proc/cpuinfo,"core id		: 8"
+BBBP,229,/proc/cpuinfo,"cpu cores	: 8"
+BBBP,230,/proc/cpuinfo,"apicid		: 17"
+BBBP,231,/proc/cpuinfo,"initial apicid	: 17"
+BBBP,232,/proc/cpuinfo,"fpu		: yes"
+BBBP,233,/proc/cpuinfo,"fpu_exception	: yes"
+BBBP,234,/proc/cpuinfo,"cpuid level	: 32"
+BBBP,235,/proc/cpuinfo,"wp		: yes"
+BBBP,236,/proc/cpuinfo,"flags		: fpu vme de pse tsc msr pae mce cx8 apic sep mtrr pge mca cmov pat pse36 clflush dts acpi mmx fxsr sse sse2 ss ht tm pbe syscall nx pdpe1gb rdtscp lm constant_tsc art arch_perfmon pebs bts rep_good nopl xtopology nonstop_tsc cpuid aperfmperf tsc_known_freq pni pclmulqdq dtes64 monitor ds_cpl vmx smx est tm2 ssse3 sdbg fma cx16 xtpr pdcm pcid sse4_1 sse4_2 x2apic movbe popcnt tsc_deadline_timer aes xsave avx f16c rdrand lahf_lm abm 3dnowprefetch cpuid_fault epb ssbd ibrs ibpb stibp ibrs_enhanced tpr_shadow flexpriority ept vpid ept_ad fsgsbase tsc_adjust bmi1 avx2 smep bmi2 erms invpcid rdseed adx smap clflushopt clwb intel_pt sha_ni xsaveopt xsavec xgetbv1 xsaves split_lock_detect user_shstk avx_vnni dtherm ida arat pln pts hwp hwp_notify hwp_act_window hwp_epp hwp_pkg_req hfi vnmi umip pku ospke waitpkg gfni vaes vpclmulqdq rdpid movdiri movdir64b fsrm md_clear serialize arch_lbr ibt flush_l1d arch_capabilities"
+BBBP,237,/proc/cpuinfo,"vmx flags	: vnmi preemption_timer posted_intr invvpid ept_x_only ept_ad ept_1gb flexpriority apicv tsc_offset vtpr mtf vapic ept vpid unrestricted_guest vapic_reg vid ple shadow_vmcs ept_violation_ve ept_mode_based_exec tsc_scaling usr_wait_pause"
+BBBP,238,/proc/cpuinfo,"bugs		: spectre_v1 spectre_v2 spec_store_bypass swapgs eibrs_pbrsb rfds bhi spectre_v2_user vmscape"
+BBBP,239,/proc/cpuinfo,"bogomips	: 4992.00"
+BBBP,240,/proc/cpuinfo,"clflush size	: 64"
+BBBP,241,/proc/cpuinfo,"cache_alignment	: 64"
+BBBP,242,/proc/cpuinfo,"address sizes	: 39 bits physical, 48 bits virtual"
+BBBP,243,/proc/cpuinfo,"power management:"
+BBBP,244,/proc/cpuinfo,""
+BBBP,245,/proc/cpuinfo,"processor	: 6"
+BBBP,246,/proc/cpuinfo,"vendor_id	: GenuineIntel"
+BBBP,247,/proc/cpuinfo,"cpu family	: 6"
+BBBP,248,/proc/cpuinfo,"model		: 154"
+BBBP,249,/proc/cpuinfo,"model name	: 12th Gen Intel(R) Core(TM) i5-12450H"
+BBBP,250,/proc/cpuinfo,"stepping	: 3"
+BBBP,251,/proc/cpuinfo,"microcode	: 0x43b"
+BBBP,252,/proc/cpuinfo,"cpu MHz		: 1064.089"
+BBBP,253,/proc/cpuinfo,"cache size	: 12288 KB"
+BBBP,254,/proc/cpuinfo,"physical id	: 0"
+BBBP,255,/proc/cpuinfo,"siblings	: 12"
+BBBP,256,/proc/cpuinfo,"core id		: 12"
+BBBP,257,/proc/cpuinfo,"cpu cores	: 8"
+BBBP,258,/proc/cpuinfo,"apicid		: 24"
+BBBP,259,/proc/cpuinfo,"initial apicid	: 24"
+BBBP,260,/proc/cpuinfo,"fpu		: yes"
+BBBP,261,/proc/cpuinfo,"fpu_exception	: yes"
+BBBP,262,/proc/cpuinfo,"cpuid level	: 32"
+BBBP,263,/proc/cpuinfo,"wp		: yes"
+BBBP,264,/proc/cpuinfo,"flags		: fpu vme de pse tsc msr pae mce cx8 apic sep mtrr pge mca cmov pat pse36 clflush dts acpi mmx fxsr sse sse2 ss ht tm pbe syscall nx pdpe1gb rdtscp lm constant_tsc art arch_perfmon pebs bts rep_good nopl xtopology nonstop_tsc cpuid aperfmperf tsc_known_freq pni pclmulqdq dtes64 monitor ds_cpl vmx smx est tm2 ssse3 sdbg fma cx16 xtpr pdcm pcid sse4_1 sse4_2 x2apic movbe popcnt tsc_deadline_timer aes xsave avx f16c rdrand lahf_lm abm 3dnowprefetch cpuid_fault epb ssbd ibrs ibpb stibp ibrs_enhanced tpr_shadow flexpriority ept vpid ept_ad fsgsbase tsc_adjust bmi1 avx2 smep bmi2 erms invpcid rdseed adx smap clflushopt clwb intel_pt sha_ni xsaveopt xsavec xgetbv1 xsaves split_lock_detect user_shstk avx_vnni dtherm ida arat pln pts hwp hwp_notify hwp_act_window hwp_epp hwp_pkg_req hfi vnmi umip pku ospke waitpkg gfni vaes vpclmulqdq rdpid movdiri movdir64b fsrm md_clear serialize arch_lbr ibt flush_l1d arch_capabilities"
+BBBP,265,/proc/cpuinfo,"vmx flags	: vnmi preemption_timer posted_intr invvpid ept_x_only ept_ad ept_1gb flexpriority apicv tsc_offset vtpr mtf vapic ept vpid unrestricted_guest vapic_reg vid ple shadow_vmcs ept_violation_ve ept_mode_based_exec tsc_scaling usr_wait_pause"
+BBBP,266,/proc/cpuinfo,"bugs		: spectre_v1 spectre_v2 spec_store_bypass swapgs eibrs_pbrsb rfds bhi spectre_v2_user vmscape"
+BBBP,267,/proc/cpuinfo,"bogomips	: 4992.00"
+BBBP,268,/proc/cpuinfo,"clflush size	: 64"
+BBBP,269,/proc/cpuinfo,"cache_alignment	: 64"
+BBBP,270,/proc/cpuinfo,"address sizes	: 39 bits physical, 48 bits virtual"
+BBBP,271,/proc/cpuinfo,"power management:"
+BBBP,272,/proc/cpuinfo,""
+BBBP,273,/proc/cpuinfo,"processor	: 7"
+BBBP,274,/proc/cpuinfo,"vendor_id	: GenuineIntel"
+BBBP,275,/proc/cpuinfo,"cpu family	: 6"
+BBBP,276,/proc/cpuinfo,"model		: 154"
+BBBP,277,/proc/cpuinfo,"model name	: 12th Gen Intel(R) Core(TM) i5-12450H"
+BBBP,278,/proc/cpuinfo,"stepping	: 3"
+BBBP,279,/proc/cpuinfo,"microcode	: 0x43b"
+BBBP,280,/proc/cpuinfo,"cpu MHz		: 1106.705"
+BBBP,281,/proc/cpuinfo,"cache size	: 12288 KB"
+BBBP,282,/proc/cpuinfo,"physical id	: 0"
+BBBP,283,/proc/cpuinfo,"siblings	: 12"
+BBBP,284,/proc/cpuinfo,"core id		: 12"
+BBBP,285,/proc/cpuinfo,"cpu cores	: 8"
+BBBP,286,/proc/cpuinfo,"apicid		: 25"
+BBBP,287,/proc/cpuinfo,"initial apicid	: 25"
+BBBP,288,/proc/cpuinfo,"fpu		: yes"
+BBBP,289,/proc/cpuinfo,"fpu_exception	: yes"
+BBBP,290,/proc/cpuinfo,"cpuid level	: 32"
+BBBP,291,/proc/cpuinfo,"wp		: yes"
+BBBP,292,/proc/cpuinfo,"flags		: fpu vme de pse tsc msr pae mce cx8 apic sep mtrr pge mca cmov pat pse36 clflush dts acpi mmx fxsr sse sse2 ss ht tm pbe syscall nx pdpe1gb rdtscp lm constant_tsc art arch_perfmon pebs bts rep_good nopl xtopology nonstop_tsc cpuid aperfmperf tsc_known_freq pni pclmulqdq dtes64 monitor ds_cpl vmx smx est tm2 ssse3 sdbg fma cx16 xtpr pdcm pcid sse4_1 sse4_2 x2apic movbe popcnt tsc_deadline_timer aes xsave avx f16c rdrand lahf_lm abm 3dnowprefetch cpuid_fault epb ssbd ibrs ibpb stibp ibrs_enhanced tpr_shadow flexpriority ept vpid ept_ad fsgsbase tsc_adjust bmi1 avx2 smep bmi2 erms invpcid rdseed adx smap clflushopt clwb intel_pt sha_ni xsaveopt xsavec xgetbv1 xsaves split_lock_detect user_shstk avx_vnni dtherm ida arat pln pts hwp hwp_notify hwp_act_window hwp_epp hwp_pkg_req hfi vnmi umip pku ospke waitpkg gfni vaes vpclmulqdq rdpid movdiri movdir64b fsrm md_clear serialize arch_lbr ibt flush_l1d arch_capabilities"
+BBBP,293,/proc/cpuinfo,"vmx flags	: vnmi preemption_timer posted_intr invvpid ept_x_only ept_ad ept_1gb flexpriority apicv tsc_offset vtpr mtf vapic ept vpid unrestricted_guest vapic_reg vid ple shadow_vmcs ept_violation_ve ept_mode_based_exec tsc_scaling usr_wait_pause"
+BBBP,294,/proc/cpuinfo,"bugs		: spectre_v1 spectre_v2 spec_store_bypass swapgs eibrs_pbrsb rfds bhi spectre_v2_user vmscape"
+BBBP,295,/proc/cpuinfo,"bogomips	: 4992.00"
+BBBP,296,/proc/cpuinfo,"clflush size	: 64"
+BBBP,297,/proc/cpuinfo,"cache_alignment	: 64"
+BBBP,298,/proc/cpuinfo,"address sizes	: 39 bits physical, 48 bits virtual"
+BBBP,299,/proc/cpuinfo,"power management:"
+BBBP,300,/proc/cpuinfo,""
+BBBP,301,/proc/cpuinfo,"processor	: 8"
+BBBP,302,/proc/cpuinfo,"vendor_id	: GenuineIntel"
+BBBP,303,/proc/cpuinfo,"cpu family	: 6"
+BBBP,304,/proc/cpuinfo,"model		: 154"
+BBBP,305,/proc/cpuinfo,"model name	: 12th Gen Intel(R) Core(TM) i5-12450H"
+BBBP,306,/proc/cpuinfo,"stepping	: 3"
+BBBP,307,/proc/cpuinfo,"microcode	: 0x43b"
+BBBP,308,/proc/cpuinfo,"cpu MHz		: 901.190"
+BBBP,309,/proc/cpuinfo,"cache size	: 12288 KB"
+BBBP,310,/proc/cpuinfo,"physical id	: 0"
+BBBP,311,/proc/cpuinfo,"siblings	: 12"
+BBBP,312,/proc/cpuinfo,"core id		: 20"
+BBBP,313,/proc/cpuinfo,"cpu cores	: 8"
+BBBP,314,/proc/cpuinfo,"apicid		: 40"
+BBBP,315,/proc/cpuinfo,"initial apicid	: 40"
+BBBP,316,/proc/cpuinfo,"fpu		: yes"
+BBBP,317,/proc/cpuinfo,"fpu_exception	: yes"
+BBBP,318,/proc/cpuinfo,"cpuid level	: 32"
+BBBP,319,/proc/cpuinfo,"wp		: yes"
+BBBP,320,/proc/cpuinfo,"flags		: fpu vme de pse tsc msr pae mce cx8 apic sep mtrr pge mca cmov pat pse36 clflush dts acpi mmx fxsr sse sse2 ss ht tm pbe syscall nx pdpe1gb rdtscp lm constant_tsc art arch_perfmon pebs bts rep_good nopl xtopology nonstop_tsc cpuid aperfmperf tsc_known_freq pni pclmulqdq dtes64 monitor ds_cpl vmx smx est tm2 ssse3 sdbg fma cx16 xtpr pdcm pcid sse4_1 sse4_2 x2apic movbe popcnt tsc_deadline_timer aes xsave avx f16c rdrand lahf_lm abm 3dnowprefetch cpuid_fault epb ssbd ibrs ibpb stibp ibrs_enhanced tpr_shadow flexpriority ept vpid ept_ad fsgsbase tsc_adjust bmi1 avx2 smep bmi2 erms invpcid rdseed adx smap clflushopt clwb intel_pt sha_ni xsaveopt xsavec xgetbv1 xsaves split_lock_detect user_shstk avx_vnni dtherm ida arat pln pts hwp hwp_notify hwp_act_window hwp_epp hwp_pkg_req hfi vnmi umip pku ospke waitpkg gfni vaes vpclmulqdq rdpid movdiri movdir64b fsrm md_clear serialize arch_lbr ibt flush_l1d arch_capabilities"
+BBBP,321,/proc/cpuinfo,"vmx flags	: vnmi preemption_timer posted_intr invvpid ept_x_only ept_ad ept_1gb flexpriority apicv tsc_offset vtpr mtf vapic ept vpid unrestricted_guest vapic_reg vid ple shadow_vmcs ept_violation_ve ept_mode_based_exec tsc_scaling usr_wait_pause"
+BBBP,322,/proc/cpuinfo,"bugs		: spectre_v1 spectre_v2 spec_store_bypass swapgs eibrs_pbrsb rfds bhi spectre_v2_user vmscape"
+BBBP,323,/proc/cpuinfo,"bogomips	: 4992.00"
+BBBP,324,/proc/cpuinfo,"clflush size	: 64"
+BBBP,325,/proc/cpuinfo,"cache_alignment	: 64"
+BBBP,326,/proc/cpuinfo,"address sizes	: 39 bits physical, 48 bits virtual"
+BBBP,327,/proc/cpuinfo,"power management:"
+BBBP,328,/proc/cpuinfo,""
+BBBP,329,/proc/cpuinfo,"processor	: 9"
+BBBP,330,/proc/cpuinfo,"vendor_id	: GenuineIntel"
+BBBP,331,/proc/cpuinfo,"cpu family	: 6"
+BBBP,332,/proc/cpuinfo,"model		: 154"
+BBBP,333,/proc/cpuinfo,"model name	: 12th Gen Intel(R) Core(TM) i5-12450H"
+BBBP,334,/proc/cpuinfo,"stepping	: 3"
+BBBP,335,/proc/cpuinfo,"microcode	: 0x43b"
+BBBP,336,/proc/cpuinfo,"cpu MHz		: 900.058"
+BBBP,337,/proc/cpuinfo,"cache size	: 12288 KB"
+BBBP,338,/proc/cpuinfo,"physical id	: 0"
+BBBP,339,/proc/cpuinfo,"siblings	: 12"
+BBBP,340,/proc/cpuinfo,"core id		: 21"
+BBBP,341,/proc/cpuinfo,"cpu cores	: 8"
+BBBP,342,/proc/cpuinfo,"apicid		: 42"
+BBBP,343,/proc/cpuinfo,"initial apicid	: 42"
+BBBP,344,/proc/cpuinfo,"fpu		: yes"
+BBBP,345,/proc/cpuinfo,"fpu_exception	: yes"
+BBBP,346,/proc/cpuinfo,"cpuid level	: 32"
+BBBP,347,/proc/cpuinfo,"wp		: yes"
+BBBP,348,/proc/cpuinfo,"flags		: fpu vme de pse tsc msr pae mce cx8 apic sep mtrr pge mca cmov pat pse36 clflush dts acpi mmx fxsr sse sse2 ss ht tm pbe syscall nx pdpe1gb rdtscp lm constant_tsc art arch_perfmon pebs bts rep_good nopl xtopology nonstop_tsc cpuid aperfmperf tsc_known_freq pni pclmulqdq dtes64 monitor ds_cpl vmx smx est tm2 ssse3 sdbg fma cx16 xtpr pdcm pcid sse4_1 sse4_2 x2apic movbe popcnt tsc_deadline_timer aes xsave avx f16c rdrand lahf_lm abm 3dnowprefetch cpuid_fault epb ssbd ibrs ibpb stibp ibrs_enhanced tpr_shadow flexpriority ept vpid ept_ad fsgsbase tsc_adjust bmi1 avx2 smep bmi2 erms invpcid rdseed adx smap clflushopt clwb intel_pt sha_ni xsaveopt xsavec xgetbv1 xsaves split_lock_detect user_shstk avx_vnni dtherm ida arat pln pts hwp hwp_notify hwp_act_window hwp_epp hwp_pkg_req hfi vnmi umip pku ospke waitpkg gfni vaes vpclmulqdq rdpid movdiri movdir64b fsrm md_clear serialize arch_lbr ibt flush_l1d arch_capabilities"
+BBBP,349,/proc/cpuinfo,"vmx flags	: vnmi preemption_timer posted_intr invvpid ept_x_only ept_ad ept_1gb flexpriority apicv tsc_offset vtpr mtf vapic ept vpid unrestricted_guest vapic_reg vid ple shadow_vmcs ept_violation_ve ept_mode_based_exec tsc_scaling usr_wait_pause"
+BBBP,350,/proc/cpuinfo,"bugs		: spectre_v1 spectre_v2 spec_store_bypass swapgs eibrs_pbrsb rfds bhi spectre_v2_user vmscape"
+BBBP,351,/proc/cpuinfo,"bogomips	: 4992.00"
+BBBP,352,/proc/cpuinfo,"clflush size	: 64"
+BBBP,353,/proc/cpuinfo,"cache_alignment	: 64"
+BBBP,354,/proc/cpuinfo,"address sizes	: 39 bits physical, 48 bits virtual"
+BBBP,355,/proc/cpuinfo,"power management:"
+BBBP,356,/proc/cpuinfo,""
+BBBP,357,/proc/cpuinfo,"processor	: 10"
+BBBP,358,/proc/cpuinfo,"vendor_id	: GenuineIntel"
+BBBP,359,/proc/cpuinfo,"cpu family	: 6"
+BBBP,360,/proc/cpuinfo,"model		: 154"
+BBBP,361,/proc/cpuinfo,"model name	: 12th Gen Intel(R) Core(TM) i5-12450H"
+BBBP,362,/proc/cpuinfo,"stepping	: 3"
+BBBP,363,/proc/cpuinfo,"microcode	: 0x43b"
+BBBP,364,/proc/cpuinfo,"cpu MHz		: 900.017"
+BBBP,365,/proc/cpuinfo,"cache size	: 12288 KB"
+BBBP,366,/proc/cpuinfo,"physical id	: 0"
+BBBP,367,/proc/cpuinfo,"siblings	: 12"
+BBBP,368,/proc/cpuinfo,"core id		: 22"
+BBBP,369,/proc/cpuinfo,"cpu cores	: 8"
+BBBP,370,/proc/cpuinfo,"apicid		: 44"
+BBBP,371,/proc/cpuinfo,"initial apicid	: 44"
+BBBP,372,/proc/cpuinfo,"fpu		: yes"
+BBBP,373,/proc/cpuinfo,"fpu_exception	: yes"
+BBBP,374,/proc/cpuinfo,"cpuid level	: 32"
+BBBP,375,/proc/cpuinfo,"wp		: yes"
+BBBP,376,/proc/cpuinfo,"flags		: fpu vme de pse tsc msr pae mce cx8 apic sep mtrr pge mca cmov pat pse36 clflush dts acpi mmx fxsr sse sse2 ss ht tm pbe syscall nx pdpe1gb rdtscp lm constant_tsc art arch_perfmon pebs bts rep_good nopl xtopology nonstop_tsc cpuid aperfmperf tsc_known_freq pni pclmulqdq dtes64 monitor ds_cpl vmx smx est tm2 ssse3 sdbg fma cx16 xtpr pdcm pcid sse4_1 sse4_2 x2apic movbe popcnt tsc_deadline_timer aes xsave avx f16c rdrand lahf_lm abm 3dnowprefetch cpuid_fault epb ssbd ibrs ibpb stibp ibrs_enhanced tpr_shadow flexpriority ept vpid ept_ad fsgsbase tsc_adjust bmi1 avx2 smep bmi2 erms invpcid rdseed adx smap clflushopt clwb intel_pt sha_ni xsaveopt xsavec xgetbv1 xsaves split_lock_detect user_shstk avx_vnni dtherm ida arat pln pts hwp hwp_notify hwp_act_window hwp_epp hwp_pkg_req hfi vnmi umip pku ospke waitpkg gfni vaes vpclmulqdq rdpid movdiri movdir64b fsrm md_clear serialize arch_lbr ibt flush_l1d arch_capabilities"
+BBBP,377,/proc/cpuinfo,"vmx flags	: vnmi preemption_timer posted_intr invvpid ept_x_only ept_ad ept_1gb flexpriority apicv tsc_offset vtpr mtf vapic ept vpid unrestricted_guest vapic_reg vid ple shadow_vmcs ept_violation_ve ept_mode_based_exec tsc_scaling usr_wait_pause"
+BBBP,378,/proc/cpuinfo,"bugs		: spectre_v1 spectre_v2 spec_store_bypass swapgs eibrs_pbrsb rfds bhi spectre_v2_user vmscape"
+BBBP,379,/proc/cpuinfo,"bogomips	: 4992.00"
+BBBP,380,/proc/cpuinfo,"clflush size	: 64"
+BBBP,381,/proc/cpuinfo,"cache_alignment	: 64"
+BBBP,382,/proc/cpuinfo,"address sizes	: 39 bits physical, 48 bits virtual"
+BBBP,383,/proc/cpuinfo,"power management:"
+BBBP,384,/proc/cpuinfo,""
+BBBP,385,/proc/cpuinfo,"processor	: 11"
+BBBP,386,/proc/cpuinfo,"vendor_id	: GenuineIntel"
+BBBP,387,/proc/cpuinfo,"cpu family	: 6"
+BBBP,388,/proc/cpuinfo,"model		: 154"
+BBBP,389,/proc/cpuinfo,"model name	: 12th Gen Intel(R) Core(TM) i5-12450H"
+BBBP,390,/proc/cpuinfo,"stepping	: 3"
+BBBP,391,/proc/cpuinfo,"microcode	: 0x43b"
+BBBP,392,/proc/cpuinfo,"cpu MHz		: 899.789"
+BBBP,393,/proc/cpuinfo,"cache size	: 12288 KB"
+BBBP,394,/proc/cpuinfo,"physical id	: 0"
+BBBP,395,/proc/cpuinfo,"siblings	: 12"
+BBBP,396,/proc/cpuinfo,"core id		: 23"
+BBBP,397,/proc/cpuinfo,"cpu cores	: 8"
+BBBP,398,/proc/cpuinfo,"apicid		: 46"
+BBBP,399,/proc/cpuinfo,"initial apicid	: 46"
+BBBP,400,/proc/cpuinfo,"fpu		: yes"
+BBBP,401,/proc/cpuinfo,"fpu_exception	: yes"
+BBBP,402,/proc/cpuinfo,"cpuid level	: 32"
+BBBP,403,/proc/cpuinfo,"wp		: yes"
+BBBP,404,/proc/cpuinfo,"flags		: fpu vme de pse tsc msr pae mce cx8 apic sep mtrr pge mca cmov pat pse36 clflush dts acpi mmx fxsr sse sse2 ss ht tm pbe syscall nx pdpe1gb rdtscp lm constant_tsc art arch_perfmon pebs bts rep_good nopl xtopology nonstop_tsc cpuid aperfmperf tsc_known_freq pni pclmulqdq dtes64 monitor ds_cpl vmx smx est tm2 ssse3 sdbg fma cx16 xtpr pdcm pcid sse4_1 sse4_2 x2apic movbe popcnt tsc_deadline_timer aes xsave avx f16c rdrand lahf_lm abm 3dnowprefetch cpuid_fault epb ssbd ibrs ibpb stibp ibrs_enhanced tpr_shadow flexpriority ept vpid ept_ad fsgsbase tsc_adjust bmi1 avx2 smep bmi2 erms invpcid rdseed adx smap clflushopt clwb intel_pt sha_ni xsaveopt xsavec xgetbv1 xsaves split_lock_detect user_shstk avx_vnni dtherm ida arat pln pts hwp hwp_notify hwp_act_window hwp_epp hwp_pkg_req hfi vnmi umip pku ospke waitpkg gfni vaes vpclmulqdq rdpid movdiri movdir64b fsrm md_clear serialize arch_lbr ibt flush_l1d arch_capabilities"
+BBBP,405,/proc/cpuinfo,"vmx flags	: vnmi preemption_timer posted_intr invvpid ept_x_only ept_ad ept_1gb flexpriority apicv tsc_offset vtpr mtf vapic ept vpid unrestricted_guest vapic_reg vid ple shadow_vmcs ept_violation_ve ept_mode_based_exec tsc_scaling usr_wait_pause"
+BBBP,406,/proc/cpuinfo,"bugs		: spectre_v1 spectre_v2 spec_store_bypass swapgs eibrs_pbrsb rfds bhi spectre_v2_user vmscape"
+BBBP,407,/proc/cpuinfo,"bogomips	: 4992.00"
+BBBP,408,/proc/cpuinfo,"clflush size	: 64"
+BBBP,409,/proc/cpuinfo,"cache_alignment	: 64"
+BBBP,410,/proc/cpuinfo,"address sizes	: 39 bits physical, 48 bits virtual"
+BBBP,411,/proc/cpuinfo,"power management:"
+BBBP,412,/proc/cpuinfo,""
+BBBP,413,/proc/meminfo
+BBBP,414,/proc/meminfo,"MemTotal:       16062720 kB"
+BBBP,415,/proc/meminfo,"MemFree:          245144 kB"
+BBBP,416,/proc/meminfo,"MemAvailable:    6529540 kB"
+BBBP,417,/proc/meminfo,"Buffers:          121688 kB"
+BBBP,418,/proc/meminfo,"Cached:          6966452 kB"
+BBBP,419,/proc/meminfo,"SwapCached:           20 kB"
+BBBP,420,/proc/meminfo,"Active:          3130592 kB"
+BBBP,421,/proc/meminfo,"Inactive:       10750320 kB"
+BBBP,422,/proc/meminfo,"Active(anon):    1687336 kB"
+BBBP,423,/proc/meminfo,"Inactive(anon):  5991856 kB"
+BBBP,424,/proc/meminfo,"Active(file):    1443256 kB"
+BBBP,425,/proc/meminfo,"Inactive(file):  4758464 kB"
+BBBP,426,/proc/meminfo,"Unevictable:      256800 kB"
+BBBP,427,/proc/meminfo,"Mlocked:              48 kB"
+BBBP,428,/proc/meminfo,"SwapTotal:       2097148 kB"
+BBBP,429,/proc/meminfo,"SwapFree:        2097128 kB"
+BBBP,430,/proc/meminfo,"Zswap:                 0 kB"
+BBBP,431,/proc/meminfo,"Zswapped:              0 kB"
+BBBP,432,/proc/meminfo,"Dirty:              9748 kB"
+BBBP,433,/proc/meminfo,"Writeback:             0 kB"
+BBBP,434,/proc/meminfo,"AnonPages:       7050716 kB"
+BBBP,435,/proc/meminfo,"Mapped:          2879756 kB"
+BBBP,436,/proc/meminfo,"Shmem:            885784 kB"
+BBBP,437,/proc/meminfo,"KReclaimable:     433432 kB"
+BBBP,438,/proc/meminfo,"Slab:             750652 kB"
+BBBP,439,/proc/meminfo,"SReclaimable:     432988 kB"
+BBBP,440,/proc/meminfo,"SUnreclaim:       317664 kB"
+BBBP,441,/proc/meminfo,"KernelStack:       52244 kB"
+BBBP,442,/proc/meminfo,"PageTables:       117224 kB"
+BBBP,443,/proc/meminfo,"SecPageTables:      5856 kB"
+BBBP,444,/proc/meminfo,"NFS_Unstable:          0 kB"
+BBBP,445,/proc/meminfo,"Bounce:                0 kB"
+BBBP,446,/proc/meminfo,"WritebackTmp:          0 kB"
+BBBP,447,/proc/meminfo,"CommitLimit:    10128508 kB"
+BBBP,448,/proc/meminfo,"Committed_AS:   47533216 kB"
+BBBP,449,/proc/meminfo,"VmallocTotal:   34359738367 kB"
+BBBP,450,/proc/meminfo,"VmallocUsed:      146980 kB"
+BBBP,451,/proc/meminfo,"VmallocChunk:          0 kB"
+BBBP,452,/proc/meminfo,"Percpu:            15024 kB"
+BBBP,453,/proc/meminfo,"HardwareCorrupted:     0 kB"
+BBBP,454,/proc/meminfo,"AnonHugePages:         0 kB"
+BBBP,455,/proc/meminfo,"ShmemHugePages:   528384 kB"
+BBBP,456,/proc/meminfo,"ShmemPmdMapped:        0 kB"
+BBBP,457,/proc/meminfo,"FileHugePages:      8192 kB"
+BBBP,458,/proc/meminfo,"FilePmdMapped:      2048 kB"
+BBBP,459,/proc/meminfo,"CmaTotal:              0 kB"
+BBBP,460,/proc/meminfo,"CmaFree:           89480 kB"
+BBBP,461,/proc/meminfo,"Unaccepted:            0 kB"
+BBBP,462,/proc/meminfo,"Balloon:               0 kB"
+BBBP,463,/proc/meminfo,"GPUActive:             0 kB"
+BBBP,464,/proc/meminfo,"GPUReclaim:            0 kB"
+BBBP,465,/proc/meminfo,"HugePages_Total:       0"
+BBBP,466,/proc/meminfo,"HugePages_Free:        0"
+BBBP,467,/proc/meminfo,"HugePages_Rsvd:        0"
+BBBP,468,/proc/meminfo,"HugePages_Surp:        0"
+BBBP,469,/proc/meminfo,"Hugepagesize:       2048 kB"
+BBBP,470,/proc/meminfo,"Hugetlb:               0 kB"
+BBBP,471,/proc/meminfo,"DirectMap4k:     1105020 kB"
+BBBP,472,/proc/meminfo,"DirectMap2M:    14315520 kB"
+BBBP,473,/proc/meminfo,"DirectMap1G:     2097152 kB"
+BBBP,474,/proc/stat
+BBBP,475,/proc/stat,"cpu  1184486 1 348791 3741662 27496 0 14845 0 0 0"
+BBBP,476,/proc/stat,"cpu0 97150 0 28372 298697 2228 0 852 0 0 0"
+BBBP,477,/proc/stat,"cpu1 89107 0 24168 323657 2367 0 619 0 0 0"
+BBBP,478,/proc/stat,"cpu2 102978 0 29840 304706 3157 0 2121 0 0 0"
+BBBP,479,/proc/stat,"cpu3 88427 0 21159 339261 1767 0 1662 0 0 0"
+BBBP,480,/proc/stat,"cpu4 109795 0 30678 299341 2866 0 1098 0 0 0"
+BBBP,481,/proc/stat,"cpu5 88838 0 20480 343745 1577 0 464 0 0 0"
+BBBP,482,/proc/stat,"cpu6 113389 0 31122 297252 2630 0 997 0 0 0"
+BBBP,483,/proc/stat,"cpu7 88379 0 19328 341478 1258 0 1479 0 0 0"
+BBBP,484,/proc/stat,"cpu8 101981 0 39448 288804 2632 0 3228 0 0 0"
+BBBP,485,/proc/stat,"cpu9 101375 0 36354 297841 2565 0 831 0 0 0"
+BBBP,486,/proc/stat,"cpu10 101145 0 34695 302047 2307 0 771 0 0 0"
+BBBP,487,/proc/stat,"cpu11 101917 0 33142 304827 2135 0 718 0 0 0"
+BBBP,488,/proc/stat,"intr 70818294 0 4766 0 0 0 0 0 0 0 4997 0 0 140 0 152525 0 0 190 0 0 0 0 0 0 0 0 0 1569144 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 39 1 1 0 1 385521 0 0 0 0 0 0 0 0 152525 91 91 235 126 69 62 52 115 149 23 183 366 52 293 39591 30769 27886 29871 31684 33214 35860 48397 21032 21512 19430 20908 23 0 77 423828 623 938 1158 756 616 404 608 242732 1712 728 510 1160 2 1187615 3266 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 "
+BBBP,489,/proc/stat,"0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0"
+BBBP,490,/proc/stat,"ctxt 128257258"
+BBBP,491,/proc/stat,"btime 1796032302"
+BBBP,492,/proc/stat,"processes 142925"
+BBBP,493,/proc/stat,"procs_running 4"
+BBBP,494,/proc/stat,"procs_blocked 0"
+BBBP,495,/proc/stat,"softirq 27593541 380093 1805560 28 2016646 196 0 11218 12536670 10 10843120"
+BBBP,496,/proc/version
+BBBP,497,/proc/version,"Linux version 7.0.0-38-generic (buildd@lcy02-amd64-063) (x86_64-linux-gnu-gcc-13 (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0, GNU ld (GNU Binutils for Ubuntu) 2.42) #38~24.04.4-Ubuntu SMP PREEMPT_DYNAMIC Mon Sep 14 16:37:11 UTC 2"
+BBBP,498,/proc/net/dev
+BBBP,499,/proc/net/dev,"Inter-|   Receive                                                |  Transmit"
+BBBP,500,/proc/net/dev," face |bytes    packets errs drop fifo frame compressed multicast|bytes    packets errs drop fifo colls carrier compressed"
+BBBP,501,/proc/net/dev,"    lo:       0       0    0    0    0     0          0         0        0       0    0    0    0     0       0          0"
+BBBP,502,/proc/net/dev,"  eth0:    3654      25    0    0    0     0          0         0      126       3    0    0    0     0       0          0"
+BBBP,503,/proc/diskinfo
+BBBP,504,/proc/diskstats
+BBBP,505,/proc/diskstats,"   7       0 loop0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0"
+BBBP,506,/proc/diskstats,"   7       1 loop1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0"
+BBBP,507,/proc/diskstats,"   7       2 loop2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0"
+BBBP,508,/proc/diskstats,"   7       3 loop3 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0"
+BBBP,509,/proc/diskstats,"   7       4 loop4 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0"
+BBBP,510,/proc/diskstats,"   7       5 loop5 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0"
+BBBP,511,/proc/diskstats,"   7       6 loop6 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0"
+BBBP,512,/proc/diskstats,"   7       7 loop7 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0"
+BBBP,513,/proc/diskstats," 259       0 nvme0n1 1806 0 49650 198 4 0 4 0 0 83 198 0 0 0 0 0 0"
+BBBP,514,/proc/diskstats," 259       1 nvme0n1p1 121 0 3176 24 0 0 0 0 0 22 24 0 0 0 0 0 0"
+BBBP,515,/proc/diskstats," 259       2 nvme0n1p2 161 0 10696 17 0 0 0 0 0 16 17 0 0 0 0 0 0"
+BBBP,516,/proc/diskstats," 259       3 nvme0n1p3 1230 0 19898 117 4 0 4 0 0 55 117 0 0 0 0 0 0"
+BBBP,517,/proc/diskstats," 259       4 nvme0n1p4 161 0 10696 23 0 0 0 0 0 19 23 0 0 0 0 0 0"
+BBBP,518,/proc/diskstats," 259       5 nvme1n1 123107 23426 12018824 22552 274233 343187 25949106 1451008 0 70380 1489792 0 0 0 0 34939 16231"
+BBBP,519,/proc/diskstats," 259       6 nvme1n1p1 126 0 3206 12 0 0 0 0 0 11 12 0 0 0 0 0 0"
+BBBP,520,/proc/diskstats," 259       7 nvme1n1p2 268 23 13456 47 2 0 2 0 0 35 47 0 0 0 0 0 0"
+BBBP,521,/proc/diskstats," 259       8 nvme1n1p3 122613 23403 11999338 22484 274231 343187 25949104 1451008 0 76430 1473492 0 0 0 0 0 0"
+BBBP,522,/sbin/multipath
+BBBP,523,/dev/mapper
+BBBP,524,/dev/mapper,"total 0"
+BBBP,525,/dev/mapper,"crw------- 1 root root 10, 236 Nov 30 11:09 control"
+BBBP,526,/dev/mpath
+BBBP,527,/dev/dm-*
+BBBP,528,/dev/md*
+BBBP,529,/dev/sd*
+BBBP,530,/proc/partitions
+BBBP,531,/proc/partitions,"major minor  #blocks  name"
+BBBP,532,/proc/partitions,""
+BBBP,533,/proc/partitions," 259        0  976762584 nvme0n1"
+BBBP,534,/proc/partitions," 259        1      16384 nvme0n1p1"
+BBBP,535,/proc/partitions," 259        2  975305728 nvme0n1p2"
+BBBP,536,/proc/partitions," 259        3     512000 nvme0n1p3"
+BBBP,537,/proc/partitions," 259        4     925696 nvme0n1p4"
+BBBP,538,/proc/partitions," 259        5  500107608 nvme1n1"
+BBBP,539,/proc/partitions," 259        6      16367 nvme1n1p1"
+BBBP,540,/proc/partitions," 259        7     525312 nvme1n1p2"
+BBBP,541,/proc/partitions," 259        8  499565568 nvme1n1p3"
+BBBP,542,/proc/1/stat
+BBBP,543,/proc/1/stat,"1 (bash) S 0 1 1 0 -1 4194560 1988 2197 47 100 3 5 4 7 20 0 1 0 467913 4169728 566 18446744073709551615 98592257019904 98592257809309 140730821088448 0 0 0 65536 4 65538 1 0 0 17 2 0 0 0 0 0 98592258042608 98592258090852 98592591515648 140730821095263 140730821095303 140730821095303 140730821095402 0"
+BBBP,544,/proc/net/rpc/nfs
+BBBP,545,/proc/net/rpc/nfsd
+BBBP,546,/proc/modules
+BBBP,547,/proc/modules,"tcp_diag 20480 0 - Live 0xffffffffc3690000"
+BBBP,548,/proc/modules,"inet_diag 20480 1 tcp_diag, Live 0xffffffffc368e000"
+BBBP,549,/proc/modules,"ccm 20480 6 - Live 0xffffffffc368c000"
+BBBP,550,/proc/modules,"ipt_REJECT 12288 0 - Live 0xffffffffc368b000"
+BBBP,551,/proc/modules,"nf_reject_ipv4 12288 1 ipt_REJECT, Live 0xffffffffc368a000"
+BBBP,552,/proc/modules,"nfnetlink_queue 32768 1 - Live 0xffffffffc3686000"
+BBBP,553,/proc/modules,"nft_queue 12288 8 - Live 0xffffffffc3685000"
+BBBP,554,/proc/modules,"nft_ct 28672 1 - Live 0xffffffffc3682000"
+BBBP,555,/proc/modules,"xt_statistic 12288 3 - Live 0xffffffffc3681000"
+BBBP,556,/proc/modules,"xt_mark 12288 4 - Live 0xffffffffc3680000"
+BBBP,557,/proc/modules,"xt_nfacct 12288 17 - Live 0xffffffffc367f000"
+BBBP,558,/proc/modules,"nfnetlink_acct 16384 18 xt_nfacct, Live 0xffffffffc367e000"
+BBBP,559,/proc/modules,"xt_comment 12288 215 - Live 0xffffffffc367d000"
+BBBP,560,/proc/modules,"veth 45056 0 - Live 0xffffffffc3678000"
+BBBP,561,/proc/modules,"nf_conntrack_netlink 57344 0 - Live 0xffffffffc3670000"
+BBBP,562,/proc/modules,"xt_nat 12288 94 - Live 0xffffffffc366f000"
+BBBP,563,/proc/modules,"xt_tcpudp 16384 28 - Live 0xffffffffc366e000"
+BBBP,564,/proc/modules,"xt_conntrack 12288 23 - Live 0xffffffffc3633000"
+BBBP,565,/proc/modules,"xt_MASQUERADE 16384 7 - Live 0xffffffffc3631000"
+BBBP,566,/proc/modules,"bridge 421888 0 - Live 0xffffffffc3635000"
+BBBP,567,/proc/modules,"stp 12288 1 bridge, Live 0xffffffffc3634000"
+BBBP,568,/proc/modules,"llc 16384 2 bridge,stp, Live 0xffffffffc3632000"
+BBBP,569,/proc/modules,"xfrm_user 65536 1 - Live 0xffffffffc3628000"
+BBBP,570,/proc/modules,"xfrm_algo 16384 1 xfrm_user, Live 0xffffffffc31e5000"
+BBBP,571,/proc/modules,"xt_set 20480 0 - Live 0xffffffffc3626000"
+BBBP,572,/proc/modules,"ip_set 61440 1 xt_set, Live 0xffffffffc3620000"
+BBBP,573,/proc/modules,"nft_chain_nat 12288 17 - Live 0xffffffffc31e2000"
+BBBP,574,/proc/modules,"nf_nat 61440 3 xt_nat,xt_MASQUERADE,nft_chain_nat, Live 0xffffffffc31fa000"
+BBBP,575,/proc/modules,"nf_conntrack 196608 6 nft_ct,nf_conntrack_netlink,xt_nat,xt_conntrack,xt_MASQUERADE,nf_nat, Live 0xffffffffc31e6000"
+BBBP,576,/proc/modules,"nf_defrag_ipv6 24576 1 nf_conntrack, Live 0xffffffffc31e3000"
+BBBP,577,/proc/modules,"nf_defrag_ipv4 12288 1 nf_conntrack, Live 0xffffffffc31e0000"
+BBBP,578,/proc/modules,"xt_addrtype 12288 7 - Live 0xffffffffc31e1000"
+BBBP,579,/proc/modules,"nft_compat 20480 398 - Live 0xffffffffc31de000"
+BBBP,580,/proc/modules,"nf_tables 389120 3079 nft_queue,nft_ct,nft_chain_nat,nft_compat, Live 0xffffffffc31a4000"
+BBBP,581,/proc/modules,"rfcomm 102400 16 - Live 0xffffffffc319a000"
+BBBP,582,/proc/modules,"snd_seq_dummy 12288 0 - Live 0xffffffffc3197000"
+BBBP,583,/proc/modules,"snd_hrtimer 12288 1 - Live 0xffffffffc3193000"
+BBBP,584,/proc/modules,"snd_ctl_led 24576 0 - Live 0xffffffffc3198000"
+BBBP,585,/proc/modules,"snd_soc_skl_hda_dsp 16384 4 - Live 0xffffffffc3196000"
+BBBP,586,/proc/modules,"snd_soc_intel_sof_board_helpers 28672 1 snd_soc_skl_hda_dsp, Live 0xffffffffc3194000"
+BBBP,587,/proc/modules,"snd_sof_probes 28672 0 - Live 0xffffffffc3191000"
+BBBP,588,/proc/modules,"snd_soc_intel_hda_dsp_common 16384 1 snd_soc_intel_sof_board_helpers, Live 0xffffffffc3151000"
+BBBP,589,/proc/modules,"snd_hda_codec_intelhdmi 24576 1 - Live 0xffffffffc318f000"
+BBBP,590,/proc/modules,"snd_hda_codec_alc269 151552 1 - Live 0xffffffffc3185000"
+BBBP,591,/proc/modules,"snd_hda_codec_realtek_lib 65536 1 snd_hda_codec_alc269, Live 0xffffffffc3180000"
+BBBP,592,/proc/modules,"snd_hda_scodec_component 20480 1 snd_hda_codec_alc269, Live 0xffffffffc317f000"
+BBBP,593,/proc/modules,"snd_hda_codec_generic 122880 2 snd_hda_codec_alc269,snd_hda_codec_realtek_lib, Live 0xffffffffc316f000"
+BBBP,594,/proc/modules,"snd_soc_dmic 12288 1 - Live 0xffffffffc1b99000"
+BBBP,595,/proc/modules,"snd_sof_pci_intel_tgl 12288 0 - Live 0xffffffffc29ff000"
+BBBP,596,/proc/modules,"snd_sof_pci_intel_cnl 20480 1 snd_sof_pci_intel_tgl, Live 0xffffffffc314e000"
+BBBP,597,/proc/modules,"snd_sof_intel_hda_generic 40960 2 snd_sof_pci_intel_tgl,snd_sof_pci_intel_cnl, Live 0xffffffffc316b000"
+BBBP,598,/proc/modules,"cmac 12288 3 - Live 0xffffffffc29fe000"
+BBBP,599,/proc/modules,"soundwire_intel 81920 1 snd_sof_intel_hda_generic, Live 0xffffffffc3163000"
+BBBP,600,/proc/modules,"snd_sof_intel_hda_sdw_bpt 20480 1 soundwire_intel, Live 0xffffffffc1b7d000"
+BBBP,601,/proc/modules,"snd_sof_intel_hda_common 196608 4 snd_sof_pci_intel_tgl,snd_sof_pci_intel_cnl,snd_sof_intel_hda_generic,snd_sof_intel_hda_sdw_bpt, Live 0xffffffffc3152000"
+BBBP,602,/proc/modules,"algif_hash 20480 1 - Live 0xffffffffc3150000"
+BBBP,603,/proc/modules,"snd_soc_hdac_hda 20480 1 snd_sof_intel_hda_common, Live 0xffffffffc314f000"
+BBBP,604,/proc/modules,"algif_skcipher 12288 1 - Live 0xffffffffc314d000"
+BBBP,605,/proc/modules,"af_alg 32768 6 algif_hash,algif_skcipher, Live 0xffffffffc314a000"
+BBBP,606,/proc/modules,"overlay 225280 50 - Live 0xffffffffc312d000"
+BBBP,607,/proc/modules,"snd_sof_intel_hda_mlink 45056 4 snd_sof_intel_hda_generic,soundwire_intel,snd_sof_intel_hda_sdw_bpt,snd_sof_intel_hda_common, Live 0xffffffffc312a000"
+BBBP,608,/proc/modules,"snd_sof_intel_hda 24576 2 snd_sof_intel_hda_generic,snd_sof_intel_hda_common, Live 0xffffffffc29d0000"
+BBBP,609,/proc/modules,"soundwire_cadence 53248 1 soundwire_intel, Live 0xffffffffc3125000"
+BBBP,610,/proc/modules,"snd_sof_pci 24576 3 snd_sof_pci_intel_tgl,snd_sof_pci_intel_cnl,snd_sof_intel_hda_generic, Live 0xffffffffc1fee000"
+BBBP,611,/proc/modules,"snd_sof_xtensa_dsp 12288 1 snd_sof_intel_hda_generic, Live 0xffffffffc22f3000"
+BBBP,612,/proc/modules,"xe 4366336 0 - Live 0xffffffffc3400000"
+BBBP,613,/proc/modules,"snd_sof 421888 7 snd_sof_probes,snd_sof_pci_intel_cnl,snd_sof_intel_hda_generic,snd_sof_intel_hda_sdw_bpt,snd_sof_intel_hda_common,snd_sof_intel_hda,snd_sof_pci, Live 0xffffffffc30f8000"
+BBBP,614,/proc/modules,"snd_sof_utils 16384 1 snd_sof, Live 0xffffffffc23ff000"
+BBBP,615,/proc/modules,"snd_soc_acpi_intel_match 147456 4 snd_soc_intel_sof_board_helpers,snd_sof_pci_intel_tgl,snd_sof_pci_intel_cnl,snd_sof_intel_hda_generic, Live 0xffffffffc23cb000"
+BBBP,616,/proc/modules,"snd_soc_acpi_intel_sdca_quirks 12288 1 snd_soc_acpi_intel_match, Live 0xffffffffc2329000"
+BBBP,617,/proc/modules,"soundwire_generic_allocation 24576 1 soundwire_intel, Live 0xffffffffc29fc000"
+BBBP,618,/proc/modules,"snd_soc_sdw_utils 126976 1 snd_sof_intel_hda_generic, Live 0xffffffffc30f2000"
+BBBP,619,/proc/modules,"snd_soc_acpi 16384 2 snd_sof_intel_hda_generic,snd_soc_acpi_intel_match, Live 0xffffffffc2326000"
+BBBP,620,/proc/modules,"soundwire_bus 1179648 4 soundwire_intel,soundwire_cadence,soundwire_generic_allocation,snd_soc_sdw_utils, Live 0xffffffffc30e5000"
+BBBP,621,/proc/modules,"intel_uncore_frequency 12288 0 - Live 0xffffffffc1b79000"
+BBBP,622,/proc/modules,"intel_uncore_frequency_common 20480 1 intel_uncore_frequency, Live 0xffffffffc29eb000"
+BBBP,623,/proc/modules,"snd_soc_sdca 118784 2 snd_soc_acpi_intel_sdca_quirks,soundwire_bus, Live 0xffffffffc30d8000"
+BBBP,624,/proc/modules,"crc8 12288 1 soundwire_cadence, Live 0xffffffffc1fe8000"
+BBBP,625,/proc/modules,"snd_hda_codec_nvhdmi 16384 1 - Live 0xffffffffc1b82000"
+BBBP,626,/proc/modules,"snd_hda_codec_hdmi 65536 2 snd_hda_codec_intelhdmi,snd_hda_codec_nvhdmi, Live 0xffffffffc30d2000"
+BBBP,627,/proc/modules,"drm_gpusvm_helper 57344 1 xe, Live 0xffffffffc30cc000"
+BBBP,628,/proc/modules,"snd_soc_avs 225280 0 - Live 0xffffffffc30b2000"
+BBBP,629,/proc/modules,"gpu_sched 69632 1 xe, Live 0xffffffffc29f6000"
+BBBP,630,/proc/modules,"snd_soc_hda_codec 24576 1 snd_soc_avs, Live 0xffffffffc1fce000"
+BBBP,631,/proc/modules,"x86_pkg_temp_thermal 20480 0 - Live 0xffffffffc1fc3000"
+BBBP,632,/proc/modules,"drm_gpuvm 53248 1 xe, Live 0xffffffffc29f1000"
+BBBP,633,/proc/modules,"intel_powerclamp 28672 0 - Live 0xffffffffc29ce000"
+BBBP,634,/proc/modules,"snd_hda_intel 61440 1 - Live 0xffffffffc29e6000"
+BBBP,635,/proc/modules,"snd_hda_ext_core 32768 7 snd_sof_intel_hda_sdw_bpt,snd_sof_intel_hda_common,snd_soc_hdac_hda,snd_sof_intel_hda_mlink,snd_sof_intel_hda,snd_soc_avs,snd_soc_hda_codec, Live 0xffffffffc29e4000"
+BBBP,636,/proc/modules,"drm_exec 12288 2 xe,drm_gpuvm, Live 0xffffffffc045f000"
+BBBP,637,/proc/modules,"drm_suballoc_helper 24576 1 xe, Live 0xffffffffc29ef000"
+BBBP,638,/proc/modules,"coretemp 24576 0 - Live 0xffffffffc29ed000"
+BBBP,639,/proc/modules,"snd_hda_codec 204800 13 snd_soc_skl_hda_dsp,snd_soc_intel_hda_dsp_common,snd_hda_codec_intelhdmi,snd_hda_codec_alc269,snd_hda_codec_realtek_lib,snd_hda_codec_generic,snd_soc_hdac_hda,snd_sof_intel_hda,snd_hda_codec_nvhdmi,snd_hda_codec_hdmi,snd_soc_avs,snd_soc_hda_codec,snd_hda_intel, Live 0xffffffffc309d000"
+BBBP,640,/proc/modules,"snd_soc_core 425984 12 snd_soc_skl_hda_dsp,snd_soc_intel_sof_board_helpers,snd_sof_probes,snd_soc_dmic,soundwire_intel,snd_sof_intel_hda_common,snd_soc_hdac_hda,snd_sof,snd_soc_sdw_utils,snd_soc_sdca,snd_soc_avs,snd_soc_hda_codec, Live 0xffffffffc3071000"
+BBBP,641,/proc/modules,"iwlmvm 843776 0 - Live 0xffffffffc3000000"
+BBBP,642,/proc/modules,"snd_hda_core 151552 14 snd_soc_intel_hda_dsp_common,snd_hda_codec_intelhdmi,snd_hda_codec_alc269,snd_hda_codec_realtek_lib,snd_hda_codec_generic,snd_sof_intel_hda_common,snd_soc_hdac_hda,snd_sof_intel_hda,snd_hda_codec_hdmi,snd_soc_avs,snd_soc_hda_codec,snd_hda_intel,snd_hda_ext_core,snd_hda_codec, Live 0xffffffffc29d7000"
+BBBP,643,/proc/modules,"snd_intel_dspcfg 45056 5 snd_sof_intel_hda_generic,snd_sof_intel_hda_common,snd_sof,snd_soc_avs,snd_hda_intel, Live 0xffffffffc29d5000"
+BBBP,644,/proc/modules,"snd_compress 40960 3 snd_sof_probes,snd_soc_avs,snd_soc_core, Live 0xffffffffc29d1000"
+BBBP,645,/proc/modules,"kvm_intel 540672 0 - Live 0xffffffffc2985000"
+BBBP,646,/proc/modules,"ipmi_devintf 20480 0 - Live 0xffffffffc23fd000"
+BBBP,647,/proc/modules,"snd_intel_sdw_acpi 16384 2 snd_sof_intel_hda_generic,snd_intel_dspcfg, Live 0xffffffffc1fca000"
+BBBP,648,/proc/modules,"ac97_bus 12288 1 snd_soc_core, Live 0xffffffffc1b7b000"
+BBBP,649,/proc/modules,"snd_hwdep 24576 1 snd_hda_codec, Live 0xffffffffc23fb000"
+BBBP,650,/proc/modules,"snd_pcm_dmaengine 20480 1 snd_soc_core, Live 0xffffffffc1b94000"
+BBBP,651,/proc/modules,"qrtr 53248 2 - Live 0xffffffffc23f6000"
+BBBP,652,/proc/modules,"ipmi_msghandler 94208 1 ipmi_devintf, Live 0xffffffffc297a000"
+BBBP,653,/proc/modules,"bnep 32768 2 - Live 0xffffffffc1ffd000"
+BBBP,654,/proc/modules,"snd_pcm 204800 14 snd_sof_intel_hda_generic,soundwire_intel,snd_sof_intel_hda_common,snd_sof,snd_sof_utils,snd_soc_sdca,snd_hda_codec_hdmi,snd_soc_avs,snd_hda_intel,snd_hda_codec,snd_soc_core,snd_hda_core,snd_compress,snd_pcm_dmaengine, Live 0xffffffffc23de000"
+BBBP,655,/proc/modules,"mac80211 1896448 1 iwlmvm, Live 0xffffffffc2891000"
+BBBP,656,/proc/modules,"uvcvideo 143360 0 - Live 0xffffffffc23cc000"
+BBBP,657,/proc/modules,"kvm 1507328 1 kvm_intel, Live 0xffffffffc232a000"
+BBBP,658,/proc/modules,"i915 5025792 49 - Live 0xffffffffc2600000"
+BBBP,659,/proc/modules,"snd_seq_midi 24576 0 - Live 0xffffffffc2327000"
+BBBP,660,/proc/modules,"snd_seq_midi_event 16384 1 snd_seq_midi, Live 0xffffffffc1fea000"
+BBBP,661,/proc/modules,"videobuf2_vmalloc 20480 1 uvcvideo, Live 0xffffffffc1fdc000"
+BBBP,662,/proc/modules,"mei_hdcp 28672 0 - Live 0xffffffffc2324000"
+BBBP,663,/proc/modules,"libarc4 12288 1 mac80211, Live 0xffffffffc1fcc000"
+BBBP,664,/proc/modules,"processor_thermal_device_pci 16384 0 - Live 0xffffffffc1bec000"
+BBBP,665,/proc/modules,"mei_pxp 16384 0 - Live 0xffffffffc1fbe000"
+BBBP,666,/proc/modules,"btusb 81920 0 - Live 0xffffffffc231c000"
+BBBP,667,/proc/modules,"uvc 12288 1 uvcvideo, Live 0xffffffffc1b8a000"
+BBBP,668,/proc/modules,"processor_thermal_device 24576 1 processor_thermal_device_pci, Live 0xffffffffc231a000"
+BBBP,669,/proc/modules,"videobuf2_memops 16384 1 videobuf2_vmalloc, Live 0xffffffffc1b85000"
+BBBP,670,/proc/modules,"snd_rawmidi 57344 1 snd_seq_midi, Live 0xffffffffc2314000"
+BBBP,671,/proc/modules,"btmtk 36864 1 btusb, Live 0xffffffffc230e000"
+BBBP,672,/proc/modules,"videobuf2_v4l2 36864 1 uvcvideo, Live 0xffffffffc2311000"
+BBBP,673,/proc/modules,"processor_thermal_wt_hint 16384 2 processor_thermal_device_pci,processor_thermal_device, Live 0xffffffffc1b80000"
+BBBP,674,/proc/modules,"btrtl 32768 1 btusb, Live 0xffffffffc230b000"
+BBBP,675,/proc/modules,"videobuf2_common 86016 4 uvcvideo,videobuf2_vmalloc,videobuf2_memops,videobuf2_v4l2, Live 0xffffffffc1be4000"
+BBBP,676,/proc/modules,"irqbypass 16384 1 kvm, Live 0xffffffffc1b7c000"
+BBBP,677,/proc/modules,"platform_temperature_control 20480 1 processor_thermal_device, Live 0xffffffffc0476000"
+BBBP,678,/proc/modules,"btbcm 24576 1 btusb, Live 0xffffffffc1be2000"
+BBBP,679,/proc/modules,"snd_seq 126976 9 snd_seq_dummy,snd_seq_midi,snd_seq_midi_event, Live 0xffffffffc22fc000"
+BBBP,680,/proc/modules,"cmdlinepart 16384 0 - Live 0xffffffffc1b7e000"
+BBBP,681,/proc/modules,"btintel 69632 1 btusb, Live 0xffffffffc22f5000"
+BBBP,682,/proc/modules,"processor_thermal_soc_slider 16384 1 processor_thermal_device, Live 0xffffffffc22f4000"
+BBBP,683,/proc/modules,"rapl 20480 0 - Live 0xffffffffc22f2000"
+BBBP,684,/proc/modules,"iwlwifi 647168 1 iwlmvm, Live 0xffffffffc22ae000"
+BBBP,685,/proc/modules,"videodev 368640 2 uvcvideo,videobuf2_v4l2, Live 0xffffffffc2287000"
+BBBP,686,/proc/modules,"spi_nor 172032 1 - Live 0xffffffffc1fef000"
+BBBP,687,/proc/modules,"i2c_i801 36864 0 - Live 0xffffffffc1feb000"
+BBBP,688,/proc/modules,"snd_seq_device 16384 3 snd_seq_midi,snd_rawmidi,snd_seq, Live 0xffffffffc1fe9000"
+BBBP,689,/proc/modules,"mei_me 57344 2 - Live 0xffffffffc1fdd000"
+BBBP,690,/proc/modules,"processor_thermal_rfim 40960 1 processor_thermal_device, Live 0xffffffffc1fe3000"
+BBBP,691,/proc/modules,"mtd 106496 5 cmdlinepart,spi_nor, Live 0xffffffffc1fd1000"
+BBBP,692,/proc/modules,"intel_rapl_msr 20480 0 - Live 0xffffffffc1b91000"
+BBBP,693,/proc/modules,"binfmt_misc 24576 1 - Live 0xffffffffc1fcf000"
+BBBP,694,/proc/modules,"intel_cstate 20480 0 - Live 0xffffffffc1fcd000"
+BBBP,695,/proc/modules,"wmi_bmof 12288 0 - Live 0xffffffffc1fcb000"
+BBBP,696,/proc/modules,"snd_timer 53248 3 snd_hrtimer,snd_pcm,snd_seq, Live 0xffffffffc1fc4000"
+BBBP,697,/proc/modules,"drm_buddy 28672 2 xe,i915, Live 0xffffffffc1fc0000"
+BBBP,698,/proc/modules,"processor_thermal_rapl 16384 1 processor_thermal_device, Live 0xffffffffc1fbf000"
+BBBP,699,/proc/modules,"i2c_smbus 20480 1 i2c_i801, Live 0xffffffffc1fbd000"
+BBBP,700,/proc/modules,"intel_rapl_common 57344 2 intel_rapl_msr,processor_thermal_rapl, Live 0xffffffffc1fb8000"
+BBBP,701,/proc/modules,"bluetooth 1081344 44 rfcomm,bnep,btusb,btmtk,btrtl,btbcm,btintel, Live 0xffffffffc2200000"
+BBBP,702,/proc/modules,"mc 90112 4 uvcvideo,videobuf2_v4l2,videobuf2_common,videodev, Live 0xffffffffc1fb0000"
+BBBP,703,/proc/modules,"cfg80211 1519616 3 iwlmvm,mac80211,iwlwifi, Live 0xffffffffc1f09000"
+BBBP,704,/proc/modules,"i2c_mux 20480 1 i2c_i801, Live 0xffffffffc1b7f000"
+BBBP,705,/proc/modules,"mei 176128 5 mei_hdcp,mei_pxp,mei_me, Live 0xffffffffc1bed000"
+BBBP,706,/proc/modules,"msi_wmi 16384 0 - Live 0xffffffffc1b7a000"
+BBBP,707,/proc/modules,"msi_wmi_platform 20480 0 - Live 0xffffffffc04ad000"
+BBBP,708,/proc/modules,"spi_intel_pci 12288 1 - Live 0xffffffffc0492000"
+BBBP,709,/proc/modules,"snd 143360 30 snd_ctl_led,snd_hda_codec_alc269,snd_hda_codec_realtek_lib,snd_hda_codec_generic,snd_sof,snd_soc_sdw_utils,snd_soc_sdca,snd_hda_codec_hdmi,snd_hda_intel,snd_hda_codec,snd_soc_core,snd_compress,snd_hwdep,snd_pcm,snd_rawmidi,snd_seq,snd_seq_device,snd_timer, Live 0xffffffffc1bd4000"
+BBBP,710,/proc/modules,"spi_intel 36864 1 spi_intel_pci, Live 0xffffffffc1b76000"
+BBBP,711,/proc/modules,"processor_thermal_wt_req 12288 1 processor_thermal_device, Live 0xffffffffc1bd3000"
+BBBP,712,/proc/modules,"processor_thermal_power_floor 12288 2 processor_thermal_device_pci,processor_thermal_device, Live 0xffffffffc1b9f000"
+BBBP,713,/proc/modules,"drm_display_helper 299008 2 xe,i915, Live 0xffffffffc1bb5000"
+BBBP,714,/proc/modules,"processor_thermal_mbox 12288 4 processor_thermal_wt_hint,processor_thermal_rfim,processor_thermal_wt_req,processor_thermal_power_floor, Live 0xffffffffc1b97000"
+BBBP,715,/proc/modules,"soundcore 16384 2 snd_ctl_led,snd, Live 0xffffffffc1b8c000"
+BBBP,716,/proc/modules,"nls_iso8859_1 12288 1 - Live 0xffffffffc1b88000"
+BBBP,717,/proc/modules,"cec 98304 3 xe,i915,drm_display_helper, Live 0xffffffffc1ba9000"
+BBBP,718,/proc/modules,"rc_core 73728 1 cec, Live 0xffffffffc1ba2000"
+BBBP,719,/proc/modules,"platform_profile 20480 1 processor_thermal_soc_slider, Live 0xffffffffc1ba0000"
+BBBP,720,/proc/modules,"i2c_algo_bit 16384 2 xe,i915, Live 0xffffffffc1b8e000"
+BBBP,721,/proc/modules,"intel_pmc_core 151552 0 - Live 0xffffffffc1b9a000"
+BBBP,722,/proc/modules,"pmt_telemetry 16384 1 intel_pmc_core, Live 0xffffffffc1b98000"
+BBBP,723,/proc/modules,"int3403_thermal 16384 0 - Live 0xffffffffc1b96000"
+BBBP,724,/proc/modules,"int340x_thermal_zone 16384 2 processor_thermal_device,int3403_thermal, Live 0xffffffffc1b95000"
+BBBP,725,/proc/modules,"gpio_keys 20480 0 - Live 0xffffffffc1b92000"
+BBBP,726,/proc/modules,"pmt_discovery 24576 1 pmt_telemetry, Live 0xffffffffc1b90000"
+BBBP,727,/proc/modules,"nvidia_uvm 2056192 0 - Live 0xffffffffc1e00000 (OE)"
+BBBP,728,/proc/modules,"pmt_class 20480 2 pmt_telemetry,pmt_discovery, Live 0xffffffffc1b8d000"
+BBBP,729,/proc/modules,"acpi_pad 184320 0 - Live 0xffffffffc1b8b000"
+BBBP,730,/proc/modules,"intel_pmc_ssram_telemetry 16384 1 intel_pmc_core, Live 0xffffffffc1b89000"
+BBBP,731,/proc/modules,"int3400_thermal 24576 0 - Live 0xffffffffc1b86000"
+BBBP,732,/proc/modules,"intel_hid 32768 0 - Live 0xffffffffc1b83000"
+BBBP,733,/proc/modules,"soc_button_array 20480 0 - Live 0xffffffffc1b81000"
+BBBP,734,/proc/modules,"intel_vsec 24576 3 xe,pmt_telemetry,intel_pmc_ssram_telemetry, Live 0xffffffffc1b74000"
+BBBP,735,/proc/modules,"acpi_tad 20480 0 - Live 0xffffffffc1b72000"
+BBBP,736,/proc/modules,"acpi_thermal_rel 24576 1 int3400_thermal, Live 0xffffffffc1b70000"
+BBBP,737,/proc/modules,"sparse_keymap 12288 2 msi_wmi,intel_hid, Live 0xffffffffc044c000"
+BBBP,738,/proc/modules,"input_leds 12288 0 - Live 0xffffffffc0474000"
+BBBP,739,/proc/modules,"joydev 32768 0 - Live 0xffffffffc1b6d000"
+BBBP,740,/proc/modules,"mac_hid 12288 0 - Live 0xffffffffc045b000"
+BBBP,741,/proc/modules,"serio_raw 20480 0 - Live 0xffffffffc0439000"
+BBBP,742,/proc/modules,"sch_fq_codel 28672 3 - Live 0xffffffffc1b6a000"
+BBBP,743,/proc/modules,"msr 12288 0 - Live 0xffffffffc045d000"
+BBBP,744,/proc/modules,"parport_pc 53248 0 - Live 0xffffffffc1b65000"
+BBBP,745,/proc/modules,"ppdev 24576 0 - Live 0xffffffffc1b63000"
+BBBP,746,/proc/modules,"lp 32768 0 - Live 0xffffffffc1b60000"
+BBBP,747,/proc/modules,"parport 73728 3 parport_pc,ppdev,lp, Live 0xffffffffc1b59000"
+BBBP,748,/proc/modules,"efi_pstore 12288 0 - Live 0xffffffffc0417000"
+BBBP,749,/proc/modules,"nfnetlink 20480 13 nfnetlink_queue,nfnetlink_acct,nf_conntrack_netlink,ip_set,nft_compat,nf_tables, Live 0xffffffffc1b57000"
+BBBP,750,/proc/modules,"dmi_sysfs 24576 0 - Live 0xffffffffc0456000"
+BBBP,751,/proc/modules,"ip_tables 32768 0 - Live 0xffffffffc1b53000"
+BBBP,752,/proc/modules,"x_tables 65536 13 ipt_REJECT,xt_statistic,xt_mark,xt_nfacct,xt_comment,xt_nat,xt_tcpudp,xt_conntrack,xt_MASQUERADE,xt_set,xt_addrtype,nft_compat,ip_tables, Live 0xffffffffc1b4d000"
+BBBP,753,/proc/modules,"autofs4 57344 4 - Live 0xffffffffc0bfa000"
+BBBP,754,/proc/modules,"btrfs 2269184 0 - Live 0xffffffffc1a0c000"
+BBBP,755,/proc/modules,"libblake2b 24576 1 btrfs, Live 0xffffffffc05fd000"
+BBBP,756,/proc/modules,"raid10 77824 0 - Live 0xffffffffc1a00000"
+BBBP,757,/proc/modules,"raid456 200704 0 - Live 0xffffffffc05df000"
+BBBP,758,/proc/modules,"async_raid6_recov 20480 1 raid456, Live 0xffffffffc05dd000"
+BBBP,759,/proc/modules,"async_memcpy 16384 2 raid456,async_raid6_recov, Live 0xffffffffc0458000"
+BBBP,760,/proc/modules,"async_pq 20480 2 raid456,async_raid6_recov, Live 0xffffffffc05db000"
+BBBP,761,/proc/modules,"async_xor 16384 3 raid456,async_raid6_recov,async_pq, Live 0xffffffffc043b000"
+BBBP,762,/proc/modules,"async_tx 16384 5 raid456,async_raid6_recov,async_memcpy,async_pq,async_xor, Live 0xffffffffc0420000"
+BBBP,763,/proc/modules,"xor 24576 2 btrfs,async_xor, Live 0xffffffffc05d8000"
+BBBP,764,/proc/modules,"raid6_pq 131072 4 btrfs,raid456,async_raid6_recov,async_pq, Live 0xffffffffc05d1000"
+BBBP,765,/proc/modules,"raid1 61440 0 - Live 0xffffffffc05c8000"
+BBBP,766,/proc/modules,"raid0 24576 0 - Live 0xffffffffc05c6000"
+BBBP,767,/proc/modules,"linear 16384 0 - Live 0xffffffffc0434000"
+BBBP,768,/proc/modules,"dm_mirror 28672 0 - Live 0xffffffffc041a000"
+BBBP,769,/proc/modules,"dm_region_hash 24576 1 dm_mirror, Live 0xffffffffc0418000"
+BBBP,770,/proc/modules,"dm_log 20480 2 dm_mirror,dm_region_hash, Live 0xffffffffc0411000"
+BBBP,771,/proc/modules,"usbhid 77824 0 - Live 0xffffffffc05bd000"
+BBBP,772,/proc/modules,"nvidia_drm 143360 3 - Live 0xffffffffc05ac000 (OE)"
+BBBP,773,/proc/modules,"nvidia_modeset 1794048 3 nvidia_drm, Live 0xffffffffc04b6000 (OE)"
+BBBP,774,/proc/modules,"nvidia 15106048 34 nvidia_uvm,nvidia_modeset, Live 0xffffffffc0800000 (OE)"
+BBBP,775,/proc/modules,"hid_multitouch 36864 0 - Live 0xffffffffc0413000"
+BBBP,776,/proc/modules,"hid_generic 12288 0 - Live 0xffffffffc0410000"
+BBBP,777,/proc/modules,"nvme 65536 2 - Live 0xffffffffc04ae000"
+BBBP,778,/proc/modules,"nvme_core 237568 3 nvme, Live 0xffffffffc0493000"
+BBBP,779,/proc/modules,"psmouse 217088 0 - Live 0xffffffffc0477000"
+BBBP,780,/proc/modules,"ghash_clmulni_intel 12288 0 - Live 0xffffffffc0475000"
+BBBP,781,/proc/modules,"r8169 147456 0 - Live 0xffffffffc0460000"
+BBBP,782,/proc/modules,"intel_lpss_pci 28672 0 - Live 0xffffffffc045e000"
+BBBP,783,/proc/modules,"i2c_hid_acpi 12288 0 - Live 0xffffffffc045c000"
+BBBP,784,/proc/modules,"nvme_keyring 20480 1 nvme_core, Live 0xffffffffc045a000"
+BBBP,785,/proc/modules,"drm_ttm_helper 20480 2 xe,nvidia_drm, Live 0xffffffffc0459000"
+BBBP,786,/proc/modules,"intel_lpss 12288 1 intel_lpss_pci, Live 0xffffffffc0457000"
+BBBP,787,/proc/modules,"nvme_auth 28672 1 nvme_core, Live 0xffffffffc0454000"
+BBBP,788,/proc/modules,"realtek 57344 1 - Live 0xffffffffc0450000"
+BBBP,789,/proc/modules,"i2c_hid 40960 1 i2c_hid_acpi, Live 0xffffffffc044d000"
+BBBP,790,/proc/modules,"ttm 135168 3 xe,i915,drm_ttm_helper, Live 0xffffffffc043e000"
+BBBP,791,/proc/modules,"idma64 20480 0 - Live 0xffffffffc043c000"
+BBBP,792,/proc/modules,"hkdf 12288 1 nvme_auth, Live 0xffffffffc043a000"
+BBBP,793,/proc/modules,"video 77824 4 xe,i915,msi_wmi,nvidia_modeset, Live 0xffffffffc0435000"
+BBBP,794,/proc/modules,"hid 282624 5 snd_soc_sdca,usbhid,hid_multitouch,hid_generic,i2c_hid, Live 0xffffffffc0421000"
+BBBP,795,/proc/modules,"wmi 36864 4 wmi_bmof,msi_wmi,msi_wmi_platform,video, Live 0xffffffffc041d000"
+BBBP,796,/proc/modules,"pinctrl_tigerlake 28672 3 - Live 0xffffffffc040f000"
+BBBP,797,/proc/modules,"aesni_intel 98304 3 - Live 0xffffffffc0400000"
+BBBP,798,ifconfig
+BBBP,799,/bin/df-m
+BBBP,800,/bin/df-m,"Filesystem     1M-blocks  Used Available Use% Mounted on"
+BBBP,801,/bin/df-m,"overlay           479103 76667    378028  17% /"
+BBBP,802,/bin/df-m,"tmpfs                 64     0        64   0% /dev"
+BBBP,803,/bin/df-m,"shm                   64     0        64   0% /dev/shm"
+BBBP,804,/bin/df-m,"ddev/nvme1n1p3    479103 76667    378028  17% /workspace"
+BBBP,805,/bin/mount
+BBBP,806,/bin/mount,"overlay on / type overlay (rw,relatime,lowerdir=/var/lib/containerd/io.containerd.snapshotter.v1.overlayfs/snapshots/147/fs:/var/lib/containerd/io.containerd.snapshotter.v1.overlayfs/snapshots/146/fs:/var/lib/containerd/io.containerd.snapshotter.v1.overlayfs/snapshots/145/fs:/var/lib/containerd/io.containerd.snapshotter.v1.overlayfs/snapshots/144/fs,upperdir=/var/lib/containerd/io.containerd.snapshotter.v1.overlayfs/snapshots/148/fs,workdir=/var/lib/containerd/io.containerd.snapshotter.v1.overlayfs/snapshots/148/work,nouserxattr)"
+BBBP,807,/bin/mount,"proc on /proc type proc (rw,nosuid,nodev,noexec,relatime)"
+BBBP,808,/bin/mount,"tmpfs on /dev type tmpfs (rw,nosuid,size=65536k,mode=755,inode64)"
+BBBP,809,/bin/mount,"devpts on /dev/pts type devpts (rw,nosuid,noexec,relatime,gid=5,mode=620,ptmxmode=666)"
+BBBP,810,/bin/mount,"sysfs on /sys type sysfs (rw,nosuid,nodev,noexec,relatime)"
+BBBP,811,/bin/mount,"cgroup on /sys/fs/cgroup type cgroup2 (rw,nosuid,nodev,noexec,relatime,nsdelegate,memory_recursiveprot)"
+BBBP,812,/bin/mount,"mqueue on /dev/mqueue type mqueue (rw,nosuid,nodev,noexec,relatime)"
+BBBP,813,/bin/mount,"shm on /dev/shm type tmpfs (rw,nosuid,nodev,noexec,relatime,size=65536k,inode64)"
+BBBP,814,/bin/mount,"ddev/nvme1n1p3 on /workspace type ext4 (rw,relatime,errors=remount-ro)"
+BBBP,815,/bin/mount,"ddev/nvme1n1p3 on /etc/hostname type ext4 (rw,relatime,errors=remount-ro)"
+BBBP,816,/bin/mount,"ddev/nvme1n1p3 on /etc/hosts type ext4 (rw,relatime,errors=remount-ro)"
+BBBP,817,/bin/mount,"ddev/nvme1n1p3 on /etc/resolv.conf type ext4 (rw,relatime,errors=remount-ro)"
+BBBP,818,/etc/fstab
+BBBP,819,/etc/fstab,"# UNCONFIGURED FSTAB FOR BASE SYSTEM"
+BBBP,820,netstat -r
+BBBP,821,uptime
+BBBP,822,uptime," 11:09:50 up  1:18,  0 user,  load average: 7.07, 5.93, 4.80"
+BBBP,823,getconf PAGESIZE
+BBBP,824,getconf PAGESIZE,"4096"
+ZZZZ,T0001,11:09:51,30-NOV-2026
+CPU001,T0001,30.6,9.0,0.9,59.5,0.0
+CPU002,T0001,62.1,10.3,0.9,26.7,0.0
+CPU003,T0001,28.8,7.2,0.9,63.1,0.0
+CPU004,T0001,43.5,8.7,0.0,47.8,0.0
+CPU005,T0001,31.3,19.1,0.0,49.6,0.0
+CPU006,T0001,31.9,9.7,0.9,57.5,0.0
+CPU007,T0001,33.0,11.9,0.0,55.0,0.0
+CPU008,T0001,24.6,5.3,0.0,70.2,0.0
+CPU009,T0001,36.9,17.1,0.9,45.0,0.0
+CPU010,T0001,33.6,15.9,0.9,49.6,0.0
+CPU011,T0001,39.1,19.1,0.0,41.8,0.0
+CPU012,T0001,40.4,17.5,0.9,41.2,0.0
+CPU_ALL,T0001,36.3,12.7,0.5,50.5,0.0,,12
+MEM,T0001,15686.2,-0.0,-0.0,2048.0,207.1,-0.0,-0.0,2048.0,852.0,6641.4,3356.2,-1.0,112.3,0.0,10318.8
+VM,Paging and Virtual Memory,nr_dirty,nr_writeback,nr_unstable,nr_page_table_pages,nr_mapped,nr_slab_reclaimable,pgpgin,pgpgout,pswpin,pswpout,pgfree,pgactivate,pgdeactivate,pgfault,pgmajfault,pginodesteal,slabs_scanned,kswapd_steal,kswapd_inodesteal,pageoutrun,allocstall,pgrotated,pgalloc_high,pgalloc_normal,pgalloc_dma,pgrefill_high,pgrefill_normal,pgrefill_dma,pgsteal_high,pgsteal_normal,pgsteal_dma,pgscan_kswapd_high,pgscan_kswapd_normal,pgscan_kswapd_dma,pgscan_direct_high,pgscan_direct_normal,pgscan_direct_dma
+VM,T0001,2514,64,0,29553,724727,108168,27820,5724,0,0,99301,4,0,88714,242,0,58216,0,700,5,0,0,0,92133,0,0,0,0,0,0,0,0,0,0,0,0,0
+PROC,T0001,6,0,0.0,-1.0,-1.0,-1.0,0.0,-1.0,-1.0,-1.0
+NET,T0001,1.1,0.1,1.1,0.0
+NETPACKET,T0001,12.6,1.7,12.6,0.0
+JFSFILE,T0001,16.0,0.0,16.0,16.0,16.0,16.0
+DISKBUSY,T0001,0.0,0.0,0.0,0.0,0.0,5.0,0.0,0.0,5.0
+DISKREAD,T0001,0.0,0.0,0.0,0.0,0.0,23287.1,0.0,0.0,23287.1
+DISKWRITE,T0001,0.0,0.0,0.0,0.0,0.0,4791.4,0.0,0.0,4791.4
+DISKXFER,T0001,0.0,0.0,0.0,0.0,0.0,442.0,0.0,0.0,442.0
+DISKBSIZE,T0001,0.0,0.0,0.0,0.0,0.0,63.5,0.0,0.0,63.5
+ZZZZ,T0002,11:09:52,30-NOV-2026
+CPU001,T0002,28.0,4.3,0.0,67.7,0.0
+CPU002,T0002,28.4,3.2,0.0,68.4,0.0
+CPU003,T0002,11.3,1.0,0.0,87.6,0.0
+CPU004,T0002,80.0,12.0,0.0,8.0,0.0
+CPU005,T0002,23.4,4.3,0.0,72.3,0.0
+CPU006,T0002,16.3,2.0,0.0,81.6,0.0
+CPU007,T0002,38.8,8.2,0.0,53.1,0.0
+CPU008,T0002,13.3,1.0,1.0,84.7,0.0
+CPU009,T0002,34.4,7.3,0.0,58.3,0.0
+CPU010,T0002,29.5,4.2,0.0,66.3,0.0
+CPU011,T0002,29.2,5.2,1.0,64.6,0.0
+CPU012,T0002,26.8,6.2,0.0,67.0,0.0
+CPU_ALL,T0002,30.1,5.2,0.1,64.6,0.0,,12
+MEM,T0002,15686.2,-0.0,-0.0,2048.0,203.8,-0.0,-0.0,2048.0,841.5,6543.9,3451.7,-1.0,109.8,0.0,10221.1
+VM,T0002,2526,0,0,29536,724766,108098,0,228,0,0,49014,4,0,23685,0,0,23063,0,421,1,0,0,0,28484,0,0,0,0,0,0,0,0,0,0,0,0,0
+PROC,T0002,7,0,21937.4,-1.0,-1.0,-1.0,1.0,-1.0,-1.0,-1.0
+NET,T0002,0.2,0.0,0.2,0.0
+NETPACKET,T0002,3.0,0.0,3.0,0.0
+JFSFILE,T0002,16.0,0.0,16.0,16.0,16.0,16.0
+DISKBUSY,T0002,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,1.0
+DISKREAD,T0002,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+DISKWRITE,T0002,0.0,0.0,0.0,0.0,0.0,227.8,0.0,0.0,227.8
+DISKXFER,T0002,0.0,0.0,0.0,0.0,0.0,28.0,0.0,0.0,28.0
+DISKBSIZE,T0002,0.0,0.0,0.0,0.0,0.0,8.1,0.0,0.0,8.1
+ZZZZ,T0003,11:09:53,30-NOV-2026
+CPU001,T0003,25.8,4.3,0.0,69.9,0.0
+CPU002,T0003,12.6,2.1,0.0,85.3,0.0
+CPU003,T0003,3.1,1.0,0.0,95.9,0.0
+CPU004,T0003,87.0,13.0,0.0,0.0,0.0
+CPU005,T0003,25.3,6.3,0.0,68.4,0.0
+CPU006,T0003,14.3,3.1,0.0,82.7,0.0
+CPU007,T0003,33.7,6.3,0.0,60.0,0.0
+CPU008,T0003,5.1,1.0,0.0,93.9,0.0
+CPU009,T0003,32.3,8.1,0.0,59.6,0.0
+CPU010,T0003,27.8,7.2,0.0,64.9,0.0
+CPU011,T0003,21.9,7.3,0.0,70.8,0.0
+CPU012,T0003,32.3,6.1,0.0,61.6,0.0
+CPU_ALL,T0003,26.8,5.4,0.1,67.7,0.0,,12
+MEM,T0003,15686.2,-0.0,-0.0,2048.0,158.8,-0.0,-0.0,2048.0,835.9,6497.3,3517.0,-1.0,108.9,0.0,10209.7
+VM,T0003,2527,0,0,29539,723115,108058,0,32,0,0,33190,0,0,29477,0,0,8785,0,109,1,0,0,0,32894,0,0,0,0,0,0,0,0,0,0,0,0,0
+PROC,T0003,6,0,26921.8,-1.0,-1.0,-1.0,23.0,-1.0,-1.0,-1.0
+NET,T0003,0.0,0.0,0.0,0.0
+NETPACKET,T0003,0.0,0.0,0.0,0.0
+JFSFILE,T0003,16.0,0.0,16.0,16.0,16.0,16.0
+DISKBUSY,T0003,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,1.0
+DISKREAD,T0003,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+DISKWRITE,T0003,0.0,0.0,0.0,0.0,0.0,31.9,0.0,0.0,31.9
+DISKXFER,T0003,0.0,0.0,0.0,0.0,0.0,13.0,0.0,0.0,13.0
+DISKBSIZE,T0003,0.0,0.0,0.0,0.0,0.0,2.5,0.0,0.0,2.5
+ZZZZ,T0004,11:09:54,30-NOV-2026
+CPU001,T0004,20.7,7.6,1.1,70.7,0.0
+CPU002,T0004,41.7,11.5,0.0,46.9,0.0
+CPU003,T0004,30.5,10.5,0.0,58.9,0.0
+CPU004,T0004,39.8,15.3,0.0,44.9,0.0
+CPU005,T0004,30.2,5.2,1.0,63.5,0.0
+CPU006,T0004,40.8,7.1,0.0,52.0,0.0
+CPU007,T0004,35.5,11.8,0.0,52.7,0.0
+CPU008,T0004,16.0,5.0,1.0,78.0,0.0
+CPU009,T0004,44.7,10.6,1.1,43.6,0.0
+CPU010,T0004,37.5,11.5,1.0,50.0,0.0
+CPU011,T0004,44.3,10.3,0.0,45.4,0.0
+CPU012,T0004,42.3,6.2,1.0,50.5,0.0
+CPU_ALL,T0004,35.4,9.4,0.4,54.8,0.0,,12
+MEM,T0004,15686.2,-0.0,-0.0,2048.0,231.8,-0.0,-0.0,2048.0,830.0,6431.4,3531.5,-1.0,108.9,0.0,10128.2
+VM,T0004,2527,0,0,29631,721793,107914,8,24,0,0,76559,0,0,20355,1,0,4096,0,424,1,0,0,0,22810,0,0,0,0,0,0,0,0,0,0,0,0,0
+PROC,T0004,8,0,27802.0,-1.0,-1.0,-1.0,60.9,-1.0,-1.0,-1.0
+NET,T0004,3.8,0.0,3.8,0.0
+NETPACKET,T0004,62.9,0.0,62.9,0.0
+JFSFILE,T0004,16.0,0.0,16.0,16.0,16.0,16.0
+DISKBUSY,T0004,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+DISKREAD,T0004,0.0,0.0,0.0,0.0,0.0,8.0,0.0,0.0,8.0
+DISKWRITE,T0004,0.0,0.0,0.0,0.0,0.0,24.0,0.0,0.0,24.0
+DISKXFER,T0004,0.0,0.0,0.0,0.0,0.0,10.0,0.0,0.0,10.0
+DISKBSIZE,T0004,0.0,0.0,0.0,0.0,0.0,3.2,0.0,0.0,3.2
+ZZZZ,T0005,11:09:55,30-NOV-2026
+CPU001,T0005,33.0,7.4,0.0,59.6,0.0
+CPU002,T0005,26.0,9.4,0.0,64.6,0.0
+CPU003,T0005,30.9,6.2,1.0,61.9,0.0
+CPU004,T0005,29.6,3.1,0.0,67.3,0.0
+CPU005,T0005,11.2,3.1,0.0,85.7,0.0
+CPU006,T0005,90.0,10.0,0.0,0.0,0.0
+CPU007,T0005,33.3,9.4,1.0,56.2,0.0
+CPU008,T0005,18.6,3.1,1.0,77.3,0.0
+CPU009,T0005,40.6,8.3,0.0,51.0,0.0
+CPU010,T0005,38.1,9.3,0.0,52.6,0.0
+CPU011,T0005,36.6,7.5,0.0,55.9,0.0
+CPU012,T0005,42.1,6.3,0.0,51.6,0.0
+CPU_ALL,T0005,36.0,6.7,0.3,57.0,0.0,,12
+MEM,T0005,15686.2,-0.0,-0.0,2048.0,409.3,-0.0,-0.0,2048.0,822.9,6151.7,3557.0,-1.0,108.9,0.0,9929.1
+VM,T0005,2529,0,0,29666,723069,107463,8,308,0,0,102825,610,0,20379,1,0,19456,0,1908,3,0,0,0,37800,0,0,0,0,0,0,0,0,0,0,0,0,0
+PROC,T0005,6,0,26671.1,-1.0,-1.0,-1.0,1.0,-1.0,-1.0,-1.0
+NET,T0005,0.2,0.0,0.2,0.0
+NETPACKET,T0005,3.0,0.0,3.0,0.0
+JFSFILE,T0005,16.0,0.0,16.0,16.0,16.0,16.0
+DISKBUSY,T0005,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+DISKREAD,T0005,0.0,0.0,0.0,0.0,0.0,8.0,0.0,0.0,8.0
+DISKWRITE,T0005,0.0,0.0,0.0,0.0,0.0,307.6,0.0,0.0,307.6
+DISKXFER,T0005,0.0,0.0,0.0,0.0,0.0,10.0,0.0,0.0,10.0
+DISKBSIZE,T0005,0.0,0.0,0.0,0.0,0.0,31.6,0.0,0.0,31.6
+ZZZZ,T0006,11:09:56,30-NOV-2026
+CPU001,T0006,33.3,5.4,0.0,61.3,0.0
+CPU002,T0006,25.3,5.3,0.0,69.5,0.0
+CPU003,T0006,37.9,5.3,0.0,56.8,0.0
+CPU004,T0006,10.3,2.1,3.1,84.5,0.0
+CPU005,T0006,25.0,5.2,1.0,68.8,0.0
+CPU006,T0006,58.6,8.1,0.0,33.3,0.0
+CPU007,T0006,26.0,6.2,0.0,67.7,0.0
+CPU008,T0006,20.4,3.1,0.0,76.5,0.0
+CPU009,T0006,35.8,11.6,0.0,52.6,0.0
+CPU010,T0006,35.1,8.2,2.1,54.6,0.0
+CPU011,T0006,30.5,9.5,0.0,60.0,0.0
+CPU012,T0006,33.0,10.3,0.0,56.7,0.0
+CPU_ALL,T0006,31.0,6.9,0.5,61.7,0.0,,12
+MEM,T0006,15686.2,-0.0,-0.0,2048.0,362.2,-0.0,-0.0,2048.0,823.5,6102.9,3693.7,-1.0,108.8,0.0,9833.8
+VM,T0006,2530,28,0,29709,722921,107287,168,276,0,0,46916,0,0,8725,5,0,14336,0,1319,0,0,0,0,12970,0,0,0,0,0,0,0,0,0,0,0,0,0
+PROC,T0006,5,0,28142.1,-1.0,-1.0,-1.0,8.0,-1.0,-1.0,-1.0
+NET,T0006,3.8,0.0,3.8,0.0
+NETPACKET,T0006,62.9,0.0,62.9,0.0
+JFSFILE,T0006,16.0,0.0,16.0,16.0,16.0,16.0
+DISKBUSY,T0006,0.0,0.0,0.0,0.0,0.0,3.0,0.0,0.0,3.0
+DISKREAD,T0006,0.0,0.0,0.0,0.0,0.0,167.8,0.0,0.0,167.8
+DISKWRITE,T0006,0.0,0.0,0.0,0.0,0.0,275.7,0.0,0.0,275.7
+DISKXFER,T0006,0.0,0.0,0.0,0.0,0.0,28.0,0.0,0.0,28.0
+DISKBSIZE,T0006,0.0,0.0,0.0,0.0,0.0,15.9,0.0,0.0,15.9
+ZZZZ,T0007,11:09:57,30-NOV-2026
+CPU001,T0007,26.9,4.3,0.0,68.8,0.0
+CPU002,T0007,10.4,4.2,1.0,84.4,0.0
+CPU003,T0007,22.3,3.2,0.0,74.5,0.0
+CPU004,T0007,12.2,3.1,0.0,84.7,0.0
+CPU005,T0007,6.1,5.1,0.0,88.8,0.0
+CPU006,T0007,76.0,15.0,1.0,8.0,0.0
+CPU007,T0007,13.7,5.3,0.0,81.1,0.0
+CPU008,T0007,29.6,4.1,1.0,65.3,0.0
+CPU009,T0007,23.4,6.4,1.1,69.1,0.0
+CPU010,T0007,19.8,6.2,0.0,74.0,0.0
+CPU011,T0007,20.0,6.3,1.1,72.6,0.0
+CPU012,T0007,24.7,5.2,1.0,69.1,0.0
+CPU_ALL,T0007,24.0,5.6,0.8,69.6,0.0,,12
+MEM,T0007,15686.2,-0.0,-0.0,2048.0,299.3,-0.0,-0.0,2048.0,819.5,6060.7,3889.2,-1.0,108.8,0.0,9702.7
+VM,T0007,2535,0,0,29848,721187,107242,0,92,0,0,61750,0,0,14520,0,0,4096,0,462,1,0,0,0,17291,0,0,0,0,0,0,0,0,0,0,0,0,0
+PROC,T0007,2,10,30674.2,-1.0,-1.0,-1.0,56.9,-1.0,-1.0,-1.0
+NET,T0007,0.2,0.0,0.2,0.0
+NETPACKET,T0007,3.0,0.0,3.0,0.0
+JFSFILE,T0007,16.0,0.0,16.0,16.0,16.0,16.0
+DISKBUSY,T0007,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,1.0
+DISKREAD,T0007,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+DISKWRITE,T0007,0.0,0.0,0.0,0.0,0.0,91.9,0.0,0.0,91.9
+DISKXFER,T0007,0.0,0.0,0.0,0.0,0.0,7.0,0.0,0.0,7.0
+DISKBSIZE,T0007,0.0,0.0,0.0,0.0,0.0,13.1,0.0,0.0,13.1
+ZZZZ,T0008,11:09:58,30-NOV-2026
+CPU001,T0008,22.3,6.4,1.1,70.2,0.0
+CPU002,T0008,48.4,9.5,1.1,41.1,0.0
+CPU003,T0008,32.6,7.4,0.0,60.0,0.0
+CPU004,T0008,25.0,3.1,0.0,71.9,0.0
+CPU005,T0008,49.5,10.3,0.0,40.2,0.0
+CPU006,T0008,14.7,2.1,1.1,82.1,0.0
+CPU007,T0008,26.3,5.3,1.1,67.4,0.0
+CPU008,T0008,45.9,6.1,1.0,46.9,0.0
+CPU009,T0008,40.9,10.8,2.2,46.2,0.0
+CPU010,T0008,37.1,10.3,2.1,50.5,0.0
+CPU011,T0008,42.3,10.3,2.1,45.4,0.0
+CPU012,T0008,42.3,9.3,1.0,47.4,0.0
+CPU_ALL,T0008,35.9,7.5,0.8,55.8,0.0,,12
+MEM,T0008,15686.2,-0.0,-0.0,2048.0,228.8,-0.0,-0.0,2048.0,819.5,6052.1,3989.8,-1.0,108.8,0.0,9684.0
+VM,T0008,2539,0,0,29797,721328,107228,0,24,0,0,26246,0,0,30354,0,0,0,0,0,0,0,0,0,34399,0,0,0,0,0,0,0,0,0,0,0,0,0
+PROC,T0008,8,0,33310.6,-1.0,-1.0,-1.0,27.0,-1.0,-1.0,-1.0
+NET,T0008,3.8,0.1,3.8,0.0
+NETPACKET,T0008,62.9,1.0,62.9,0.0
+JFSFILE,T0008,16.0,0.0,16.0,16.0,16.0,16.0
+DISKBUSY,T0008,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+DISKREAD,T0008,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+DISKWRITE,T0008,0.0,0.0,0.0,0.0,0.0,24.0,0.0,0.0,24.0
+DISKXFER,T0008,0.0,0.0,0.0,0.0,0.0,8.0,0.0,0.0,8.0
+DISKBSIZE,T0008,0.0,0.0,0.0,0.0,0.0,3.0,0.0,0.0,3.0
+ZZZZ,T0009,11:09:59,30-NOV-2026
+CPU001,T0009,13.2,5.5,0.0,81.3,0.0
+CPU002,T0009,10.5,2.1,0.0,87.4,0.0
+CPU003,T0009,19.1,6.4,0.0,74.5,0.0
+CPU004,T0009,5.1,3.1,0.0,91.8,0.0
+CPU005,T0009,22.7,3.1,1.0,73.2,0.0
+CPU006,T0009,15.5,1.0,0.0,83.5,0.0
+CPU007,T0009,11.2,4.1,0.0,84.7,0.0
+CPU008,T0009,78.0,13.0,0.0,9.0,0.0
+CPU009,T0009,27.8,8.2,0.0,63.9,0.0
+CPU010,T0009,24.2,4.2,0.0,71.6,0.0
+CPU011,T0009,28.3,6.1,0.0,65.7,0.0
+CPU012,T0009,28.9,6.2,0.0,64.9,0.0
+CPU_ALL,T0009,23.8,5.4,0.2,70.6,0.0,,12
+MEM,T0009,15686.2,-0.0,-0.0,2048.0,170.6,-0.0,-0.0,2048.0,819.6,5992.4,4116.3,-1.0,108.7,0.0,9616.1
+VM,T0009,2545,0,0,29938,720302,107122,16,236,0,0,32368,0,0,32921,4,0,6016,0,730,2,0,0,0,32958,0,0,0,0,0,0,0,0,0,0,0,0,0
+PROC,T0009,5,0,32622.7,-1.0,-1.0,-1.0,21.0,-1.0,-1.0,-1.0
+NET,T0009,0.2,0.0,0.2,0.0
+NETPACKET,T0009,3.0,0.0,3.0,0.0
+JFSFILE,T0009,16.0,0.0,16.0,16.0,16.0,16.0
+DISKBUSY,T0009,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,1.0
+DISKREAD,T0009,0.0,0.0,0.0,0.0,0.0,16.0,0.0,0.0,16.0
+DISKWRITE,T0009,0.0,0.0,0.0,0.0,0.0,235.7,0.0,0.0,235.7
+DISKXFER,T0009,0.0,0.0,0.0,0.0,0.0,26.0,0.0,0.0,26.0
+DISKBSIZE,T0009,0.0,0.0,0.0,0.0,0.0,9.7,0.0,0.0,9.7
+ZZZZ,T0010,11:10:00,30-NOV-2026
+CPU001,T0010,28.3,6.5,0.0,65.2,0.0
+CPU002,T0010,26.3,11.6,0.0,62.1,0.0
+CPU003,T0010,35.1,7.4,0.0,57.4,0.0
+CPU004,T0010,20.2,7.1,0.0,72.7,0.0
+CPU005,T0010,24.7,9.3,0.0,66.0,0.0
+CPU006,T0010,53.5,7.1,0.0,39.4,0.0
+CPU007,T0010,26.0,5.2,0.0,68.8,0.0
+CPU008,T0010,64.3,11.2,0.0,24.5,0.0
+CPU009,T0010,46.3,11.6,0.0,42.1,0.0
+CPU010,T0010,41.7,11.5,0.0,46.9,0.0
+CPU011,T0010,40.4,8.5,0.0,51.1,0.0
+CPU012,T0010,41.9,9.7,0.0,48.4,0.0
+CPU_ALL,T0010,37.4,8.8,0.0,53.8,0.0,,12
+MEM,T0010,15686.2,-0.0,-0.0,2048.0,271.1,-0.0,-0.0,2048.0,820.1,5797.2,4210.7,-1.0,108.7,0.0,9419.5
+VM,T0010,2532,0,0,29965,719784,105561,128,20,0,0,77794,19,0,38279,32,0,25600,0,4508,10,0,0,0,14098,0,0,0,0,0,0,0,0,0,0,0,0,0
+PROC,T0010,5,0,35152.6,-1.0,-1.0,-1.0,65.9,-1.0,-1.0,-1.0
+NET,T0010,3.8,0.0,3.8,0.0
+NETPACKET,T0010,62.9,0.0,62.9,0.0
+JFSFILE,T0010,16.0,0.0,16.0,16.0,16.0,16.0
+DISKBUSY,T0010,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0
+DISKREAD,T0010,0.0,0.0,0.0,0.0,0.0,127.9,0.0,0.0,127.9
+DISKWRITE,T0010,0.0,0.0,0.0,0.0,0.0,20.0,0.0,0.0,20.0
+DISKXFER,T0010,0.0,0.0,0.0,0.0,0.0,39.0,0.0,0.0,39.0
+DISKBSIZE,T0010,0.0,0.0,0.0,0.0,0.0,3.8,0.0,0.0,3.8
+ZZZZ,T0011,11:10:01,30-NOV-2026
+CPU001,T0011,21.7,5.4,0.0,72.8,0.0
+CPU002,T0011,10.6,5.3,0.0,84.0,0.0
+CPU003,T0011,37.5,8.3,0.0,54.2,0.0
+CPU004,T0011,14.7,2.1,0.0,83.2,0.0
+CPU005,T0011,16.8,4.2,0.0,78.9,0.0
+CPU006,T0011,45.4,7.2,0.0,47.4,0.0
+CPU007,T0011,16.7,4.2,0.0,79.2,0.0
+CPU008,T0011,25.5,3.1,0.0,71.4,0.0
+CPU009,T0011,35.1,7.4,0.0,57.4,0.0
+CPU010,T0011,38.1,8.2,0.0,53.6,0.0
+CPU011,T0011,34.4,9.4,0.0,56.2,0.0
+CPU012,T0011,28.9,8.2,0.0,62.9,0.0
+CPU_ALL,T0011,27.1,6.1,0.1,66.7,0.0,,12
+MEM,T0011,15686.2,-0.0,-0.0,2048.0,216.0,-0.0,-0.0,2048.0,820.0,5762.6,4294.3,-1.0,108.7,0.0,9385.0
+VM,T0011,2532,0,0,29972,719482,104994,0,72,0,0,14765,10,0,23855,0,0,13184,0,1109,1,0,0,0,2371,0,0,0,0,0,0,0,0,0,0,0,0,0
+PROC,T0011,5,0,25097.1,-1.0,-1.0,-1.0,1.0,-1.0,-1.0,-1.0
+NET,T0011,0.2,0.0,0.2,0.0
+NETPACKET,T0011,3.0,0.0,3.0,0.0
+JFSFILE,T0011,16.0,0.0,16.0,16.0,16.0,16.0
+DISKBUSY,T0011,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,1.0
+DISKREAD,T0011,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+DISKWRITE,T0011,0.0,0.0,0.0,0.0,0.0,71.9,0.0,0.0,71.9
+DISKXFER,T0011,0.0,0.0,0.0,0.0,0.0,20.0,0.0,0.0,20.0
+DISKBSIZE,T0011,0.0,0.0,0.0,0.0,0.0,3.6,0.0,0.0,3.6
+ZZZZ,T0012,11:10:02,30-NOV-2026
+CPU001,T0012,24.2,5.3,0.0,70.5,0.0
+CPU002,T0012,9.7,2.2,0.0,88.2,0.0
+CPU003,T0012,17.7,3.1,0.0,79.2,0.0
+CPU004,T0012,49.0,5.0,0.0,46.0,0.0
+CPU005,T0012,24.2,5.3,0.0,70.5,0.0
+CPU006,T0012,24.5,2.0,0.0,73.5,0.0
+CPU007,T0012,6.1,3.0,0.0,90.9,0.0
+CPU008,T0012,92.1,4.0,0.0,4.0,0.0
+CPU009,T0012,34.0,9.3,0.0,56.7,0.0
+CPU010,T0012,36.1,9.3,0.0,54.6,0.0
+CPU011,T0012,30.9,8.2,0.0,60.8,0.0
+CPU012,T0012,29.9,6.2,0.0,63.9,0.0
+CPU_ALL,T0012,31.7,5.4,0.0,62.9,0.0,,12
+MEM,T0012,15686.2,-0.0,-0.0,2048.0,219.8,-0.0,-0.0,2048.0,819.5,5721.1,4314.2,-1.0,108.7,0.0,9344.0
+VM,T0012,2532,0,0,30002,717457,104780,0,20,0,0,26497,0,0,16195,0,0,5504,0,1636,5,0,0,0,913,0,0,0,0,0,0,0,0,0,0,0,0,0
+PROC,T0012,4,0,23383.2,-1.0,-1.0,-1.0,8.0,-1.0,-1.0,-1.0
+NET,T0012,3.8,0.0,3.8,0.0
+NETPACKET,T0012,62.9,0.0,62.9,0.0
+JFSFILE,T0012,16.0,0.0,16.0,16.0,16.0,16.0
+DISKBUSY,T0012,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0
+DISKREAD,T0012,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+DISKWRITE,T0012,0.0,0.0,0.0,0.0,0.0,20.0,0.0,0.0,20.0
+DISKXFER,T0012,0.0,0.0,0.0,0.0,0.0,7.0,0.0,0.0,7.0
+DISKBSIZE,T0012,0.0,0.0,0.0,0.0,0.0,2.9,0.0,0.0,2.9
+ZZZZ,T0013,11:10:03,30-NOV-2026
+CPU001,T0013,26.6,8.5,1.1,63.8,0.0
+CPU002,T0013,24.2,3.2,0.0,72.6,0.0
+CPU003,T0013,28.4,7.4,0.0,64.2,0.0
+CPU004,T0013,36.1,4.1,0.0,59.8,0.0
+CPU005,T0013,34.0,6.2,1.0,58.8,0.0
+CPU006,T0013,25.8,5.2,1.0,68.0,0.0
+CPU007,T0013,27.1,3.1,0.0,69.8,0.0
+CPU008,T0013,82.8,0.0,0.0,17.2,0.0
+CPU009,T0013,41.7,10.4,0.0,47.9,0.0
+CPU010,T0013,42.3,9.3,0.0,48.5,0.0
+CPU011,T0013,39.4,7.4,0.0,53.2,0.0
+CPU012,T0013,37.8,9.2,0.0,53.1,0.0
+CPU_ALL,T0013,37.5,6.0,0.1,56.4,0.0,,12
+MEM,T0013,15686.2,-0.0,-0.0,2048.0,233.4,-0.0,-0.0,2048.0,819.7,5706.5,4294.1,-1.0,108.8,0.0,9329.1
+VM,T0013,2536,0,0,30000,717438,104638,0,312,0,0,28052,0,0,17140,0,0,4096,0,684,2,0,0,0,3258,0,0,0,0,0,0,0,0,0,0,0,0,0
+PROC,T0013,9,1,33428.2,-1.0,-1.0,-1.0,77.9,-1.0,-1.0,-1.0
+NET,T0013,0.2,0.0,0.2,0.0
+NETPACKET,T0013,3.0,0.0,3.0,0.0
+JFSFILE,T0013,16.0,0.0,16.0,16.0,16.0,16.0
+DISKBUSY,T0013,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,2.0
+DISKREAD,T0013,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+DISKWRITE,T0013,0.0,0.0,0.0,0.0,0.0,319.6,0.0,0.0,327.6
+DISKXFER,T0013,0.0,0.0,0.0,0.0,0.0,49.9,0.0,0.0,52.9
+DISKBSIZE,T0013,0.0,0.0,0.0,0.0,0.0,6.4,0.0,0.0,6.2
+ZZZZ,T0014,11:10:04,30-NOV-2026
+CPU001,T0014,31.5,5.4,0.0,63.0,0.0
+CPU002,T0014,17.9,5.3,0.0,76.8,0.0
+CPU003,T0014,32.6,6.3,0.0,61.1,0.0
+CPU004,T0014,14.7,3.2,0.0,82.1,0.0
+CPU005,T0014,27.4,5.3,0.0,67.4,0.0
+CPU006,T0014,24.5,3.1,0.0,72.4,0.0
+CPU007,T0014,38.8,2.0,0.0,59.2,0.0
+CPU008,T0014,65.0,1.0,0.0,34.0,0.0
+CPU009,T0014,41.8,9.2,0.0,49.0,0.0
+CPU010,T0014,42.4,9.1,0.0,48.5,0.0
+CPU011,T0014,39.8,8.2,0.0,52.0,0.0
+CPU012,T0014,43.3,7.2,0.0,49.5,0.0
+CPU_ALL,T0014,35.1,5.4,0.1,59.3,0.0,,12
+MEM,T0014,15686.2,-0.0,-0.0,2048.0,224.2,-0.0,-0.0,2048.0,819.8,5706.6,4293.5,-1.0,108.8,0.0,9328.1
+VM,T0014,2536,0,0,29980,717478,104638,0,40,0,0,14733,0,0,10334,0,0,0,0,0,0,0,0,0,9062,0,0,0,0,0,0,0,0,0,0,0,0,0
+PROC,T0014,4,0,29776.0,-1.0,-1.0,-1.0,10.0,-1.0,-1.0,-1.0
+NET,T0014,3.8,0.0,3.8,0.0
+NETPACKET,T0014,62.9,0.0,62.9,0.0
+JFSFILE,T0014,16.0,0.0,16.0,16.0,16.0,16.0
+DISKBUSY,T0014,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0
+DISKREAD,T0014,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+DISKWRITE,T0014,0.0,0.0,0.0,0.0,0.0,32.0,0.0,0.0,24.0
+DISKXFER,T0014,0.0,0.0,0.0,0.0,0.0,13.0,0.0,0.0,10.0
+DISKBSIZE,T0014,0.0,0.0,0.0,0.0,0.0,2.5,0.0,0.0,2.4
+ZZZZ,T0015,11:10:05,30-NOV-2026
+CPU001,T0015,19.4,5.4,0.0,75.3,0.0
+CPU002,T0015,62.9,1.0,0.0,36.1,0.0
+CPU003,T0015,30.5,7.4,0.0,62.1,0.0
+CPU004,T0015,23.7,3.1,0.0,73.2,0.0
+CPU005,T0015,39.6,7.3,0.0,53.1,0.0
+CPU006,T0015,12.1,2.0,0.0,85.9,0.0
+CPU007,T0015,53.7,5.3,0.0,41.1,0.0
+CPU008,T0015,10.1,3.0,0.0,86.9,0.0
+CPU009,T0015,38.7,10.8,0.0,50.5,0.0
+CPU010,T0015,38.1,11.3,0.0,50.5,0.0
+CPU011,T0015,36.1,8.2,0.0,55.7,0.0
+CPU012,T0015,33.0,9.3,0.0,57.7,0.0
+CPU_ALL,T0015,33.0,6.1,0.0,60.9,0.0,,12
+MEM,T0015,15686.2,-0.0,-0.0,2048.0,221.0,-0.0,-0.0,2048.0,819.8,5706.3,4292.0,-1.0,108.8,0.0,9327.8
+VM,T0015,2536,0,0,30002,717434,104636,0,116,0,0,10162,0,0,5050,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+PROC,T0015,5,0,29261.0,-1.0,-1.0,-1.0,1.0,-1.0,-1.0,-1.0
+NET,T0015,0.2,0.0,0.2,0.0
+NETPACKET,T0015,3.0,0.0,3.0,0.0
+JFSFILE,T0015,16.0,0.0,16.0,16.0,16.0,16.0
+DISKBUSY,T0015,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+DISKREAD,T0015,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+DISKWRITE,T0015,0.0,0.0,0.0,0.0,0.0,115.8,0.0,0.0,115.8
+DISKXFER,T0015,0.0,0.0,0.0,0.0,0.0,27.0,0.0,0.0,27.0
+DISKBSIZE,T0015,0.0,0.0,0.0,0.0,0.0,4.3,0.0,0.0,4.3
+ZZZZ,T0016,11:10:06,30-NOV-2026
+CPU001,T0016,25.3,6.3,0.0,68.4,0.0
+CPU002,T0016,28.7,3.2,0.0,68.1,0.0
+CPU003,T0016,31.6,6.3,0.0,62.1,0.0
+CPU004,T0016,23.2,4.0,0.0,72.7,0.0
+CPU005,T0016,35.1,6.4,0.0,58.5,0.0
+CPU006,T0016,19.8,4.2,1.0,75.0,0.0
+CPU007,T0016,13.3,4.1,0.0,82.7,0.0
+CPU008,T0016,84.8,0.0,0.0,15.2,0.0
+CPU009,T0016,33.3,9.4,0.0,57.3,0.0
+CPU010,T0016,35.7,11.2,0.0,53.1,0.0
+CPU011,T0016,34.4,8.3,0.0,57.3,0.0
+CPU012,T0016,31.9,6.4,0.0,61.7,0.0
+CPU_ALL,T0016,33.2,5.8,0.2,60.8,0.0,,12
+MEM,T0016,15686.2,-0.0,-0.0,2048.0,224.4,-0.0,-0.0,2048.0,819.8,5692.1,4296.2,-1.0,108.8,0.0,9313.6
+VM,T0016,2544,0,0,30002,717470,104558,0,144,0,0,24572,0,0,19559,0,0,3072,0,711,2,0,0,0,3346,0,0,0,0,0,0,0,0,0,0,0,0,0
+PROC,T0016,4,0,33998.5,-1.0,-1.0,-1.0,65.9,-1.0,-1.0,-1.0
+NET,T0016,3.8,0.0,3.8,0.0
+NETPACKET,T0016,62.9,0.0,62.9,0.0
+JFSFILE,T0016,16.0,0.0,16.0,16.0,16.0,16.0
+DISKBUSY,T0016,0.0,0.0,0.0,0.0,0.0,2.0,0.0,0.0,3.0
+DISKREAD,T0016,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+DISKWRITE,T0016,0.0,0.0,0.0,0.0,0.0,143.8,0.0,0.0,143.8
+DISKXFER,T0016,0.0,0.0,0.0,0.0,0.0,23.0,0.0,0.0,23.0
+DISKBSIZE,T0016,0.0,0.0,0.0,0.0,0.0,6.3,0.0,0.0,6.3
+ZZZZ,T0017,11:10:07,30-NOV-2026
+CPU001,T0017,21.7,4.3,0.0,73.9,0.0
+CPU002,T0017,8.4,2.1,0.0,89.5,0.0
+CPU003,T0017,17.3,4.1,2.0,76.5,0.0
+CPU004,T0017,21.6,3.1,0.0,75.3,0.0
+CPU005,T0017,25.0,4.2,0.0,70.8,0.0
+CPU006,T0017,15.3,1.0,0.0,83.7,0.0
+CPU007,T0017,55.1,1.0,0.0,43.9,0.0
+CPU008,T0017,45.0,1.0,0.0,54.0,0.0
+CPU009,T0017,30.5,7.4,0.0,62.1,0.0
+CPU010,T0017,31.3,7.1,0.0,61.6,0.0
+CPU011,T0017,26.0,7.0,0.0,67.0,0.0
+CPU012,T0017,33.7,6.1,0.0,60.2,0.0
+CPU_ALL,T0017,27.6,4.0,0.2,68.2,0.0,,12
+MEM,T0017,15686.2,-0.0,-0.0,2048.0,264.5,-0.0,-0.0,2048.0,784.5,5656.9,4285.4,-1.0,108.8,0.0,9313.6
+VM,T0017,2545,0,0,29977,717266,104558,0,0,0,0,22012,0,0,5822,0,0,0,0,0,0,0,0,0,9042,0,0,0,0,0,0,0,0,0,0,0,0,0
+PROC,T0017,4,0,24950.7,-1.0,-1.0,-1.0,3.0,-1.0,-1.0,-1.0
+NET,T0017,0.2,0.0,0.2,0.0
+NETPACKET,T0017,3.0,0.0,3.0,0.0
+JFSFILE,T0017,16.0,0.0,16.0,16.0,16.0,16.0
+DISKBUSY,T0017,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+DISKREAD,T0017,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+DISKWRITE,T0017,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+DISKXFER,T0017,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+DISKBSIZE,T0017,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+ZZZZ,T0018,11:10:08,30-NOV-2026
+CPU001,T0018,18.7,4.4,0.0,76.9,0.0
+CPU002,T0018,14.3,4.1,0.0,81.6,0.0
+CPU003,T0018,28.1,3.1,0.0,68.8,0.0
+CPU004,T0018,22.4,3.1,0.0,74.5,0.0
+CPU005,T0018,33.3,6.2,0.0,60.4,0.0
+CPU006,T0018,13.1,2.0,0.0,84.8,0.0
+CPU007,T0018,4.1,1.0,1.0,93.9,0.0
+CPU008,T0018,88.1,7.9,0.0,4.0,0.0
+CPU009,T0018,32.6,7.4,0.0,60.0,0.0
+CPU010,T0018,26.6,6.4,0.0,67.0,0.0
+CPU011,T0018,29.9,8.2,1.0,60.8,0.0
+CPU012,T0018,29.2,8.3,1.0,61.5,0.0
+CPU_ALL,T0018,28.5,5.4,0.2,66.0,0.0,,12
+MEM,T0018,15686.2,-0.0,-0.0,2048.0,1508.8,-0.0,-0.0,2048.0,772.7,5645.4,3054.0,-1.0,108.8,0.0,9313.6
+VM,T0018,2546,0,0,29299,710672,104558,464,28,0,0,333949,0,0,11685,33,0,0,0,0,0,0,0,0,14903,0,0,0,0,0,0,0,0,0,0,0,0,0
+PROC,T0018,2,0,26392.7,-1.0,-1.0,-1.0,28.0,-1.0,-1.0,-1.0
+NET,T0018,4.0,0.0,4.0,0.0
+NETPACKET,T0018,65.9,0.0,65.9,0.0
+JFSFILE,T0018,16.0,0.0,16.0,16.0,16.0,16.0
+DISKBUSY,T0018,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,1.0
+DISKREAD,T0018,0.0,0.0,0.0,0.0,0.0,463.4,0.0,0.0,463.4
+DISKWRITE,T0018,0.0,0.0,0.0,0.0,0.0,28.0,0.0,0.0,28.0
+DISKXFER,T0018,0.0,0.0,0.0,0.0,0.0,46.9,0.0,0.0,46.9
+DISKBSIZE,T0018,0.0,0.0,0.0,0.0,0.0,10.5,0.0,0.0,10.5
+ZZZZ,T0019,11:10:09,30-NOV-2026
+CPU001,T0019,23.1,7.7,0.0,69.2,0.0
+CPU002,T0019,31.6,8.4,0.0,60.0,0.0
+CPU003,T0019,31.6,9.5,0.0,58.9,0.0
+CPU004,T0019,17.2,6.5,0.0,76.3,0.0
+CPU005,T0019,35.4,10.4,1.0,53.1,0.0
+CPU006,T0019,33.7,5.1,0.0,61.2,0.0
+CPU007,T0019,25.0,8.7,0.0,66.3,0.0
+CPU008,T0019,18.8,4.2,0.0,77.1,0.0
+CPU009,T0019,30.3,11.2,1.1,57.3,0.0
+CPU010,T0019,29.3,9.8,1.1,59.8,0.0
+CPU011,T0019,27.7,11.7,0.0,60.6,0.0
+CPU012,T0019,36.8,9.5,0.0,53.7,0.0
+CPU_ALL,T0019,28.6,8.3,0.2,62.9,0.0,,12
+MEM,T0019,15686.2,-0.0,-0.0,2048.0,1512.0,-0.0,-0.0,2048.0,772.8,5645.7,3047.3,-1.0,108.8,0.0,9313.7
+VM,T0019,2547,0,0,29423,710452,104556,16,384,0,0,19248,0,0,17471,4,0,0,0,0,0,0,0,0,17666,0,0,0,0,0,0,0,0,0,0,0,0,0
+PROC,T0019,5,0,31749.2,-1.0,-1.0,-1.0,79.8,-1.0,-1.0,-1.0
+NET,T0019,0.0,0.0,0.0,0.0
+NETPACKET,T0019,0.0,0.0,0.0,0.0
+JFSFILE,T0019,16.0,0.0,16.0,16.0,16.0,16.0
+DISKBUSY,T0019,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,1.0
+DISKREAD,T0019,0.0,0.0,0.0,0.0,0.0,16.0,0.0,0.0,16.0
+DISKWRITE,T0019,0.0,0.0,0.0,0.0,0.0,383.0,0.0,0.0,383.0
+DISKXFER,T0019,0.0,0.0,0.0,0.0,0.0,9.0,0.0,0.0,9.0
+DISKBSIZE,T0019,0.0,0.0,0.0,0.0,0.0,44.4,0.0,0.0,44.4
+ZZZZ,T0020,11:10:10,30-NOV-2026
+CPU001,T0020,37.0,9.8,1.1,52.2,0.0
+CPU002,T0020,28.3,6.5,1.1,64.1,0.0
+CPU003,T0020,39.4,10.6,0.0,50.0,0.0
+CPU004,T0020,28.4,7.4,0.0,64.2,0.0
+CPU005,T0020,41.5,9.6,1.1,47.9,0.0
+CPU006,T0020,37.9,6.3,0.0,55.8,0.0
+CPU007,T0020,44.8,10.4,0.0,44.8,0.0
+CPU008,T0020,34.0,6.2,0.0,59.8,0.0
+CPU009,T0020,48.9,13.3,0.0,37.8,0.0
+CPU010,T0020,43.2,12.6,0.0,44.2,0.0
+CPU011,T0020,49.5,12.6,0.0,37.9,0.0
+CPU012,T0020,43.8,12.5,1.0,42.7,0.0
+CPU_ALL,T0020,39.7,9.8,0.4,50.1,0.0,,12
+MEM,T0020,15686.2,-0.0,-0.0,2048.0,1418.9,-0.0,-0.0,2048.0,829.6,5702.6,3060.9,-1.0,108.8,0.0,9313.7
+VM,T0020,2552,0,0,29286,710422,104556,16,116,0,0,14057,0,0,12679,2,0,0,0,0,0,0,0,0,32645,0,0,0,0,0,0,0,0,0,0,0,0,0
+PROC,T0020,9,0,30195.4,-1.0,-1.0,-1.0,3.0,-1.0,-1.0,-1.0
+NET,T0020,0.0,0.0,0.0,0.0
+NETPACKET,T0020,0.0,0.0,0.0,0.0
+JFSFILE,T0020,16.0,0.0,16.0,16.0,16.0,16.0
+DISKBUSY,T0020,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0
+DISKREAD,T0020,0.0,0.0,0.0,0.0,0.0,16.0,0.0,0.0,16.0
+DISKWRITE,T0020,0.0,0.0,0.0,0.0,0.0,115.9,0.0,0.0,115.9
+DISKXFER,T0020,0.0,0.0,0.0,0.0,0.0,15.0,0.0,0.0,15.0
+DISKBSIZE,T0020,0.0,0.0,0.0,0.0,0.0,8.8,0.0,0.0,8.8
+ZZZZ,T0021,11:10:11,30-NOV-2026
+CPU001,T0021,26.1,9.8,0.0,64.1,0.0
+CPU002,T0021,48.5,5.2,0.0,46.4,0.0
+CPU003,T0021,38.3,7.4,1.1,53.2,0.0
+CPU004,T0021,29.2,6.2,0.0,64.6,0.0
+CPU005,T0021,41.2,8.2,0.0,50.5,0.0
+CPU006,T0021,29.6,6.1,1.0,63.3,0.0
+CPU007,T0021,38.7,7.5,1.1,52.7,0.0
+CPU008,T0021,34.4,5.2,0.0,60.4,0.0
+CPU009,T0021,51.1,12.2,0.0,36.7,0.0
+CPU010,T0021,47.4,11.6,0.0,41.1,0.0
+CPU011,T0021,51.6,11.6,0.0,36.8,0.0
+CPU012,T0021,49.5,10.8,0.0,39.8,0.0
+CPU_ALL,T0021,40.3,8.6,0.2,50.9,0.0,,12
+MEM,T0021,15686.2,-0.0,-0.0,2048.0,1433.6,-0.0,-0.0,2048.0,836.7,5709.6,3040.9,-1.0,108.8,0.0,9311.0
+VM,T0021,2553,0,0,29258,710470,104556,0,36,0,0,23116,0,0,13321,0,0,0,0,0,0,0,0,0,18705,0,0,0,0,0,0,0,0,0,0,0,0,0
+PROC,T0021,8,0,29860.8,-1.0,-1.0,-1.0,3.0,-1.0,-1.0,-1.0
+NET,T0021,0.0,0.0,0.0,0.0
+NETPACKET,T0021,0.0,0.0,0.0,0.0
+JFSFILE,T0021,16.0,0.0,16.0,16.0,16.0,16.0
+DISKBUSY,T0021,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,2.0
+DISKREAD,T0021,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+DISKWRITE,T0021,0.0,0.0,0.0,0.0,0.0,35.9,0.0,0.0,35.9
+DISKXFER,T0021,0.0,0.0,0.0,0.0,0.0,15.0,0.0,0.0,15.0
+DISKBSIZE,T0021,0.0,0.0,0.0,0.0,0.0,2.4,0.0,0.0,2.4
+ZZZZ,T0022,11:10:12,30-NOV-2026
+CPU001,T0022,31.9,13.2,0.0,54.9,0.0
+CPU002,T0022,30.0,6.7,0.0,63.3,0.0
+CPU003,T0022,37.0,9.8,0.0,53.3,0.0
+CPU004,T0022,26.8,10.3,1.0,61.9,0.0
+CPU005,T0022,29.7,9.9,0.0,60.4,0.0
+CPU006,T0022,32.3,6.2,0.0,61.5,0.0
+CPU007,T0022,29.7,8.8,1.1,60.4,0.0
+CPU008,T0022,34.3,8.1,1.0,56.6,0.0
+CPU009,T0022,53.8,16.1,1.1,29.0,0.0
+CPU010,T0022,49.5,12.1,0.0,38.5,0.0
+CPU011,T0022,47.9,12.8,0.0,39.4,0.0
+CPU012,T0022,48.4,14.0,0.0,37.6,0.0
+CPU_ALL,T0022,37.6,10.6,0.4,51.3,0.0,,12
+MEM,T0022,15686.2,-0.0,-0.0,2048.0,1455.8,-0.0,-0.0,2048.0,827.3,5700.2,3043.4,-1.0,108.8,0.0,9311.0
+VM,T0022,619,0,0,29439,710378,104556,0,9484,0,0,17325,0,0,14143,0,0,0,0,0,0,0,2,0,15647,0,0,0,0,0,0,0,0,0,0,0,0,0
+PROC,T0022,3,0,33531.9,-1.0,-1.0,-1.0,61.8,-1.0,-1.0,-1.0
+NET,T0022,0.0,0.0,0.0,0.0
+NETPACKET,T0022,0.0,0.0,0.0,0.0
+JFSFILE,T0022,16.0,0.0,16.0,16.0,16.0,16.0
+DISKBUSY,T0022,0.0,0.0,0.0,0.0,0.0,2.0,0.0,0.0,1.0
+DISKREAD,T0022,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+DISKWRITE,T0022,0.0,0.0,0.0,0.0,0.0,9457.2,0.0,0.0,9457.2
+DISKXFER,T0022,0.0,0.0,0.0,0.0,0.0,214.4,0.0,0.0,214.4
+DISKBSIZE,T0022,0.0,0.0,0.0,0.0,0.0,44.1,0.0,0.0,44.1
+ZZZZ,T0023,11:10:13,30-NOV-2026
+CPU001,T0023,31.1,6.7,0.0,62.2,0.0
+CPU002,T0023,29.0,4.3,0.0,66.7,0.0
+CPU003,T0023,24.7,7.5,0.0,67.7,0.0
+CPU004,T0023,34.4,4.2,0.0,61.5,0.0
+CPU005,T0023,27.4,8.4,0.0,64.2,0.0
+CPU006,T0023,45.9,3.1,0.0,51.0,0.0
+CPU007,T0023,25.5,10.6,0.0,63.8,0.0
+CPU008,T0023,27.8,7.2,0.0,64.9,0.0
+CPU009,T0023,37.0,13.0,0.0,50.0,0.0
+CPU010,T0023,35.8,10.5,1.1,52.6,0.0
+CPU011,T0023,35.1,10.6,1.1,53.2,0.0
+CPU012,T0023,34.0,8.5,0.0,57.4,0.0
+CPU_ALL,T0023,32.4,7.9,0.3,59.5,0.0,,12
+MEM,T0023,15686.2,-0.0,-0.0,2048.0,1426.2,-0.0,-0.0,2048.0,828.0,5701.2,3064.0,-1.0,108.8,0.0,9311.2
+VM,T0023,1029,0,0,29301,710362,104555,0,220,0,0,16137,0,0,17533,0,0,0,0,0,0,0,0,0,21725,0,0,0,0,0,0,0,0,0,0,0,0,0
+PROC,T0023,3,0,29197.2,-1.0,-1.0,-1.0,21.0,-1.0,-1.0,-1.0
+NET,T0023,0.0,0.0,0.0,0.0
+NETPACKET,T0023,0.0,0.0,0.0,0.0
+JFSFILE,T0023,16.0,0.0,16.0,16.0,16.0,16.0
+DISKBUSY,T0023,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,1.0
+DISKREAD,T0023,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+DISKWRITE,T0023,0.0,0.0,0.0,0.0,0.0,219.6,0.0,0.0,219.6
+DISKXFER,T0023,0.0,0.0,0.0,0.0,0.0,20.0,0.0,0.0,20.0
+DISKBSIZE,T0023,0.0,0.0,0.0,0.0,0.0,11.0,0.0,0.0,11.0
+ZZZZ,T0024,11:10:14,30-NOV-2026
+CPU001,T0024,35.5,10.8,1.1,52.7,0.0
+CPU002,T0024,33.0,9.6,0.0,57.4,0.0
+CPU003,T0024,36.8,10.5,1.1,51.6,0.0
+CPU004,T0024,35.4,9.4,0.0,55.2,0.0
+CPU005,T0024,43.8,9.4,1.0,45.8,0.0
+CPU006,T0024,29.9,9.3,0.0,60.8,0.0
+CPU007,T0024,37.9,10.5,0.0,51.6,0.0
+CPU008,T0024,36.5,8.3,0.0,55.2,0.0
+CPU009,T0024,48.9,14.4,1.1,35.6,0.0
+CPU010,T0024,47.8,13.0,0.0,39.1,0.0
+CPU011,T0024,48.4,11.8,0.0,39.8,0.0
+CPU012,T0024,46.8,11.7,1.1,40.4,0.0
+CPU_ALL,T0024,40.0,10.6,0.3,49.1,0.0,,12
+MEM,T0024,15686.2,-0.0,-0.0,2048.0,1402.1,-0.0,-0.0,2048.0,832.4,5709.6,3101.8,-1.0,109.0,0.0,9315.0
+VM,T0024,1397,0,0,29294,711666,104555,3252,348,0,0,33066,0,0,35228,2,0,0,0,0,0,0,0,0,42542,0,0,0,0,0,0,0,0,0,0,0,0,0
+PROC,T0024,9,0,32137.6,-1.0,-1.0,-1.0,8.0,-1.0,-1.0,-1.0
+NET,T0024,0.0,0.1,0.0,0.0
+NETPACKET,T0024,0.0,1.0,0.0,0.0
+JFSFILE,T0024,16.0,0.0,16.0,16.0,16.0,16.0
+DISKBUSY,T0024,0.0,0.0,0.0,0.0,0.0,2.0,0.0,0.0,3.0
+DISKREAD,T0024,0.0,0.0,0.0,0.0,0.0,3246.4,0.0,0.0,3246.4
+DISKWRITE,T0024,0.0,0.0,0.0,0.0,0.0,347.4,0.0,0.0,347.4
+DISKXFER,T0024,0.0,0.0,0.0,0.0,0.0,194.7,0.0,0.0,194.7
+DISKBSIZE,T0024,0.0,0.0,0.0,0.0,0.0,18.5,0.0,0.0,18.5
+ZZZZ,T0025,11:10:15,30-NOV-2026
+CPU001,T0025,40.2,10.9,1.1,47.8,0.0
+CPU002,T0025,46.8,10.6,0.0,42.6,0.0
+CPU003,T0025,35.5,9.7,0.0,54.8,0.0
+CPU004,T0025,54.6,13.4,0.0,32.0,0.0
+CPU005,T0025,44.2,9.5,0.0,46.3,0.0
+CPU006,T0025,62.2,8.2,1.0,28.6,0.0
+CPU007,T0025,53.6,14.4,1.0,30.9,0.0
+CPU008,T0025,32.6,7.4,0.0,60.0,0.0
+CPU009,T0025,57.3,13.5,0.0,29.2,0.0
+CPU010,T0025,58.3,13.5,0.0,28.1,0.0
+CPU011,T0025,52.1,16.0,0.0,31.9,0.0
+CPU012,T0025,58.9,14.7,0.0,26.3,0.0
+CPU_ALL,T0025,49.7,11.8,0.3,38.2,0.0,,12
+MEM,T0025,15686.2,-0.0,-0.0,2048.0,1331.2,-0.0,-0.0,2048.0,832.3,5712.1,3118.4,-1.0,109.3,0.0,9317.3
+VM,T0025,1363,0,0,29303,712442,104555,2776,1356,0,0,51259,0,0,51692,10,0,0,0,0,0,0,0,0,56342,0,0,0,0,0,0,0,0,0,0,0,0,0
+PROC,T0025,10,0,40534.4,-1.0,-1.0,-1.0,57.9,-1.0,-1.0,-1.0
+NET,T0025,0.0,0.0,0.0,0.0
+NETPACKET,T0025,0.0,0.0,0.0,0.0
+JFSFILE,T0025,16.0,0.0,16.0,16.0,16.0,16.0
+DISKBUSY,T0025,0.0,0.0,0.0,0.0,0.0,2.0,0.0,0.0,2.0
+DISKREAD,T0025,0.0,0.0,0.0,0.0,0.0,2772.9,0.0,0.0,2772.9
+DISKWRITE,T0025,0.0,0.0,0.0,0.0,0.0,1354.5,0.0,0.0,1354.5
+DISKXFER,T0025,0.0,0.0,0.0,0.0,0.0,320.6,0.0,0.0,320.6
+DISKBSIZE,T0025,0.0,0.0,0.0,0.0,0.0,12.9,0.0,0.0,12.9
+ZZZZ,T0026,11:10:16,30-NOV-2026
+CPU001,T0026,37.2,12.8,0.0,50.0,0.0
+CPU002,T0026,44.7,8.5,1.1,45.7,0.0
+CPU003,T0026,39.2,8.2,1.0,51.5,0.0
+CPU004,T0026,61.2,7.1,0.0,31.6,0.0
+CPU005,T0026,37.6,8.6,0.0,53.8,0.0
+CPU006,T0026,46.9,4.2,0.0,49.0,0.0
+CPU007,T0026,53.7,9.5,0.0,36.8,0.0
+CPU008,T0026,35.1,6.2,0.0,58.8,0.0
+CPU009,T0026,51.6,15.8,0.0,32.6,0.0
+CPU010,T0026,51.1,12.8,0.0,36.2,0.0
+CPU011,T0026,57.1,10.2,0.0,32.7,0.0
+CPU012,T0026,50.5,11.3,0.0,38.1,0.0
+CPU_ALL,T0026,47.2,9.6,0.3,42.9,0.0,,12
+MEM,T0026,15686.2,-0.0,-0.0,2048.0,1311.6,-0.0,-0.0,2048.0,834.5,5714.8,3140.8,-1.0,109.4,0.0,9317.9
+VM,T0026,1438,0,0,29313,712702,104555,392,44,0,0,35976,0,0,35303,0,0,0,0,0,0,0,0,0,41968,0,0,0,0,0,0,0,0,0,0,0,0,0
+PROC,T0026,7,0,38893.1,-1.0,-1.0,-1.0,6.0,-1.0,-1.0,-1.0
+NET,T0026,0.0,0.0,0.0,0.0
+NETPACKET,T0026,0.0,0.0,0.0,0.0
+JFSFILE,T0026,16.0,0.0,16.0,16.0,16.0,16.0
+DISKBUSY,T0026,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,1.0
+DISKREAD,T0026,0.0,0.0,0.0,0.0,0.0,391.5,0.0,0.0,391.5
+DISKWRITE,T0026,0.0,0.0,0.0,0.0,0.0,43.9,0.0,0.0,43.9
+DISKXFER,T0026,0.0,0.0,0.0,0.0,0.0,53.9,0.0,0.0,53.9
+DISKBSIZE,T0026,0.0,0.0,0.0,0.0,0.0,8.1,0.0,0.0,8.1
+ZZZZ,T0027,11:10:17,30-NOV-2026
+CPU001,T0027,36.2,10.6,0.0,53.2,0.0
+CPU002,T0027,64.3,10.2,0.0,25.5,0.0
+CPU003,T0027,37.5,9.4,0.0,53.1,0.0
+CPU004,T0027,63.3,11.2,0.0,25.5,0.0
+CPU005,T0027,47.4,9.3,1.0,42.3,0.0
+CPU006,T0027,43.9,10.2,0.0,45.9,0.0
+CPU007,T0027,43.6,11.7,0.0,44.7,0.0
+CPU008,T0027,41.8,9.2,0.0,49.0,0.0
+CPU009,T0027,53.2,16.0,0.0,30.9,0.0
+CPU010,T0027,51.0,16.7,0.0,32.3,0.0
+CPU011,T0027,59.4,11.5,0.0,29.2,0.0
+CPU012,T0027,52.1,16.0,0.0,31.9,0.0
+CPU_ALL,T0027,49.6,11.8,0.1,38.5,0.0,,12
+MEM,T0027,15686.2,-0.0,-0.0,2048.0,1203.1,-0.0,-0.0,2048.0,832.2,5717.7,3165.9,-1.0,109.4,0.0,9323.0
+VM,T0027,914,0,0,29328,712772,104555,5248,2360,0,0,91521,0,0,86757,0,0,0,0,0,0,0,0,0,98504,0,0,0,0,0,0,0,0,0,0,0,0,0
+PROC,T0027,5,0,37894.2,-1.0,-1.0,-1.0,17.0,-1.0,-1.0,-1.0
+NET,T0027,0.0,0.0,0.0,0.0
+NETPACKET,T0027,0.0,0.0,0.0,0.0
+JFSFILE,T0027,16.0,0.0,16.0,16.0,16.0,16.0
+DISKBUSY,T0027,0.0,0.0,0.0,0.0,0.0,2.0,0.0,0.0,3.0
+DISKREAD,T0027,0.0,0.0,0.0,0.0,0.0,5235.5,0.0,0.0,5235.5
+DISKWRITE,T0027,0.0,0.0,0.0,0.0,0.0,2354.4,0.0,0.0,2354.4
+DISKXFER,T0027,0.0,0.0,0.0,0.0,0.0,429.0,0.0,0.0,429.0
+DISKBSIZE,T0027,0.0,0.0,0.0,0.0,0.0,17.7,0.0,0.0,17.7
+ZZZZ,T0028,11:10:18,30-NOV-2026
+CPU001,T0028,38.5,8.3,0.0,53.1,0.0
+CPU002,T0028,42.3,7.2,0.0,50.5,0.0
+CPU003,T0028,35.4,8.3,0.0,56.2,0.0
+CPU004,T0028,50.0,8.2,0.0,41.8,0.0
+CPU005,T0028,51.0,7.1,0.0,41.8,0.0
+CPU006,T0028,42.0,23.0,0.0,35.0,0.0
+CPU007,T0028,61.2,7.1,0.0,31.6,0.0
+CPU008,T0028,46.9,3.1,0.0,50.0,0.0
+CPU009,T0028,50.5,10.5,1.1,37.9,0.0
+CPU010,T0028,49.0,11.2,1.0,38.8,0.0
+CPU011,T0028,46.9,10.2,1.0,41.8,0.0
+CPU012,T0028,45.9,10.2,1.0,42.9,0.0
+CPU_ALL,T0028,46.7,9.7,0.2,43.4,0.0,,12
+MEM,T0028,15686.2,-0.0,-0.0,2048.0,919.7,-0.0,-0.0,2048.0,822.3,5719.5,3462.1,-1.0,109.4,0.0,9327.3
+VM,T0028,1032,0,0,29543,718368,104535,10340,7792,0,0,49597,0,0,112438,81,0,0,0,0,0,0,4,0,126880,0,0,0,0,0,0,0,0,0,0,0,0,0
+PROC,T0028,10,1,37897.7,-1.0,-1.0,-1.0,85.9,-1.0,-1.0,-1.0
+NET,T0028,0.0,0.0,0.0,0.0
+NETPACKET,T0028,0.0,0.0,0.0,0.0
+JFSFILE,T0028,16.0,0.0,16.0,16.0,16.0,16.0
+DISKBUSY,T0028,0.0,0.0,0.0,0.0,0.0,3.0,0.0,0.0,3.0
+DISKREAD,T0028,0.0,0.0,0.0,0.0,0.0,10328.2,0.0,0.0,10328.2
+DISKWRITE,T0028,0.0,0.0,0.0,0.0,0.0,7783.1,0.0,0.0,7783.1
+DISKXFER,T0028,0.0,0.0,0.0,0.0,0.0,446.5,0.0,0.0,446.5
+DISKBSIZE,T0028,0.0,0.0,0.0,0.0,0.0,40.6,0.0,0.0,40.6
+ZZZZ,T0029,11:10:19,30-NOV-2026
+CPU001,T0029,47.8,6.5,0.0,45.7,0.0
+CPU002,T0029,27.4,6.3,1.1,65.3,0.0
+CPU003,T0029,44.2,6.3,1.1,48.4,0.0
+CPU004,T0029,37.8,5.1,1.0,56.1,0.0
+CPU005,T0029,17.3,4.1,0.0,78.6,0.0
+CPU006,T0029,93.9,2.0,0.0,4.1,0.0
+CPU007,T0029,43.9,8.2,1.0,46.9,0.0
+CPU008,T0029,22.7,3.1,0.0,74.2,0.0
+CPU009,T0029,41.1,11.6,0.0,47.4,0.0
+CPU010,T0029,40.8,8.2,0.0,51.0,0.0
+CPU011,T0029,37.1,11.3,0.0,51.5,0.0
+CPU012,T0029,32.3,8.3,0.0,59.4,0.0
+CPU_ALL,T0029,40.6,6.8,0.3,52.3,0.0,,12
+MEM,T0029,15686.2,-0.0,-0.0,2048.0,927.8,-0.0,-0.0,2048.0,822.0,5719.2,3456.9,-1.0,109.4,0.0,9327.3
+VM,T0029,1040,0,0,29547,718409,104535,0,164,0,0,32444,0,0,24542,0,0,0,0,0,0,0,0,0,31035,0,0,0,0,0,0,0,0,0,0,0,0,0
+PROC,T0029,4,0,33468.2,-1.0,-1.0,-1.0,31.0,-1.0,-1.0,-1.0
+NET,T0029,2.7,0.0,2.7,0.0
+NETPACKET,T0029,40.9,0.0,40.9,0.0
+JFSFILE,T0029,16.0,0.0,16.0,16.0,16.0,16.0
+DISKBUSY,T0029,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,1.0
+DISKREAD,T0029,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+DISKWRITE,T0029,0.0,0.0,0.0,0.0,0.0,163.8,0.0,0.0,163.8
+DISKXFER,T0029,0.0,0.0,0.0,0.0,0.0,12.0,0.0,0.0,12.0
+DISKBSIZE,T0029,0.0,0.0,0.0,0.0,0.0,13.7,0.0,0.0,13.7
+ZZZZ,T0030,11:10:20,30-NOV-2026
+CPU001,T0030,25.8,4.3,0.0,69.9,0.0
+CPU002,T0030,13.4,3.1,0.0,83.5,0.0
+CPU003,T0030,18.6,3.1,0.0,78.4,0.0
+CPU004,T0030,22.0,7.0,0.0,71.0,0.0
+CPU005,T0030,5.0,2.0,1.0,92.0,0.0
+CPU006,T0030,100.0,0.0,0.0,0.0,0.0
+CPU007,T0030,17.9,6.3,0.0,75.8,0.0
+CPU008,T0030,14.9,3.0,1.0,81.2,0.0
+CPU009,T0030,25.5,5.1,0.0,69.4,0.0
+CPU010,T0030,22.7,4.1,1.0,72.2,0.0
+CPU011,T0030,20.2,5.1,0.0,74.7,0.0
+CPU012,T0030,20.4,6.1,0.0,73.5,0.0
+CPU_ALL,T0030,25.5,3.9,0.4,70.1,0.0,,12
+MEM,T0030,15686.2,-0.0,-0.0,2048.0,931.5,-0.0,-0.0,2048.0,822.0,5719.2,3447.8,-1.0,109.4,0.0,9327.0
+VM,T0030,1043,0,0,29546,718374,104535,12,28,0,0,10712,0,0,4752,0,0,0,0,0,0,0,0,0,8251,0,0,0,0,0,0,0,0,0,0,0,0,0
+PROC,T0030,7,0,25876.5,-1.0,-1.0,-1.0,1.0,-1.0,-1.0,-1.0
+NET,T0030,0.2,0.0,0.2,0.0
+NETPACKET,T0030,3.0,0.0,3.0,0.0
+JFSFILE,T0030,16.0,0.0,16.0,16.0,16.0,16.0
+DISKBUSY,T0030,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+DISKREAD,T0030,0.0,0.0,0.0,0.0,0.0,12.0,0.0,0.0,12.0
+DISKWRITE,T0030,0.0,0.0,0.0,0.0,0.0,28.0,0.0,0.0,28.0
+DISKXFER,T0030,0.0,0.0,0.0,0.0,0.0,14.0,0.0,0.0,14.0
+DISKBSIZE,T0030,0.0,0.0,0.0,0.0,0.0,2.9,0.0,0.0,2.9
+ZZZZ,T0031,11:10:21,30-NOV-2026
+CPU001,T0031,35.4,8.3,1.0,55.2,0.0
+CPU002,T0031,45.3,8.4,0.0,46.3,0.0
+CPU003,T0031,35.4,8.3,0.0,56.2,0.0
+CPU004,T0031,35.4,5.2,0.0,59.4,0.0
+CPU005,T0031,10.4,5.2,0.0,84.4,0.0
+CPU006,T0031,100.0,0.0,0.0,0.0,0.0
+CPU007,T0031,47.4,7.2,0.0,45.4,0.0
+CPU008,T0031,17.5,6.2,0.0,76.3,0.0
+CPU009,T0031,37.1,12.4,1.0,49.5,0.0
+CPU010,T0031,37.9,10.5,0.0,51.6,0.0
+CPU011,T0031,43.2,8.4,0.0,48.4,0.0
+CPU012,T0031,39.6,9.4,0.0,51.0,0.0
+CPU_ALL,T0031,40.6,7.3,0.3,51.8,0.0,,12
+MEM,T0031,15686.2,-0.0,-0.0,2048.0,933.7,-0.0,-0.0,2048.0,823.3,5720.5,3444.5,-1.0,109.4,0.0,9326.4
+VM,T0031,1044,0,0,29553,718527,104535,0,20,0,0,25698,0,0,21286,0,0,0,0,0,0,0,0,0,26094,0,0,0,0,0,0,0,0,0,0,0,0,0
+PROC,T0031,7,0,34373.4,-1.0,-1.0,-1.0,66.9,-1.0,-1.0,-1.0
+NET,T0031,3.8,0.0,3.8,0.0
+NETPACKET,T0031,62.9,0.0,62.9,0.0
+JFSFILE,T0031,16.0,0.0,16.0,16.0,16.0,16.0
+DISKBUSY,T0031,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,1.0
+DISKREAD,T0031,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+DISKWRITE,T0031,0.0,0.0,0.0,0.0,0.0,20.0,0.0,0.0,20.0
+DISKXFER,T0031,0.0,0.0,0.0,0.0,0.0,8.0,0.0,0.0,8.0
+DISKBSIZE,T0031,0.0,0.0,0.0,0.0,0.0,2.5,0.0,0.0,2.5
+ZZZZ,T0032,11:10:22,30-NOV-2026
+CPU001,T0032,36.8,10.5,0.0,52.6,0.0
+CPU002,T0032,21.9,4.2,0.0,74.0,0.0
+CPU003,T0032,26.0,6.2,1.0,66.7,0.0
+CPU004,T0032,29.6,4.1,0.0,66.3,0.0
+CPU005,T0032,19.2,4.0,1.0,75.8,0.0
+CPU006,T0032,78.0,3.0,0.0,19.0,0.0
+CPU007,T0032,21.3,8.5,1.1,69.1,0.0
+CPU008,T0032,34.3,1.0,6.1,58.6,0.0
+CPU009,T0032,36.8,9.5,0.0,53.7,0.0
+CPU010,T0032,37.9,9.5,0.0,52.6,0.0
+CPU011,T0032,37.1,7.2,0.0,55.7,0.0
+CPU012,T0032,38.5,8.3,1.0,52.1,0.0
+CPU_ALL,T0032,34.8,6.4,0.7,58.1,0.0,,12
+MEM,T0032,15686.2,-0.0,-0.0,2048.0,940.5,-0.0,-0.0,2048.0,832.8,5731.0,3467.7,-1.0,109.5,0.0,9327.1
+VM,T0032,1081,0,0,29543,718950,104535,672,664,0,0,16954,0,0,17605,0,0,0,0,0,0,0,0,0,23170,0,0,0,0,0,0,0,0,0,0,0,0,0
+PROC,T0032,10,0,31432.8,-1.0,-1.0,-1.0,1.0,-1.0,-1.0,-1.0
+NET,T0032,0.2,0.0,0.2,0.0
+NETPACKET,T0032,3.0,0.0,3.0,0.0
+JFSFILE,T0032,16.0,0.0,16.0,16.0,16.0,16.0
+DISKBUSY,T0032,0.0,0.0,0.0,0.0,0.0,2.0,0.0,0.0,3.0
+DISKREAD,T0032,0.0,0.0,0.0,0.0,0.0,671.1,0.0,0.0,671.1
+DISKWRITE,T0032,0.0,0.0,0.0,0.0,0.0,663.1,0.0,0.0,663.1
+DISKXFER,T0032,0.0,0.0,0.0,0.0,0.0,86.9,0.0,0.0,86.9
+DISKBSIZE,T0032,0.0,0.0,0.0,0.0,0.0,15.4,0.0,0.0,15.4
+ZZZZ,T0033,11:10:23,30-NOV-2026
+CPU001,T0033,51.1,12.8,0.0,36.2,0.0
+CPU002,T0033,67.0,8.2,1.0,23.7,0.0
+CPU003,T0033,42.6,12.8,0.0,44.7,0.0
+CPU004,T0033,87.0,5.0,0.0,8.0,0.0
+CPU005,T0033,57.3,10.4,1.0,31.2,0.0
+CPU006,T0033,56.7,9.3,1.0,33.0,0.0
+CPU007,T0033,46.4,9.3,0.0,44.3,0.0
+CPU008,T0033,81.0,13.0,0.0,6.0,0.0
+CPU009,T0033,62.1,15.8,0.0,22.1,0.0
+CPU010,T0033,72.9,11.5,0.0,15.6,0.0
+CPU011,T0033,58.9,13.7,1.1,26.3,0.0
+CPU012,T0033,66.7,16.2,0.0,17.2,0.0
+CPU_ALL,T0033,62.6,11.6,0.4,25.3,0.0,,12
+MEM,T0033,15686.2,-0.0,-0.0,2048.0,836.0,-0.0,-0.0,2048.0,831.6,5729.8,3542.5,-1.0,109.5,0.0,9326.5
+VM,T0033,1082,0,0,29564,719116,104535,0,4,0,0,79453,0,0,88498,0,0,0,0,0,0,0,0,0,98141,0,0,0,0,0,0,0,0,0,0,0,0,0
+PROC,T0033,14,0,36684.0,-1.0,-1.0,-1.0,27.0,-1.0,-1.0,-1.0
+NET,T0033,3.8,0.0,3.8,0.0
+NETPACKET,T0033,62.9,0.0,62.9,0.0
+JFSFILE,T0033,16.0,0.0,16.0,16.0,16.0,16.0
+DISKBUSY,T0033,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0
+DISKREAD,T0033,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+DISKWRITE,T0033,0.0,0.0,0.0,0.0,0.0,4.0,0.0,0.0,4.0
+DISKXFER,T0033,0.0,0.0,0.0,0.0,0.0,2.0,0.0,0.0,2.0
+DISKBSIZE,T0033,0.0,0.0,0.0,0.0,0.0,2.0,0.0,0.0,2.0
+ZZZZ,T0034,11:10:24,30-NOV-2026
+CPU001,T0034,52.6,11.6,1.1,34.7,0.0
+CPU002,T0034,76.3,8.2,0.0,15.5,0.0
+CPU003,T0034,58.3,11.5,1.0,29.2,0.0
+CPU004,T0034,60.4,8.3,1.0,30.2,0.0
+CPU005,T0034,54.6,11.3,1.0,33.0,0.0
+CPU006,T0034,58.2,10.2,1.0,30.6,0.0
+CPU007,T0034,48.9,11.7,1.1,38.3,0.0
+CPU008,T0034,80.6,3.1,0.0,16.3,0.0
+CPU009,T0034,64.6,15.6,0.0,19.8,0.0
+CPU010,T0034,62.0,12.0,1.1,25.0,0.0
+CPU011,T0034,66.7,13.5,0.0,19.8,0.0
+CPU012,T0034,81.6,6.1,0.0,12.2,0.0
+CPU_ALL,T0034,63.8,10.3,0.5,25.3,0.0,,12
+MEM,T0034,15686.2,-0.0,-0.0,2048.0,800.9,-0.0,-0.0,2048.0,841.4,5739.7,3544.3,-1.0,109.5,0.0,9326.5
+VM,T0034,1081,0,0,29559,719085,104535,172,396,0,0,46001,0,0,39529,0,0,0,0,0,0,0,0,0,49000,0,0,0,0,0,0,0,0,0,0,0,0,0
+PROC,T0034,9,0,41758.3,-1.0,-1.0,-1.0,58.9,-1.0,-1.0,-1.0
+NET,T0034,0.2,0.0,0.2,0.0
+NETPACKET,T0034,3.0,0.0,3.0,0.0
+JFSFILE,T0034,16.0,0.0,16.0,16.0,16.0,16.0
+DISKBUSY,T0034,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,1.0
+DISKREAD,T0034,0.0,0.0,0.0,0.0,0.0,171.8,0.0,0.0,171.8
+DISKWRITE,T0034,0.0,0.0,0.0,0.0,0.0,395.5,0.0,0.0,395.5
+DISKXFER,T0034,0.0,0.0,0.0,0.0,0.0,55.9,0.0,0.0,55.9
+DISKBSIZE,T0034,0.0,0.0,0.0,0.0,0.0,10.1,0.0,0.0,10.1
+ZZZZ,T0035,11:10:25,30-NOV-2026
+CPU001,T0035,49.0,13.5,1.0,36.5,0.0
+CPU002,T0035,59.8,12.4,1.0,26.8,0.0
+CPU003,T0035,47.4,9.5,1.1,42.1,0.0
+CPU004,T0035,62.2,13.3,0.0,24.5,0.0
+CPU005,T0035,61.9,10.3,1.0,26.8,0.0
+CPU006,T0035,46.9,9.2,0.0,43.9,0.0
+CPU007,T0035,48.0,8.2,0.0,43.9,0.0
+CPU008,T0035,92.0,1.0,0.0,7.0,0.0
+CPU009,T0035,62.5,12.5,1.0,24.0,0.0
+CPU010,T0035,65.3,12.6,0.0,22.1,0.0
+CPU011,T0035,73.2,8.2,1.0,17.5,0.0
+CPU012,T0035,64.2,14.7,0.0,21.1,0.0
+CPU_ALL,T0035,61.2,10.2,0.4,28.1,0.0,,12
+MEM,T0035,15686.2,-0.0,-0.0,2048.0,710.2,-0.0,-0.0,2048.0,867.2,5766.6,3559.3,-1.0,109.5,0.0,9326.9
+VM,T0035,1103,0,0,29567,718989,104535,1224,0,0,0,73718,0,0,67089,0,0,0,0,0,0,0,0,0,84229,0,0,0,0,0,0,0,0,0,0,0,0,0
+PROC,T0035,15,0,32914.0,-1.0,-1.0,-1.0,10.0,-1.0,-1.0,-1.0
+NET,T0035,3.4,0.0,3.4,0.0
+NETPACKET,T0035,54.9,0.0,54.9,0.0
+JFSFILE,T0035,16.0,0.0,16.0,16.0,16.0,16.0
+DISKBUSY,T0035,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,2.0
+DISKREAD,T0035,0.0,0.0,0.0,0.0,0.0,1222.3,0.0,0.0,1222.3
+DISKWRITE,T0035,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+DISKXFER,T0035,0.0,0.0,0.0,0.0,0.0,26.0,0.0,0.0,26.0
+DISKBSIZE,T0035,0.0,0.0,0.0,0.0,0.0,47.1,0.0,0.0,47.1
+ZZZZ,T0036,11:10:26,30-NOV-2026
+CPU001,T0036,52.1,7.4,0.0,40.4,0.0
+CPU002,T0036,63.9,8.2,0.0,27.8,0.0
+CPU003,T0036,58.8,11.3,0.0,29.9,0.0
+CPU004,T0036,46.9,9.4,0.0,43.8,0.0
+CPU005,T0036,54.6,9.3,0.0,36.1,0.0
+CPU006,T0036,60.4,7.3,0.0,32.3,0.0
+CPU007,T0036,42.6,8.5,0.0,48.9,0.0
+CPU008,T0036,88.9,3.0,0.0,8.1,0.0
+CPU009,T0036,57.0,15.1,0.0,28.0,0.0
+CPU010,T0036,67.0,12.4,0.0,20.6,0.0
+CPU011,T0036,60.0,13.7,0.0,26.3,0.0
+CPU012,T0036,72.2,11.3,0.0,16.5,0.0
+CPU_ALL,T0036,60.3,9.9,0.2,29.7,0.0,,12
+MEM,T0036,15686.2,-0.0,-0.0,2048.0,660.4,-0.0,-0.0,2048.0,887.7,5787.6,3616.9,-1.0,109.5,0.0,9327.6
+VM,T0036,1114,0,0,29576,719126,104535,420,160,0,0,43648,0,0,49746,0,0,0,0,0,0,0,0,0,63506,0,0,0,0,0,0,0,0,0,0,0,0,0
+PROC,T0036,13,0,46074.6,-1.0,-1.0,-1.0,1.0,-1.0,-1.0,-1.0
+NET,T0036,0.2,0.0,0.2,0.0
+NETPACKET,T0036,3.0,0.0,3.0,0.0
+JFSFILE,T0036,16.0,0.0,16.0,16.0,16.0,16.0
+DISKBUSY,T0036,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0
+DISKREAD,T0036,0.0,0.0,0.0,0.0,0.0,419.6,0.0,0.0,419.6
+DISKWRITE,T0036,0.0,0.0,0.0,0.0,0.0,159.8,0.0,0.0,159.8
+DISKXFER,T0036,0.0,0.0,0.0,0.0,0.0,32.0,0.0,0.0,32.0
+DISKBSIZE,T0036,0.0,0.0,0.0,0.0,0.0,18.1,0.0,0.0,18.1
+ZZZZ,T0037,11:10:27,30-NOV-2026
+CPU001,T0037,34.7,9.5,0.0,55.8,0.0
+CPU002,T0037,30.5,6.3,0.0,63.2,0.0
+CPU003,T0037,23.2,7.4,1.1,68.4,0.0
+CPU004,T0037,65.3,2.0,0.0,32.7,0.0
+CPU005,T0037,32.3,8.3,0.0,59.4,0.0
+CPU006,T0037,29.6,4.1,0.0,66.3,0.0
+CPU007,T0037,42.9,5.1,1.0,51.0,0.0
+CPU008,T0037,32.7,5.0,0.0,62.4,0.0
+CPU009,T0037,38.4,13.1,1.0,47.5,0.0
+CPU010,T0037,42.9,9.2,1.0,46.9,0.0
+CPU011,T0037,39.8,10.2,0.0,50.0,0.0
+CPU012,T0037,41.2,9.3,0.0,49.5,0.0
+CPU_ALL,T0037,37.9,7.3,0.3,54.5,0.0,,12
+MEM,T0037,15686.2,-0.0,-0.0,2048.0,694.7,-0.0,-0.0,2048.0,878.8,5778.7,3625.4,-1.0,109.5,0.0,9327.6
+VM,T0037,1117,0,0,29579,719164,104535,8,0,0,0,27414,0,0,24245,0,0,0,0,0,0,0,0,0,27408,0,0,0,0,0,0,0,0,0,0,0,0,0
+PROC,T0037,3,0,36031.0,-1.0,-1.0,-1.0,64.9,-1.0,-1.0,-1.0
+NET,T0037,3.8,0.0,3.8,0.0
+NETPACKET,T0037,62.9,0.0,62.9,0.0
+JFSFILE,T0037,16.0,0.0,16.0,16.0,16.0,16.0
+DISKBUSY,T0037,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0
+DISKREAD,T0037,0.0,0.0,0.0,0.0,0.0,8.0,0.0,0.0,8.0
+DISKWRITE,T0037,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+DISKXFER,T0037,0.0,0.0,0.0,0.0,0.0,2.0,0.0,0.0,2.0
+DISKBSIZE,T0037,0.0,0.0,0.0,0.0,0.0,4.0,0.0,0.0,4.0
+ZZZZ,T0038,11:10:28,30-NOV-2026
+CPU001,T0038,29.2,4.2,0.0,66.7,0.0
+CPU002,T0038,16.5,5.2,0.0,78.4,0.0
+CPU003,T0038,40.4,2.0,0.0,57.6,0.0
+CPU004,T0038,65.7,0.0,0.0,34.3,0.0
+CPU005,T0038,26.0,4.2,0.0,69.8,0.0
+CPU006,T0038,19.6,3.1,0.0,77.3,0.0
+CPU007,T0038,30.6,6.1,0.0,63.3,0.0
+CPU008,T0038,9.2,1.0,1.0,88.8,0.0
+CPU009,T0038,30.3,7.1,0.0,62.6,0.0
+CPU010,T0038,30.0,8.0,0.0,62.0,0.0
+CPU011,T0038,22.7,7.2,0.0,70.1,0.0
+CPU012,T0038,23.8,7.9,0.0,68.3,0.0
+CPU_ALL,T0038,28.7,4.6,0.2,66.6,0.0,,12
+MEM,T0038,15686.2,-0.0,-0.0,2048.0,703.6,-0.0,-0.0,2048.0,878.0,5777.9,3620.2,-1.0,109.6,0.0,9327.6
+VM,T0038,1120,0,0,29554,719113,104535,4,176,0,0,14538,0,0,10216,0,0,0,0,0,0,0,0,0,13062,0,0,0,0,0,0,0,0,0,0,0,0,0
+PROC,T0038,5,0,25501.7,-1.0,-1.0,-1.0,20.0,-1.0,-1.0,-1.0
+NET,T0038,0.2,0.0,0.2,0.0
+NETPACKET,T0038,3.0,0.0,3.0,0.0
+JFSFILE,T0038,16.0,0.0,16.0,16.0,16.0,16.0
+DISKBUSY,T0038,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,1.0
+DISKREAD,T0038,0.0,0.0,0.0,0.0,0.0,4.0,0.0,0.0,4.0
+DISKWRITE,T0038,0.0,0.0,0.0,0.0,0.0,175.9,0.0,0.0,175.9
+DISKXFER,T0038,0.0,0.0,0.0,0.0,0.0,26.0,0.0,0.0,26.0
+DISKBSIZE,T0038,0.0,0.0,0.0,0.0,0.0,6.9,0.0,0.0,6.9
+ZZZZ,T0039,11:10:29,30-NOV-2026
+CPU001,T0039,30.5,3.2,1.1,65.3,0.0
+CPU002,T0039,13.5,4.2,0.0,82.3,0.0
+CPU003,T0039,14.1,3.0,1.0,81.8,0.0
+CPU004,T0039,35.4,2.0,0.0,62.6,0.0
+CPU005,T0039,22.7,3.1,0.0,74.2,0.0
+CPU006,T0039,17.5,1.0,0.0,81.4,0.0
+CPU007,T0039,13.3,3.1,0.0,83.7,0.0
+CPU008,T0039,73.7,1.0,0.0,25.3,0.0
+CPU009,T0039,22.4,10.2,0.0,67.3,0.0
+CPU010,T0039,25.5,7.1,0.0,67.3,0.0
+CPU011,T0039,21.4,8.2,0.0,70.4,0.0
+CPU012,T0039,18.8,4.2,0.0,77.1,0.0
+CPU_ALL,T0039,25.9,4.1,0.0,70.0,0.0,,12
+MEM,T0039,15686.2,-0.0,-0.0,2048.0,714.6,-0.0,-0.0,2048.0,878.0,5777.9,3608.8,-1.0,109.6,0.0,9327.6
+VM,T0039,1123,0,0,29599,719171,104535,0,0,0,0,15801,0,0,10741,0,0,0,0,0,0,0,0,0,12836,0,0,0,0,0,0,0,0,0,0,0,0,0
+PROC,T0039,2,0,24685.9,-1.0,-1.0,-1.0,35.0,-1.0,-1.0,-1.0
+NET,T0039,3.7,0.0,3.7,0.0
+NETPACKET,T0039,60.9,0.0,60.9,0.0
+JFSFILE,T0039,16.0,0.0,16.0,16.0,16.0,16.0
+DISKBUSY,T0039,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+DISKREAD,T0039,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+DISKWRITE,T0039,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+DISKXFER,T0039,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+DISKBSIZE,T0039,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+ZZZZ,T0040,11:10:30,30-NOV-2026
+CPU001,T0040,24.2,5.3,0.0,70.5,0.0
+CPU002,T0040,23.7,7.2,0.0,69.1,0.0
+CPU003,T0040,21.9,6.2,0.0,71.9,0.0
+CPU004,T0040,41.0,6.0,0.0,53.0,0.0
+CPU005,T0040,33.3,7.1,1.0,58.6,0.0
+CPU006,T0040,17.3,4.1,0.0,78.6,0.0
+CPU007,T0040,10.2,4.1,0.0,85.7,0.0
+CPU008,T0040,100.0,0.0,0.0,0.0,0.0
+CPU009,T0040,34.7,9.5,0.0,55.8,0.0
+CPU010,T0040,35.1,8.2,0.0,56.7,0.0
+CPU011,T0040,34.0,6.2,1.0,58.8,0.0
+CPU012,T0040,31.0,10.0,0.0,59.0,0.0
+CPU_ALL,T0040,34.2,6.2,0.1,59.5,0.0,,12
+MEM,T0040,15686.2,-0.0,-0.0,2048.0,731.1,-0.0,-0.0,2048.0,876.6,5776.5,3604.5,-1.0,109.6,0.0,9327.6
+VM,T0040,1123,0,0,29584,719135,104535,0,28,0,0,21759,0,0,16560,0,0,0,0,0,0,0,0,0,20347,0,0,0,0,0,0,0,0,0,0,0,0,0
+PROC,T0040,7,1,31586.0,-1.0,-1.0,-1.0,59.0,-1.0,-1.0,-1.0
+NET,T0040,0.2,0.0,0.2,0.0
+NETPACKET,T0040,3.0,0.0,3.0,0.0
+JFSFILE,T0040,16.0,0.0,16.0,16.0,16.0,16.0
+DISKBUSY,T0040,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+DISKREAD,T0040,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+DISKWRITE,T0040,0.0,0.0,0.0,0.0,0.0,28.0,0.0,0.0,28.0
+DISKXFER,T0040,0.0,0.0,0.0,0.0,0.0,11.0,0.0,0.0,11.0
+DISKBSIZE,T0040,0.0,0.0,0.0,0.0,0.0,2.5,0.0,0.0,2.5
+ZZZZ,T0041,11:10:31,30-NOV-2026
+CPU001,T0041,45.7,4.3,0.0,50.0,0.0
+CPU002,T0041,16.1,4.3,0.0,79.6,0.0
+CPU003,T0041,24.2,4.2,0.0,71.6,0.0
+CPU004,T0041,30.9,2.1,1.0,66.0,0.0
+CPU005,T0041,22.9,4.2,0.0,72.9,0.0
+CPU006,T0041,21.2,3.0,0.0,75.8,0.0
+CPU007,T0041,34.0,2.1,1.1,62.8,0.0
+CPU008,T0041,24.2,0.0,0.0,75.8,0.0
+CPU009,T0041,24.7,7.5,0.0,67.7,0.0
+CPU010,T0041,25.0,7.3,0.0,67.7,0.0
+CPU011,T0041,27.1,8.3,0.0,64.6,0.0
+CPU012,T0041,28.4,5.3,0.0,66.3,0.0
+CPU_ALL,T0041,27.1,4.4,0.2,68.3,0.0,,12
+MEM,T0041,15686.2,-0.0,-0.0,2048.0,736.8,-0.0,-0.0,2048.0,877.6,5777.5,3600.9,-1.0,109.6,0.0,9327.6
+VM,T0041,1123,0,0,29585,719170,104535,0,12,0,0,9614,0,0,6357,0,0,0,0,0,0,0,0,0,8961,0,0,0,0,0,0,0,0,0,0,0,0,0
+PROC,T0041,5,0,19228.6,-1.0,-1.0,-1.0,8.0,-1.0,-1.0,-1.0
+NET,T0041,2.7,0.0,2.7,0.0
+NETPACKET,T0041,41.0,0.0,41.0,0.0
+JFSFILE,T0041,16.0,0.0,16.0,16.0,16.0,16.0
+DISKBUSY,T0041,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,1.0
+DISKREAD,T0041,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+DISKWRITE,T0041,0.0,0.0,0.0,0.0,0.0,12.0,0.0,0.0,12.0
+DISKXFER,T0041,0.0,0.0,0.0,0.0,0.0,6.0,0.0,0.0,6.0
+DISKBSIZE,T0041,0.0,0.0,0.0,0.0,0.0,2.0,0.0,0.0,2.0
+ZZZZ,T0042,11:10:32,30-NOV-2026
+CPU001,T0042,33.3,7.3,0.0,59.4,0.0
+CPU002,T0042,25.8,4.1,0.0,70.1,0.0
+CPU003,T0042,20.8,2.1,0.0,77.1,0.0
+CPU004,T0042,88.9,1.0,0.0,10.1,0.0
+CPU005,T0042,34.4,6.2,0.0,59.4,0.0
+CPU006,T0042,37.4,4.0,0.0,58.6,0.0
+CPU007,T0042,38.8,6.1,0.0,55.1,0.0
+CPU008,T0042,32.3,4.2,0.0,63.5,0.0
+CPU009,T0042,44.2,10.5,1.1,44.2,0.0
+CPU010,T0042,40.4,8.5,0.0,51.1,0.0
+CPU011,T0042,38.3,8.5,1.1,52.1,0.0
+CPU012,T0042,40.0,10.0,1.0,49.0,0.0
+CPU_ALL,T0042,39.6,5.9,0.4,54.0,0.0,,12
+MEM,T0042,15686.2,-0.0,-0.0,2048.0,774.4,-0.0,-0.0,2048.0,861.5,5761.4,3601.5,-1.0,109.6,0.0,9327.6
+VM,T0042,1129,9,0,29585,719139,104535,0,248,0,0,15137,0,0,6441,0,0,0,0,0,0,0,0,0,11692,0,0,0,0,0,0,0,0,0,0,0,0,0
+PROC,T0042,17,0,29801.0,-1.0,-1.0,-1.0,1.0,-1.0,-1.0,-1.0
+NET,T0042,0.2,0.0,0.2,0.0
+NETPACKET,T0042,3.0,0.0,3.0,0.0
+JFSFILE,T0042,16.0,0.0,16.0,16.0,16.0,16.0
+DISKBUSY,T0042,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,1.0
+DISKREAD,T0042,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+DISKWRITE,T0042,0.0,0.0,0.0,0.0,0.0,247.7,0.0,0.0,247.7
+DISKXFER,T0042,0.0,0.0,0.0,0.0,0.0,37.0,0.0,0.0,37.0
+DISKBSIZE,T0042,0.0,0.0,0.0,0.0,0.0,6.7,0.0,0.0,6.7
+ZZZZ,T0043,11:10:33,30-NOV-2026
+CPU001,T0043,36.5,10.4,1.0,52.1,0.0
+CPU002,T0043,28.7,7.4,0.0,63.8,0.0
+CPU003,T0043,33.3,7.3,0.0,59.4,0.0
+CPU004,T0043,38.1,5.2,0.0,56.7,0.0
+CPU005,T0043,25.8,6.2,1.0,67.0,0.0
+CPU006,T0043,79.2,3.0,1.0,16.8,0.0
+CPU007,T0043,43.2,8.4,1.1,47.4,0.0
+CPU008,T0043,15.5,5.2,1.0,78.4,0.0
+CPU009,T0043,45.8,13.5,0.0,40.6,0.0
+CPU010,T0043,44.0,13.0,0.0,43.0,0.0
+CPU011,T0043,43.8,11.5,1.0,43.8,0.0
+CPU012,T0043,46.4,10.3,0.0,43.3,0.0
+CPU_ALL,T0043,40.2,8.5,0.4,50.8,0.0,,12
+MEM,T0043,15686.2,-0.0,-0.0,2048.0,860.4,-0.0,-0.0,2048.0,863.9,5763.9,3541.0,-1.0,109.6,0.0,9305.2
+VM,T0043,1129,0,0,29582,719177,104535,0,152,0,0,44175,0,0,20259,0,0,0,0,0,0,0,0,0,23491,0,0,0,0,0,0,0,0,0,0,0,0,0
+PROC,T0043,4,0,40280.8,-1.0,-1.0,-1.0,83.8,-1.0,-1.0,-1.0
+NET,T0043,3.8,0.0,3.8,0.0
+NETPACKET,T0043,62.9,0.0,62.9,0.0
+JFSFILE,T0043,16.0,0.0,16.0,16.0,16.0,16.0
+DISKBUSY,T0043,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,1.0
+DISKREAD,T0043,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+DISKWRITE,T0043,0.0,0.0,0.0,0.0,0.0,151.6,0.0,0.0,151.6
+DISKXFER,T0043,0.0,0.0,0.0,0.0,0.0,20.0,0.0,0.0,20.0
+DISKBSIZE,T0043,0.0,0.0,0.0,0.0,0.0,7.6,0.0,0.0,7.6
+ZZZZ,T0044,11:10:34,30-NOV-2026
+CPU001,T0044,31.9,4.3,0.0,63.8,0.0
+CPU002,T0044,18.8,3.1,0.0,78.1,0.0
+CPU003,T0044,65.7,3.0,0.0,31.3,0.0
+CPU004,T0044,11.2,2.0,0.0,86.7,0.0
+CPU005,T0044,39.2,3.1,0.0,57.7,0.0
+CPU006,T0044,13.1,1.0,0.0,85.9,0.0
+CPU007,T0044,55.6,4.0,0.0,40.4,0.0
+CPU008,T0044,2.0,1.0,1.0,96.0,0.0
+CPU009,T0044,30.5,7.4,0.0,62.1,0.0
+CPU010,T0044,31.2,7.3,0.0,61.5,0.0
+CPU011,T0044,32.3,7.1,0.0,60.6,0.0
+CPU012,T0044,29.2,6.2,0.0,64.6,0.0
+CPU_ALL,T0044,30.0,4.1,0.1,65.8,0.0,,12
+MEM,T0044,15686.2,-0.0,-0.0,2048.0,867.8,-0.0,-0.0,2048.0,870.1,5770.0,3538.1,-1.0,109.6,0.0,9304.4
+VM,T0044,1129,0,0,29581,719141,104535,0,84,0,0,14785,0,0,8576,0,0,0,0,0,0,0,0,0,15394,0,0,0,0,0,0,0,0,0,0,0,0,0
+PROC,T0044,3,0,20713.9,-1.0,-1.0,-1.0,1.0,-1.0,-1.0,-1.0
+NET,T0044,0.2,0.0,0.2,0.0
+NETPACKET,T0044,3.0,0.0,3.0,0.0
+JFSFILE,T0044,16.0,0.0,16.0,16.0,16.0,16.0
+DISKBUSY,T0044,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,1.0
+DISKREAD,T0044,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+DISKWRITE,T0044,0.0,0.0,0.0,0.0,0.0,83.9,0.0,0.0,83.9
+DISKXFER,T0044,0.0,0.0,0.0,0.0,0.0,21.0,0.0,0.0,21.0
+DISKBSIZE,T0044,0.0,0.0,0.0,0.0,0.0,4.0,0.0,0.0,4.0
+ZZZZ,T0045,11:10:35,30-NOV-2026
+CPU001,T0045,35.9,7.6,0.0,56.5,0.0
+CPU002,T0045,36.5,5.2,1.0,57.3,0.0
+CPU003,T0045,45.4,4.1,0.0,50.5,0.0
+CPU004,T0045,37.1,3.1,1.0,58.8,0.0
+CPU005,T0045,41.1,7.4,1.1,50.5,0.0
+CPU006,T0045,24.5,6.1,1.0,68.4,0.0
+CPU007,T0045,65.6,7.3,0.0,27.1,0.0
+CPU008,T0045,14.4,5.2,0.0,80.4,0.0
+CPU009,T0045,42.1,10.5,1.1,46.3,0.0
+CPU010,T0045,44.2,10.5,0.0,45.3,0.0
+CPU011,T0045,35.1,9.6,1.1,54.3,0.0
+CPU012,T0045,41.1,11.6,0.0,47.4,0.0
+CPU_ALL,T0045,38.6,7.2,0.4,53.8,0.0,,12
+MEM,T0045,15686.2,-0.0,-0.0,2048.0,865.4,-0.0,-0.0,2048.0,876.8,5777.5,3557.8,-1.0,109.6,0.0,9304.9
+VM,T0045,1236,0,0,29568,720720,104535,300,288,0,0,20600,0,0,19894,2,0,0,0,0,0,0,0,0,27233,0,0,0,0,0,0,0,0,0,0,0,0,0
+PROC,T0045,6,0,31085.4,-1.0,-1.0,-1.0,8.0,-1.0,-1.0,-1.0
+NET,T0045,3.8,0.0,3.8,0.0
+NETPACKET,T0045,62.9,0.0,62.9,0.0
+JFSFILE,T0045,16.0,0.0,16.0,16.0,16.0,16.0
+DISKBUSY,T0045,0.0,0.0,0.0,0.0,0.0,3.0,0.0,0.0,3.0
+DISKREAD,T0045,0.0,0.0,0.0,0.0,0.0,299.7,0.0,0.0,299.7
+DISKWRITE,T0045,0.0,0.0,0.0,0.0,0.0,287.8,0.0,0.0,287.8
+DISKXFER,T0045,0.0,0.0,0.0,0.0,0.0,20.0,0.0,0.0,20.0
+DISKBSIZE,T0045,0.0,0.0,0.0,0.0,0.0,29.4,0.0,0.0,29.4
