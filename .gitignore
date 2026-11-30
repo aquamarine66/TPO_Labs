@@ -7,3 +7,4 @@ __pycache__/
 *.log
 .DS_Store
 Rudish_TPO_lab*.pdf
+report.html
